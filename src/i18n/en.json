@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "title": "AraMaru Skywalk (아라마루 전망대) | Gyeyang-gu, Incheon, South Korea · Glass Observatory over the Gyeongin Ara Waterway & Ara Falls",
+    "description": "The complete guide to AraMaru Skywalk (Korean: 아라마루 전망대): a circular reinforced-glass observatory at the highest point of the Gyeongin Ara Waterway (경인아라뱃길) in Gyeyang-gu, Incheon. About 46 meters in diameter, with glass floor and railings made of triple-layer tempered glass, it lets you look straight down at the 18 km canal and the Gyeyangsan gorge. Next to the 150 m-wide Ara Falls (아라폭포), it glows with night lighting. Free admission and free parking, open 09:00–22:00. Hours, transport, glass structure, photo spots and visitor reviews all in one place."
+  },
+  "header": {
+    "siteName": "AraMaru Skywalk",
+    "home": "Home",
+    "visit": "Visit",
+    "transport": "Transport",
+    "lodging": "Lodging",
+    "history": "History",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "map": "Map",
+    "backToHome": "Back to home"
+  },
+  "common": {
+    "changeLanguage": "Change language",
+    "toggleTheme": "Toggle theme"
+  },
+  "nonprofitBanner": {
+    "text": "This is an independent non-profit guide put together by keen travellers, offering the most objective information on visiting AraMaru Skywalk — free of charge and affiliated with no organization.",
+    "dataSource": "All attraction information on this site is checked against public materials from the Korea Tourism Organization (VisitKorea), Incheon Metropolitan City and K-water, with no commercial recommendations."
+  },
+  "mission": {
+    "title": "Our mission",
+    "text": "So that every traveller who comes to Incheon doesn't miss this glass observatory built over a canal, we gathered scattered official information into one guide — just to give you the purest experience of 'seeing the water through your feet, the mountain above your head'."
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "region": "Incheon Metropolitan City",
+    "city": "Gyeyang-gu",
+    "current": "AraMaru Skywalk"
+  },
+  "stickyNav": {
+    "facts": "Key facts",
+    "etiquette": "Good manners",
+    "route": "Half-day route",
+    "transport": "Transport",
+    "lodging": "Lodging",
+    "visit": "Visit tips",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "AraMaru Skywalk (아라마루 전망대)",
+    "subtitle": "A circular reinforced-glass observatory at the highest point of the Gyeongin Ara Waterway (경인아라뱃길) in Gyeyang-gu, Incheon. About 46 m in diameter, with glass floor and railings of triple-layer tempered glass looking straight down at the 18 km canal and the Gyeyangsan gorge. Next to the 150 m-wide Ara Falls (아라폭포), glowing with night lights. Free admission and free parking.",
+    "rating": "4.1 (6,609)",
+    "reviewCount": "6,609 reviews",
+    "hours": "09:00–22:00",
+    "openMaps": "View location on Google Maps",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
+    "tags": ["Glass observatory", "Free · Free parking", "Night lights"],
+    "routeCta": {
+      "label": "Plan your route",
+      "href": "#transport"
+    },
+    "historyCta": {
+      "label": "Learn its history",
+      "href": "#history"
+    },
+    "quickFacts": [
+      { "icon": "🔭", "label": "Highlight", "value": "Glass observatory" },
+      { "icon": "🆓", "label": "Admission", "value": "Free" },
+      { "icon": "🕘", "label": "Hours", "value": "09:00–22:00" }
+    ],
+    "navCta": { "label": "📍 Get directions", "href": "#transport" },
+    "photoCta": { "label": "📸 Photo spots", "href": "#gallery" },
+    "liveInfo": { "weather": "Current weather", "sunset": "Today's sunset" },
+    "sunsetPlanner": {
+      "eyebrow": "Golden Hour Calculator · Light tool",
+      "title": "Based on today's sunset, arriving about 60 minutes earlier lets you catch the softest diffuse light and the blue-hour sky — perfect for shooting the canal reflection on the glass floor and the Gyeyangsan silhouette.",
+      "note": "The observatory is open gorge and water; afternoon to dusk gives the warmest light. On weekends or during night-lighting hours, allow extra buffer for crowds.",
+      "seaGlare": "Night Lights tip: the railings, glass floor and neighbouring Ara Falls are all lit at night — the golden combo for 'glass + lights + water'. For handheld night shots, raise ISO or use a stabilizer.",
+      "arriveLabel": "Suggested arrival",
+      "blueHourLabel": "Blue hour",
+      "lightCaption": "Light data computed live by Open-Meteo"
+    }
+  },
+  "quickFactsDashboard": {
+    "title": "Know AraMaru in numbers · Data board",
+    "subtitle": "A few numbers to understand this glass observatory built over a canal.",
+    "items": [
+      { "icon": "🔮", "label": "Structure / Structure", "value": "Circular glass", "note": "A circular observatory about 46 m across, with glass floor and railings — you see the Gyeongin Ara Waterway right beneath your feet; one of Korea's most recognizable glass skywalks." },
+      { "icon": "🛡️", "label": "Glass / Glass", "value": "Triple tempered", "note": "The floor uses a triple-layer tempered-glass construction; in 2015 the railing glass and floor material were fully replaced, balancing transparency with safe load-bearing." },
+      { "icon": "🏔️", "label": "Location / Location", "value": "Highest point", "note": "Sits at the highest section of the Gyeongin Ara Waterway (경인아라뱃길) — the Gyeyangsan gorge — with excellent elevation and views over the gorge and waterway." },
+      { "icon": "💡", "label": "Night lights / Lights", "value": "Night lighting", "note": "Railings, glass floor and Ara Falls are all scenically lit after dark, making it a popular night-out and photo spot in suburban Incheon." },
+      { "icon": "📍", "label": "Coordinates / Coords", "value": "37°33′N, 126°44′E", "note": "Plus Code: HPF2+4F, Gyeyang-gu, Incheon. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon — next to the Gyeongin Ara Waterway." },
+      { "icon": "🎟️", "label": "Admission / Admission", "value": "Free", "note": "The observatory and on-site parking are both free, managed by K-water as part of the Gyeongin Ara Waterway — easy to drop by anytime." }
+    ]
+  },
+  "hiddenRules": {
+    "title": "Tips for visiting the glass observatory",
+    "subtitle": "AraMaru is a glass skywalk over a canal, set in the Gyeyangsan gorge by the water and cliff. Think through safety, timing and budget, and the experience upgrades from 'rush to check in' to 'relaxed visit'.",
+    "highlights": [
+      { "icon": "👟", "label": "Footwear safety", "value": "Wear non-slip flats", "note": "Glass floors get slippery when wet — wear non-slip shoes, avoid heels; be extra careful in rain or with morning dew, and watch children and seniors." },
+      { "icon": "🚧", "label": "By the water & cliff", "value": "Don't climb railings", "note": "The circular glass structure is by water and cliff — don't lean on or climb over railings, keep a safe distance from the edge when拍照, and follow on-site guidance." },
+      { "icon": "🌧️", "label": "Weather & routine", "value": "Bring wind & water", "note": "The gorge is windy and can be hot in summer, cold in winter — bring a windbreaker and water; protect from sun or cold at midday or low temperatures." }
+    ],
+    "panels": [
+      {
+        "q": "Is AraMaru Skywalk paid?",
+        "a": "The observatory is free and open 09:00–22:00, with free on-site parking — no ticket or reservation needed, visit anytime (please keep quiet at night and respect neighbours).",
+        "items": [" Observatory area is free and open anytime.", "Glass floor and railings can be enjoyed all day."]
+      },
+      {
+        "q": "Is the glass floor safe? Easy with kids or seniors?",
+        "a": "The floor is triple tempered glass with railings — structurally safe; but by water and cliff, and slippery when wet, so hold children's hands, support seniors, and avoid wet times. An accessible ramp lets wheelchairs and strollers reach the platform on a gentle path."
+      },
+      {
+        "q": "Can I visit in rain or strong wind?",
+        "a": "Light rain is fine, but glass gets slippery and the gorge is windy — wear non-slip shoes and hold the railings. In strong wind, thunderstorms or maintenance, follow closure notices and come another day."
+      }
+    ]
+  },
+  "complianceGuide": {
+    "title": "AraMaru · Etiquette & public-environment guide",
+    "subtitle": "This is both a visitor glass observatory and a waterway greenbelt strolled by Incheon citizens. Following these rules is double respect for the natural gorge and for others.",
+    "rules": [
+      {
+        "badge": "🚮",
+        "title": "Take your litter with you",
+        "text": "The observatory is in a gorge greenbelt with limited bins — bring a small bag, take it away when you leave, especially cigarette butts, plastics and food scraps, keeping the glass deck and paths clean."
+      },
+      {
+        "badge": "🔇",
+        "title": "Quiet & courtesy, avoid peaks",
+        "text": "The glass skywalk is open and echoey — lower your voice, no loud music, leave room for those taking photos and pausing."
+      },
+      {
+        "badge": "🚭",
+        "title": "No smoking & fire safety",
+        "text": "Some passages and parking areas are no-smoking — obey signs, don't smoke among wooden fixtures or crowds."
+      },
+      {
+        "badge": "🪟",
+        "title": "Respect the glass facility",
+        "text": "The glass floor and railings are public amenities — don't step on, scratch or act dangerously, so the 'see the water through your feet' experience stays safe and vivid."
+      }
+    ]
+  },
+  "higashiyamaRoute": {
+    "title": "Custom itinerary: AraMaru half-day route",
+    "subtitle": "Not just 'who it suits' — a walkable half-day line. Centred on the glass observatory, it links Ara Falls, the waterway path and nearby rest spots.",
+    "steps": [
+      { "title": "[Start] Glass observatory & see-through view", "meta": "Core experience · ~40 min", "text": "Begin on the circular glass platform of AraMaru Skywalk, looking down at the Gyeongin Ara Waterway and Gyeyangsan gorge, tracing the canal and distant ridges — save the soft morning or dusk light for this transparent landscape.", "tips": ["Glass floor is clearest at morning/dusk with fewer crowds."] },
+      { "title": "[Star] Ara Falls & night lights", "meta": "Water experience · ~30 min", "text": "Walk along the waterway to the neighbouring Ara Falls (아라폭포) — a ~150 m artificial waterfall using the Gyeyangsan gorge; water by day, lights by night, AraMaru's most photogenic partner.", "tips": ["Ara Falls flows year-round; save its lights for the evening."] },
+      { "title": "[Extend] Waterway waterside path", "meta": "Local life · ~60 min", "text": "Stroll the Gyeongin Ara Waterway waterside path (수변 산책길), feeling the glass skywalk and canal greenbelt together — Incheon's most comfortable flat, waterside route.", "tips": ["Gentle path, good for walking and shooting, little by little."] },
+      { "title": "[Refuel] Rest area & light meal", "meta": "Culture break · ~40 min", "text": "Refuel at rest areas and snack spots near the waterway, then look back at the canal and hills, collecting nature and urban water heritage.", "tips": ["On-site amenities are modest — bring your own water."] },
+      { "title": "[End] Return or extend to Gyeyang", "meta": "Wrap · ~60 min+", "text": "If energy allows, explore Gyeyangsan or Gyeyang-area shops; otherwise bus or drive back, wrapping the route into a complete 'glass + falls + waterway' half-day pack.", "tips": ["Lights are best after dusk — save Ara Falls for the finish."] }
+    ],
+    "disclaimer": "The route emphasizes a 'works even if you just follow it' loop; if you only want the glass observatory, keep the first two stops and treat the path and rest as optional add-ons."
+  },
+  "intro": {
+    "title": "Getting to know AraMaru Skywalk",
+    "description": "AraMaru Skywalk (Korean: 아라마루 전망대) sits in Duksil-dong, Gyeyang-gu, Incheon, next to the highest section of the Gyeongin Ara Waterway (경인아라뱃길) — the Gyeyangsan gorge. It is a circular reinforced-glass observatory about 46 m in diameter, with glass floor and railings letting you look straight down at the 18 km canal and gorge landforms. Next to it is the ~150 m-wide Ara Falls (아라폭포), dazzling after dark. 'Ara' comes from the refrain '아라리오' of the Korean folk song Arirang, echoing this canal linking the Hangang River and the West Sea.",
+    "visitGuide": {
+      "title": "Visitor guide",
+      "eyebrow": "Practical planning",
+      "description": "AraMaru is a free glass observatory, open 09:00–22:00 with free on-site parking, no gate, no reservation. The best approach isn't 'wander by day' but reverse-plan around light: morning or dusk for the softest glass-floor shots, and save Ara Falls lights for the evening. Modest facilities and low commercial feel are exactly what make it charming.",
+      "items": [
+        "Best at morning or dusk: gorge light is softest, glass floor + canal most photogenic.",
+        "Best angles are the centre of the circular glass platform and the water-side railing.",
+        "From Gyeyang Station (Incheon Line 1), transfer to bus or taxi about 10–15 min.",
+        "Few on-site amenities — get water, restrooms and snacks at nearby rest areas first."
+      ]
+    },
+    "alsoKnownAs": {
+      "title": "Highlights",
+      "items": [
+        "Circular reinforced-glass observatory ~46 m across, glass floor & railings — 'see the water through your feet'",
+        "Fully renovated in 2015 with a triple-layer tempered-glass floor — transparent yet safe",
+        "At the highest point of the Gyeongin Ara Waterway, overlooking the 18 km canal and Gyeyangsan gorge",
+        "Next to the ~150 m Ara Falls — water by day, lights by night, mutual scenery",
+        "Free admission & parking, managed by K-water, visit anytime"
+      ]
+    }
+  },
+  "transportSection": {
+    "title": "Transport & getting here",
+    "subtitle": "Combining arrival into Incheon, in-city transfers, walking/cycling, parking & charging for a clearer AraMaru plan.",
+    "overviewTitle": "After arriving in Incheon",
+    "overviewText": "AraMaru Skywalk is in Duksil-dong, Gyeyang-gu, Incheon, next to the highest Gyeyangsan-gorge section of the Gyeongin Ara Waterway (경인아라뱃길) — Incheon's most recognizable suburban glass observatory. The easiest external transport is subway from Seoul or driving via the Gyeongin area; once in Gyeyang, transfer from Gyeyang Station (Incheon Line 1) by bus or taxi about 10–15 min. The observatory is in the waterway greenbelt, a short walk from the drop-off.",
+    "overviewText2": "AraMaru is an open greenbelt with a free parking lot. Plan transport, parking and walking together — especially with seniors, kids or luggage, parking free then walking saves hassle.",
+    "arrivalTitle": "Remember before you go",
+    "arrivalItems": [
+      "The observatory is by the Gyeongin Ara Waterway in Gyeyang; from Gyeyang Station (Incheon Line 1) transfer by bus or taxi about 10–15 min.",
+      "Free on-site parking fills on weekends/holidays — arrive early or prefer transit.",
+      "Night-lighting hours (especially weekends) draw crowds — avoid peak times."
+    ],
+    "modes": [
+      {
+        "label": "Subway (Incheon Line 1 · Gyeyang Stn)",
+        "icon": "🚇",
+        "title": "Subway to Gyeyang Station",
+        "description": "Easiest for most — transfer to Incheon Line 1 to Gyeyang Station from Seoul or central Incheon, the classic way to AraMaru.",
+        "details": [
+          "Subway from Seoul to Gyeyang Station about 1–1.5 hr (depends on start).",
+          "From Gyeyang Station transfer by local bus or taxi about 10–15 min.",
+          "Use T-money / transport card; bus and taxi connect easily."
+        ],
+        "steps": [
+          { "n": "1", "t": "Take Incheon Line 1 to Gyeyang Station." },
+          { "n": "2", "t": "Transfer by bus or taxi about 10–15 min." },
+          { "n": "3", "t": "Arrive at the glass observatory by the waterway." }
+        ]
+      },
+      {
+        "label": "Public transit (city bus / transfer)",
+        "icon": "🚌",
+        "title": "City bus to Gyeyang area",
+        "description": "Flexible — take an Incheon city bus to the Gyeongin Ara Waterway / Gyeyang area, then walk to AraMaru.",
+        "details": [
+          "Local bus from Gyeyang or Gyesan area to an Ara Waterway stop about 10–20 min.",
+          "Walk to the observatory about 5–10 min.",
+          "Use T-money; check real-time arrival on a map app."
+        ],
+        "steps": [
+          { "n": "1", "t": "Take a local bus to Gyeongin Ara Waterway / Gyeyang." },
+          { "n": "2", "t": "Walk to AraMaru Skywalk." },
+          { "n": "3", "t": "Enter via the glass-platform entrance." }
+        ]
+      },
+      {
+        "label": "Gyeyang Station (walk + shuttle)",
+        "icon": "🚉",
+        "title": "Closest main station",
+        "description": "Gyeyang Station is the nearest main subway stop; a short shuttle bus or taxi (about 10–15 min) reaches AraMaru — good for light packers.",
+        "details": [
+          "Gyeyang Station is on Incheon Line 1, frequent trains.",
+          "Transfer about 10–15 min to the main sight.",
+          "Mornings and weekdays are best to avoid crowds."
+        ],
+        "steps": [
+          { "n": "1", "t": "Alight at Gyeyang Station." },
+          { "n": "2", "t": "Transfer by bus or taxi about 10–15 min." },
+          { "n": "3", "t": "Reach the glass observatory and Ara Falls." }
+        ]
+      },
+      {
+        "label": "Drive (parking / charging)",
+        "icon": "🅿️",
+        "title": "Via Gyeongin · nearby parking",
+        "description": "Good with seniors/kids/luggage or touring Incheon; free public parking on-site.",
+        "details": [
+          "Navigate to '아라마루 전망대' or 'San 77-9, Duksil-dong, Gyeyang-gu, Incheon'.",
+          "Free on-site lot, large but fills on weekends/holidays.",
+          "Some public lots have EV chargers; drive slowly, park neatly."
+        ],
+        "steps": [
+          { "n": "1", "t": "Set navigation to 'AraMaru Skywalk'." },
+          { "n": "2", "t": "Park free, walk to the observatory." },
+          { "n": "3", "t": "Avoid 11:00–19:00 peak to save parking time." }
+        ]
+      },
+      {
+        "label": "Taxi / ride-hail",
+        "icon": "🚕",
+        "title": "Door-to-door",
+        "description": "Easiest with luggage, kids/seniors or late arrival.",
+        "details": [
+          "Taxi from Gyeyang Station or central Incheon to AraMaru about 10–25 min, metered.",
+          "Walk in from the drop-off near the observatory.",
+          "Taxis queue on busy/rainy days — book via Kakao T with buffer."
+        ],
+        "steps": [
+          { "n": "1", "t": "Book via Kakao T etc." },
+          { "n": "2", "t": "Tell the driver '아라마루 전망대'." },
+          { "n": "3", "t": "Alight near the observatory, walk in." }
+        ]
+      },
+      {
+        "label": "Walk (waterway greenbelt)",
+        "icon": "🚶",
+        "title": "From the path to the observatory",
+        "description": "If already on the Gyeongin Ara Waterway waterside path, walking is the most natural way to observe the greenbelt and glass landmark.",
+        "details": [
+          "Walk from the waterway path about 5–15 min to the observatory.",
+          "Pass the canal, greenbelt and Ara Falls — stroll and explore.",
+          "Flat surface; wear comfy shoes, watch kids and belongings."
+        ]
+      },
+      {
+        "label": "Cycle / greenway",
+        "icon": "🚲",
+        "title": "Waterway & greenbelt slow ride",
+        "description": "The most relaxing way to feel the canal and gorge.",
+        "details": [
+          "Gyeongin Ara Waterway is flat — walk to link observatory, Ara Falls and waterside path.",
+          "Park bikes at racks; don't ride onto the glass platform or crowded areas.",
+          "About 10–15 min from Gyeyang Station transfer to the observatory, greenbelt along the way."
+        ]
+      }
+    ],
+    "parking": {
+      "title": "Parking & charging",
+      "note": "AraMaru has a free public parking lot; below are the nearest main options. Rates and spaces vary by season/time — follow on-site signs.",
+      "colOption": "Option",
+      "colDistance": "Distance",
+      "colPrice": "Price",
+      "options": [
+        { "name": "AraMaru on-site free lot", "distance": "~50–200 m to observatory", "price": "Free public, fills in peak" },
+        { "name": "Gyeongin Ara Waterway roadside lot", "distance": "~200–500 m", "price": "Public/free, more spaces but tight in peak" },
+        { "name": "Nearby street temporary", "distance": "~200–500 m", "price": "Roadside/small, fewer spots, easier on weekdays" },
+        { "name": "Gyeyang Station park-and-ride", "distance": "~1.5–3 km", "price": "Park-and-ride discount, needs transfer" },
+        { "name": "Drop-off (near observatory)", "distance": "~50–100 m", "price": "Drop only, no spaces" }
+      ],
+      "disclaimer": "Roads near the observatory clog on holidays and night-lighting hours — don't block bus/fire lanes. EV chargers are mostly in public lots; rates/limits may change — check posted signs."
+    },
+    "driverFaqTitle": "Transport Q&A",
+    "driverFaq": [
+      { "q": "Is there parking near AraMaru?", "a": "A free public lot is on-site, walkable. Fills easily on weekends/holidays — arrive early or prefer transit." },
+      { "q": "What's the closest parking?", "a": "The AraMaru on-site free lot is ~50–200 m away; the Ara Waterway roadside lot is ~200–500 m, more spaces but tight in peak." },
+      { "q": "Any roadside parking?", "a": "Little. Roads are narrow and clog on holidays — don't park long on the street; use proper lots and transit." },
+      { "q": "Should I drive to AraMaru?", "a": "Unless you need parking, don't. Weekends and night-lighting hours are congested; walking or transit is smoother. If driving, park free then walk in." },
+      { "q": "Do you recommend public transport?", "a": "Strongly. Incheon Line 1 to Gyeyang Station, then bus/taxi about 10–15 min to the observatory — easiest. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea." },
+      { "q": "What's the best way to get here?", "a": "For stability, transit wins: subway to Gyeyang, transfer. If driving, treat free parking and transfer as part of the plan, not 'park at the door'." }
+    ],
+    "localTipsTitle": "Practical visiting tips",
+    "localTips": [
+      "Morning and dusk remain golden; set 'arrive 60 min before sunset' as your baseline for the best glass-floor canal reflections.",
+      "Weekends and night-lighting hours draw crowds — buffer and avoid peaks with kids or gear.",
+      "Pair AraMaru with Ara Falls and the Gyeongin Ara Waterway path; a single stop undervalues its water-heritage value."
+    ],
+    "mapsCta": "View map & route",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
+    "bestTime": {
+      "title": "Best time to arrive",
+      "text": "AraMaru is open 09:00–22:00 daily, but the photo ceiling is the morning/dusk light window. Arrive about 60 min before sunset; if weather hurts photos, shift focus to Ara Falls lights or a waterside-path stroll."
+    }
+  },
+  "officialManagement": {
+    "title": "About this observatory",
+    "text": "AraMaru Skywalk is in Duksil-dong, Gyeyang-gu, Incheon — a glass observatory grown from a Gyeongin Ara Waterway facility, maintained by K-water as public space. It has long been a greenbelt living-room shared by citizens strolling, travellers checking in and families, and is one of Incheon's 'canal and gorge' city cards."
+  },
+  "humanities": {
+    "title": "Humanities & water heritage: from Arirang to glass skywalk",
+    "subtitle": "Put the Gyeongin Ara Waterway's past, the glass structure's origin, Ara Falls and night lights on one timeline to truly understand why this observatory is more than 'pretty glass'."
+  },
+  "knowledge": {
+    "title": "History & origin of AraMaru Skywalk",
+    "sections": [
+      {
+        "id": "history",
+        "title": "Gyeongin Ara Waterway: linking Hangang & West Sea",
+        "content": "The Gyeongin Ara Waterway (경인아라뱃길) is an ~18 km artificial canal from the Hangang River north to the West Sea (Yellow Sea) south, restoring the water link between Seoul and Incheon. AraMaru sits at its highest point — the Gyeyangsan gorge — the best vantage over canal and gorge."
+      },
+      {
+        "id": "name",
+        "title": "'Ara' from Arirang",
+        "content": "'Ara' comes from the refrain '아라리오 (Ara-ri-o)' of the Korean folk song Arirang, echoing this canal waterway; '뱃길' means boat road. The name carries both folk-song memory and Incheon's waterward cultural image."
+      },
+      {
+        "id": "glass",
+        "title": "Circular glass structure: see water through feet",
+        "content": "The observatory is a circular reinforced-glass structure about 46 m across, floor and railings all glass, letting visitors look straight down at the canal. This transparency turns 'watching water' into a bodily experience — one of Korea's most recognizable glass skywalks."
+      },
+      {
+        "id": "renovation",
+        "title": "Full renovation in 2015",
+        "content": "In 2015 the facility was fully renewed: railing glass and triple-layer tempered floor material replaced, enhancing transparency while strengthening safe load-bearing. Today's AraMaru is the stably operated public observatory after that renewal."
+      },
+      {
+        "id": "falls",
+        "title": "Ara Falls: artificial curtain in the gorge",
+        "content": "The neighbouring Ara Falls (아라폭포), about 150 m wide, uses the Gyeyangsan gorge to create a vertical waterscape — the core of the waterway's 'tourist leisure' section. Water by day, lights by night, mutual scenery with the glass observatory."
+      },
+      {
+        "id": "scenes",
+        "title": "Eight Waterway Scenes & barrier-free",
+        "content": "AraMaru's Gyeongin Ara Waterway is the 4th of the 'Eight Scenic Views of the Waterway', routinely managed by K-water. With accessible ramps, it is part of the Korea Tourism Organization's Barrier-Free system — wheelchairs and strollers reach it on a gentle path."
+      },
+      {
+        "id": "night",
+        "title": "Night lighting: glass & light combo",
+        "content": "Railings, glass floor and Ara Falls are scenically lit after dark, extending AraMaru from 'see water by day' to 'see lights by night' — a popular night-out and photo spot in suburban Incheon, continuing the waterway's role as a public living-room."
+      }
+    ],
+    "didYouKnow": {
+      "title": "Did you know?",
+      "text": "AraMaru is more than a glass observatory — it is an open-air classroom of Korean water heritage and folk memory: from 'Ara' in Arirang, to the highest point of an 18 km canal, to triple tempered glass and the 150 m Ara Falls — land and water written into one Gyeyangsan gorge."
+    }
+  },
+  "sitePlaques": {
+    "title": "Reading the on-site signs",
+    "subtitle": "What's worth reading slowly on-site isn't the check-in board, but the official plates and maps explaining 'why this glass is here'.",
+    "locationLabel": "On-site location",
+    "intro": "The readings below are based on AraMaru introductions, glass-structure notes and waterway guides set by Incheon Metropolitan City and K-water, turning visible-but-unread info into understandable English science.",
+    "items": [
+      {
+        "id": "monument",
+        "badge": "Observatory history plate",
+        "title": "AraMaru & Gyeongin Ara Waterway",
+        "koTitle": "아라마루 연혁",
+        "koTitleZh": "AraMaru history",
+        "location": "Observatory main entrance",
+        "body": "Such plates usually give the key background: the Gyeongin Ara Waterway linking Hangang and West Sea, and AraMaru as the highest-point glass observatory. Reading it is lesson one in using this water-heritage landmark."
+      },
+      {
+        "id": "signboard",
+        "badge": "Glass-structure guide (KO/EN)",
+        "title": "Triple tempered glass & see-through",
+        "koTitle": "유리 구조 안내",
+        "koTitleZh": "Glass structure guide",
+        "location": "Glass platform entrance",
+        "body": "Plates stress AraMaru's status as a glass skywalk and remind visitors: half its charm is the transparent view, half the real canal beneath. They explain clearly 'why glass'."
+      },
+      {
+        "id": "wooden",
+        "badge": "Ara Falls guide",
+        "title": "Artificial gorge waterfall",
+        "koTitle": "아라폭포 안내",
+        "koTitleZh": "Ara Falls guide",
+        "location": "Falls viewing area",
+        "body": "The map explains 'why this is the leisure core': Ara Falls uses the Gyeyangsan gorge for a vertical waterscape. With the glass observatory, AraMaru's design logic is clear — water facilities and public recreation coexist."
+      },
+      {
+        "id": "dongporu",
+        "badge": "Waterway greenbelt marker",
+        "title": "Canal meets gorge",
+        "koTitle": "아라뱃길 안내",
+        "koTitleZh": "Ara Waterway guide",
+        "location": "Path toward the waterway",
+        "body": "Set by K-water, marking AraMaru's link to the Gyeongin Ara Waterway. It reminds every visitor: this glass sits on Incheon's most water-valuable canal greenbelt and most transparent viewing experience."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Photo gallery",
+    "subtitle": "From the see-through view of the circular glass observatory and the Ara Falls curtain to the night lights of the Gyeyangsan gorge — the visual beauty of AraMaru Skywalk.",
+    "photoAlt": "AraMaru Skywalk",
+    "photoAlts": [
+      "AraMaru panorama, the circular glass observatory suspended over the Gyeongin Ara Waterway.",
+      "Quiet platform at dawn, best for slow glass-floor details.",
+      "Golden dusk on the glass floor, canal reflection like a mirror.",
+      "Close-up of railings and triple tempered glass, fully transparent.",
+      "Overhead shot from the platform, canal and gorge below.",
+      "Aerial view of observatory and waterway greenbelt landscape.",
+      "See-through glass floor, water flowing beneath your feet.",
+      "Family strolling the platform — great for a slow family visit.",
+      "Blue-and-white info signs echoing the water theme.",
+      "Glass edge as leading line, gorge and skyline in one frame.",
+      "Water-side of the platform, one of the most photogenic spots.",
+      "Ara Falls in the distance, waterscape and greenbelt together.",
+      "Warm dusk platform, west light drawing gold on the glass.",
+      "Glass floor and canal together, best window dawn to dusk.",
+      "Ara Falls as a streetscape subject, water-heritage flavour.",
+      "High panorama: 'glass–falls–waterway–gorge' in one frame.",
+      "Platform lights at night, AraMaru a quiet glass corner.",
+      "Warm-toned path, public space gently held by nature.",
+      "Lit railings and floor at night — a photographer's golden combo.",
+      "Ara Falls by night, water curtain like a starry fall.",
+      "Looking back from the path, glass disc over the gorge.",
+      "Waterway greenbelt in morning mist, calm and open.",
+      "Sunset blue hour, platform and distant hills as silhouette."
+    ],
+    "viewAll": "View location on Google Maps",
+    "showMore": "Show more photos",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66"
+  },
+  "reviews": {
+    "title": "Visitor reviews",
+    "declaration": "Visitor feedback is available on Google Maps (external link).",
+    "featuredTitle": "Visitor quotes",
+    "featuredSubtitle": "A few short lines that capture AraMaru's character.",
+    "moreReviews": "View on Google Maps",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
+    "featured": [
+      {
+        "text": "Standing on triple glass with the canal right under my feet — that transparency is special, and at dusk the light makes it feel like floating on water.",
+        "source": "Independent traveller · Seoul"
+      },
+      {
+        "text": "Free and open glass observatory, a few steps from Ara Falls — the most underrated corner of suburban Incheon.",
+        "source": "Photographer · Incheon"
+      },
+      {
+        "text": "Walked the glass platform slowly with my kid, who kept peeking at the water below; easy for my parents too.",
+        "source": "Family · Suwon"
+      }
+    ],
+    "items": [
+      {
+        "name": "Minjun",
+        "date": "May 2026",
+        "rating": 5,
+        "text": "Visited at dawn; the glass floor backlit is super photogenic, and the platform centre was silent — strongly recommend dusk for the best light."
+      },
+      {
+        "name": "Seoyeon",
+        "date": "Apr 2026",
+        "rating": 5,
+        "text": "The circular glass structure is stunning; about 15 min from Gyeyang Station. Incheon is windy by the sea — bring a jacket."
+      },
+      {
+        "name": "Jihun",
+        "date": "Mar 2026",
+        "rating": 4,
+        "text": "Great as free public space; weekends get crowded — weekdays or early morning are more comfortable."
+      },
+      {
+        "name": "Ha-eun",
+        "date": "Feb 2026",
+        "rating": 5,
+        "text": "About 15 min by bus from Gyeyang Station to the glass platform; the greenbelt along the way is pleasant for a half-day stroll."
+      }
+    ]
+  },
+  "mapSection": {
+    "title": "How to get here",
+    "subtitle": "San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea (Plus Code: HPF2+4F)",
+    "openMaps": "Open in Google Maps",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66"
+  },
+  "footer": {
+    "siteName": "AraMaru Skywalk (아라마루 전망대)",
+    "rights": "© 2026 AraMaru Skywalk Guide — an independent non-profit attraction-info project. All rights reserved.",
+    "mission": {
+      "title": "Our mission",
+      "text": "So that every traveller who comes to Incheon doesn't miss this glass observatory built over a canal, we gathered scattered official information into one guide — just to give you the purest experience of 'seeing the water through your feet, the mountain above your head'."
+    },
+    "legalLinksTitle": "Privacy & terms",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Settings",
+    "officialResourcesTitle": "Official & reference resources",
+    "mapsLabel": "Google Maps →",
+    "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
+    "officialLinksList": [
+      { "name": "Incheon Metropolitan City Official Tourism Guide (Incheon Tour) · Aramaru Observatory", "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122412123369671" },
+      { "name": "K-water · Gyeongin Ara Waterway 'Tourist Leisure'", "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do" },
+      { "name": "Korea Tourism Organization (Visit Korea) · Aramaru Observatory", "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=190377" },
+      { "name": "Korea Tourism Organization · Barrier-Free Tourism Platform", "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=c53e0f29-5d59-4e8a-b705-a4bf74296411" },
+      { "name": "Incheon Metropolitan City (English) · Aramaru Observatory", "url": "https://www.incheon.go.kr/en/EN030115/view?curPage=7&contentid=3099850" }
+    ],
+    "disclaimer": "This website is an independent non-profit visitor-information project. We are not affiliated with any government agency or official organization.",
+    "dataSource": "Attraction information on this site is checked against public materials from the Korea Tourism Organization (VisitKorea), Incheon Metropolitan City and K-water, with no commercial recommendations.",
+    "dataSourceLabel": "Data source · Data Source"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: June 2026",
+    "sections": [
+      {
+        "heading": "1. Information collection",
+        "content": "We generally do not actively collect users' personal identity information. Any information you provide via contact forms or email is kept strictly confidential."
+      },
+      {
+        "heading": "2. Use of information",
+        "content": "Information we collect is used only to provide, maintain and improve our services and to communicate with you. We do not sell or share your personal information with third parties for marketing."
+      },
+      {
+        "heading": "3. Cookies & tracking",
+        "content": "We use cookies and similar tracking technologies to record activity on the site and store certain information. You can instruct your browser to refuse all cookies or alert you when one is sent."
+      },
+      {
+        "heading": "4. Data security",
+        "content": "Your data security matters to us. We take commercially acceptable measures to protect your personal data, though no internet transmission is 100% secure."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: June 2026",
+    "sections": [
+      {
+        "heading": "1. Acceptance of terms",
+        "content": "By accessing and using this website you agree to be bound by these terms. If you disagree with any part, do not use the service."
+      },
+      {
+        "heading": "2. Use of service",
+        "content": "This website is an independent non-profit visitor-information project. Information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+      },
+      {
+        "heading": "3. Intellectual property",
+        "content": "All content on this site, including text, images and logos, unless otherwise noted, is the property of the site owner. Unauthorized use, copying or distribution is prohibited."
+      },
+      {
+        "heading": "4. Limitation of liability",
+        "content": "We are not liable for any direct, indirect, incidental or consequential damages arising from the use or inability to use this site or the information it contains."
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Cookie Settings",
+    "description": "Manage your cookie preferences.",
+    "essential": {
+      "title": "Strictly necessary cookies",
+      "description": "Required for basic site functions.",
+      "badge": "Always active"
+    },
+    "analytics": {
+      "title": "Analytics cookies",
+      "description": "Help us understand how visitors interact with the site."
+    },
+    "marketing": {
+      "title": "Marketing cookies",
+      "description": "Used to track visitors across sites."
+    },
+    "save": "Save preferences",
+    "saved": "Preferences saved!"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Practical info on AraMaru Skywalk's facilities, history and visit planning.",
+    "amenities": {
+      "title": "Nearby facilities",
+      "items": [
+        { "icon": "🅿️", "label": "Parking", "value": "Free on-site public lot" },
+        { "icon": "🚻", "label": "Restrooms", "value": "Rest areas & public toilets nearby" },
+        { "icon": "🔌", "label": "Fuel / charging", "value": "Chargers in public lot" },
+        { "icon": "♿", "label": "Accessibility", "value": "Gentle ramp access" }
+      ]
+    },
+    "categories": [
+      {
+        "id": "infra",
+        "title": "Transport & infrastructure",
+        "items": [
+          {
+            "q": "Is there parking, and what does it cost?",
+            "a": "A free public lot is on-site, walkable. Free parking, but fills easily on weekends/holidays — arrive early or prefer transit."
+          },
+          {
+            "q": "Are wheelchairs or strollers allowed?",
+            "a": "AraMaru has a gentle accessible ramp; wheelchairs and strollers reach the glass platform fairly easily. But by water/cliff and slippery when wet — stay on hard ground with company."
+          },
+          {
+            "q": "Are there restrooms or food on-site?",
+            "a": "The observatory is an open glass platform; restrooms and snacks are in nearby rest areas and the waterway greenbelt. Refuel water/food at rest areas before entering."
+          },
+          {
+            "q": "Nearby fuel or EV charging?",
+            "a": "Public lots have EV chargers; traditional fuel stations are along Gyeyang-area and Incheon city roads — self-drive visitors can refill en route."
+          }
+        ]
+      },
+      {
+        "id": "geo",
+        "title": "History & science",
+        "items": [
+          {
+            "q": "What's the link between 'AraMaru' and Arirang?",
+            "a": "'Ara' comes from the refrain '아라리오 (Ara-ri-o)' of the Korean folk song Arirang, echoing this canal linking Hangang and the West Sea; '뱃길' means boat road. The name carries folk memory and Incheon's waterward image."
+          },
+          {
+            "q": "What's its special natural & cultural value?",
+            "a": "AraMaru isn't a theme park but a public observatory grown from a Gyeongin Ara Waterway facility — weaving water heritage, folk symbols, glass art and gorge greenbelt. Circular glass, Ara Falls and the waterway path form a low-impact, high-empathy design, and one of Incheon's 'canal and gorge' city cards."
+          }
+        ]
+      },
+      {
+        "id": "plan",
+        "title": "Planning & tickets",
+        "items": [
+          {
+            "q": "Is a ticket required?",
+            "a": "AraMaru is an open public observatory, free and open 09:00–22:00, no gate, no ticket or reservation — visit anytime (respect the environment, no late-night noise)."
+          },
+          {
+            "q": "How long does a visit take?",
+            "a": "A relaxed visit is about 1–2 hr (glass platform + photo stops); with Ara Falls and the waterway path, allow a half-day."
+          },
+          {
+            "q": "Can I visit in bad weather?",
+            "a": "Yes — the observatory is open in any weather. But in strong wind, heavy rain or thunderstorms, take care, wear non-slip shoes, watch the forecast; glass is slippery when wet."
+          }
+        ]
+      },
+      {
+        "id": "nearby",
+        "title": "Nearby links",
+        "items": [
+          {
+            "q": "What else is worth visiting nearby?",
+            "a": "From AraMaru you can link Ara Falls (아라폭포), the Gyeongin Ara Waterway waterside path (수변 산책길), Gyeyangsan (계양산) and Gyeyang-area shops into a 'glass–falls–waterway–gorge' half-day water-heritage route."
+          }
+        ]
+      }
+    ]
+  },
+  "recommendations": {
+    "title": "Explore more of Incheon",
+    "attractionsTitle": "Nearby attractions",
+    "toursTitle": "Recommended experiences",
+    "attractions": [
+      { "name": "Ara Falls (아라폭포 · 150 m artificial waterfall)", "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do" },
+      { "name": "Gyeongin Ara Waterway waterside path (수변 산책길)", "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do" },
+      { "name": "Gyeyangsan (계양산 · gorge & city views)", "url": "https://itour.incheon.go.kr" },
+      { "name": "Incheon Tourism (Incheon Tour · official guide)", "url": "https://itour.incheon.go.kr" },
+      { "name": "Korea Tourism Organization (VisitKorea · EN)", "url": "https://english.visitkorea.or.kr" }
+    ],
+    "tours": [
+      { "name": "Korea Tourism Organization (VisitKorea)", "url": "https://english.visitkorea.or.kr" },
+      { "name": "Incheon Metropolitan City (Incheon Tour)", "url": "https://itour.incheon.go.kr" },
+      { "name": "K-water", "url": "https://www.kwater.or.kr" }
+    ]
+  },
+  "scienceArt": {
+    "title": "Water & city: glass, canal and gorge",
+    "subtitle": "Look past the surface 'pretty' to find what's rare here: a public water facility, a canal memory and an open-air urban viewing classroom all at once.",
+    "scienceMuseum": {
+      "name": "Gyeongin Ara Waterway & AraMaru",
+      "role": "Glass observatory over a canal",
+      "highlight": "AraMaru's hardest core is both visible and invisible. Visible: circular glass and the canal below; invisible: the water ambition of 'linking Hangang and West Sea' and Incheon's urban-renewal memory. Visitors see landscape; water buffs see a running waterway system.",
+      "points": [
+        "Core: water memory, folk symbol and city geography light up this glass.",
+        "Key: public waterway facility turned into a low-impact, high-empathy viewing class.",
+        "Meaning: it upgrades 'canal greenbelt' into a public waterway model."
+      ],
+      "ctaLabel": "Visit K-water ↗",
+      "ctaUrl": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+    },
+    "artMuseum": {
+      "name": "Transparency symbol in glass",
+      "role": "AraMaru's cultural symbol",
+      "highlight": "Circular glass, Ara Falls and the Gyeyangsan gorge, like the Gyeongin Ara Waterway, form AraMaru's identity system: instantly saying 'Incheon, canal, and a gentle transparent water aesthetic'. From see-through feet to night lights, this contrast makes it one of Incheon's most memorable city images.",
+      "points": [
+        "Imagery: glass, falls, lights — highly recognizable.",
+        "Status: Incheon's most photogenic glass observatory.",
+        "Narrative: it translates water themes into publicly felt aesthetic experience."
+      ],
+      "ctaLabel": "Visit Incheon tourism ↗",
+      "ctaUrl": "https://itour.incheon.go.kr"
+    }
+  },
+  "outdoorMuseum": {
+    "title": "Photo & check-in guide: AraMaru's best spots",
+    "subtitle": "As Incheon's most recognizable glass observatory, a few structured spots and times greatly boost your photos' usefulness and beauty.",
+    "items": [
+      {
+        "id": "sunrise",
+        "icon": "🌅",
+        "name": "Glass platform · see-through galaxy",
+        "location": "Platform centre",
+        "background": "Morning to dusk, the triple tempered glass spreads underfoot — AraMaru's classic 'glass–canal' composition; backlit glass silhouettes are striking.",
+        "points": [
+          "Use the glass floor as a leading line toward the canal.",
+          "Crouch low to layer glass and water for a steadier frame."
+        ],
+        "badge": { "value": "Morning", "label": "Best shots" }
+      },
+      {
+        "id": "bridge",
+        "icon": "🔮",
+        "name": "Water-side railing · gorge view",
+        "location": "Water-side of platform",
+        "background": "Shooting down from the water side folds 'glass + canal + Gyeyangsan' into one frame — AraMaru's most recognizable spot.",
+        "points": [
+          "Side light on glass railing at morning is softest.",
+          "Mind your feet and crowds; don't enter closed areas for a shot."
+        ],
+        "badge": { "value": "All day", "label": "Most accessible" }
+      },
+      {
+        "id": "sea",
+        "icon": "🌉",
+        "name": "Ara Falls & dusk",
+        "location": "Falls viewing area",
+        "background": "Blue hour (20–30 min after sunset) balances sky and water best — the most atmospheric window, falls vivid against the cool sky.",
+        "points": [
+          "Shoot blue hour for best sky/water balance.",
+          "Frame falls as silhouette leaving warm greenbelt."
+        ],
+        "badge": { "value": "Dusk", "label": "Strongest mood" }
+      },
+      {
+        "id": "night",
+        "icon": "🌃",
+        "name": "Night lights",
+        "location": "Platform toward falls",
+        "background": "After dark, railings and glass floor light up; AraMaru reflects a river of lights — great for closing long-exposure night shots and glass portraits.",
+        "points": [
+          "Use lights as a leading line toward the distance.",
+          "Raise ISO or use a stabilizer for night frames."
+        ],
+        "badge": { "value": "Night", "label": "Best layers" }
+      }
+    ]
+  },
+  "education": {
+    "title": "Why is this Incheon's water landmark?",
+    "subtitle": "What's most worth learning about AraMaru isn't 'it got prettier' but how it folded a Gyeongin Ara Waterway facility back into public water memory while keeping reverence for nature.",
+    "points": [
+      {
+        "title": "A water living-room still used by citizens",
+        "text": "AraMaru isn't a 'hide the canal and done' case, but a sample that keeps activating waterway facilities as shared space through public design.",
+        "items": [
+          "Citizens hand daily strolls and travellers' pilgrimages to this glass platform.",
+          "Public space and urban water coexist long-term."
+        ]
+      },
+      {
+        "title": "Writing water ethics into visitor behaviour",
+        "text": "Plates, glass structure and guides aren't just navigation but let visitors quietly join respect for public environment and others while using the space.",
+        "items": [
+          "Visitors are guided onto low-impact paths.",
+          "Viewing and public life don't sacrifice each other."
+        ]
+      },
+      {
+        "title": "Turning water memory into public aesthetics",
+        "text": "AraMaru didn't erase the waterway's past; through glass, Ara Falls and signage it lets the public sense what this land went through while visiting.",
+        "items": [
+          "Story depth and viewing happen at one place.",
+          "Exactly the value a non-profit science site should amplify."
+        ]
+      }
+    ]
+  },
+  "audience": {
+    "title": "Who should come? From segmented guide to custom itinerary",
+    "subtitle": "Not just 'you'll like it' — tells you how to go, where to start, and which Incheon nodes to link.",
+    "resonanceLabel": "Resonance: ",
+    "routeLabel": "Recommended module: ",
+    "tipLabel": "Tip: ",
+    "items": [
+      {
+        "icon": "👨‍👩‍👧",
+        "group": "Families",
+        "resonance": "Free, open, safe flat glass platform; kids peek at the canal below, view the gorge, and easily reach Ara Falls on the gentle side.",
+        "tip": "Spend energy on photo stops, not on crowding."
+      },
+      {
+        "icon": "📷",
+        "group": "Photographers & couples",
+        "resonance": "Morning/dusk glass reflections are Incheon's most romantic frames, high hit rate.",
+        "tip": "Count arrival, return and light into the plan so composition isn't beaten by the scene's pace."
+      },
+      {
+        "icon": "🌿",
+        "group": "Water & history buffs",
+        "resonance": "As a water-facility sample, the waterway prehistory, glass structure and Ara Falls deserve close looks.",
+        "tip": "Avoid the most crowded weekends; choose morning or weekday afternoon to really observe details."
+      },
+      {
+        "icon": "🗺️",
+        "group": "First-time visitors to Korea",
+        "resonance": "Without going far, observe Korean water culture, folk memory and gorge landforms in suburban Incheon; link subway, bus and local food — an ideal start for the 'canal and gorge' theme.",
+        "tip": "If only one Incheon suburb landmark fits, AraMaru is the best first stop for 'water and city'."
+      }
+    ]
+  },
+  "lodging": {
+    "title": "Lodging guide: stay close, or stay convenient",
+    "subtitle": "Incheon is a port city 'where river, sea and city meet'. We don't recommend specific hotels but help you read two lodging patterns to choose.",
+    "scenarioTitle": "Two choices, how to pick",
+    "options": [
+      {
+        "icon": "🔮",
+        "name": "Gyeyang /词条 area",
+        "role": "Closest to observatory & greenbelt",
+        "highlight": "Staying in Gyeyang or near the Gyeongin Ara Waterway, a short bus/car ride reaches AraMaru, Ara Falls and the waterway path; night lights and gorge wind suit travellers. Best for 'glass stroll + waterside' with high convenience.",
+        "commute": "Commute: to observatory by bus/taxi about 10–20 min. Walking is easy on legs — good for dawn platform strolls.",
+        "points": [
+          "To glass platform bus/taxi ~10–20 min, least walking.",
+          "Greenbelt, snacks and night views are rich.",
+          "Many choices, usually better value."
+        ]
+      },
+      {
+        "icon": "🏙️",
+        "name": "Incheon city / Songdo",
+        "role": "Best for food & coast",
+        "highlight": "Staying in central Incheon or Songdo, near subway hubs, coast and food streets — best for 'sea + transfer' travellers, then subway or drive to AraMaru by day.",
+        "commute": "Commute: subway to Gyeyang Station about 20–50 min. Good for self-drive or independent travellers wanting absolute convenience.",
+        "points": [
+          "Subway hub and coast at hand, good for transfer.",
+          "Coast, cafés and night markets are rich.",
+          "To AraMaru bus/short drive ~20–50 min."
+        ]
+      }
+    ],
+    "peakTitle": "Peak-season warning",
+    "peak": "Incheon's spring/autumn viewing seasons and weekend night-lighting hours tighten rooms and raise prices. Book weeks ahead; if booking near a holiday, expand to Seoul, Bucheon and nearby areas, then rail or drive.",
+    "tipsTitle": "Lodging tips",
+    "tips": [
+      "For glass reflections: prefer Gyeyang/词条 area, bus to the platform at dawn.",
+      "For coast & convenience: central Incheon / Songdo, walk and dine at hand.",
+      "Before booking confirm breakfast, parking and chargers (key for self-drive).",
+      "Book ahead in peak/holidays to avoid no-room or high price."
+    ]
+  }
+}

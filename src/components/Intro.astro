@@ -12,21 +12,19 @@ const om = messages.officialManagement;
         <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-5" style="color: var(--text-primary);">{intro.title}</h2>
         <p class="text-lg leading-relaxed mb-8" style="color: var(--text-secondary);">{intro.description}</p>
 
-        <div class="rounded-2xl p-6 border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
-          <h3 class="font-semibold mb-3" style="color: var(--text-primary);">{om.title}</h3>
-          <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{om.text}</p>
+        <p class="text-xs uppercase tracking-[0.18em] font-semibold mb-3" style="color: var(--accent);">{intro.alsoKnownAs.title}</p>
+        <div class="grid sm:grid-cols-2 gap-3">
+          {intro.alsoKnownAs.items.map((item) => (
+            <div class="rounded-xl p-4 border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+              <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{item}</p>
+            </div>
+          ))}
         </div>
       </div>
 
-      <div class="space-y-6">
-        <div class="rounded-2xl p-6 border" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
-          <h3 class="font-semibold mb-4" style="color: var(--text-primary);">{intro.alsoKnownAs.title}</h3>
-          <ul class="space-y-3 text-base" style="color: var(--text-secondary);">
-            {intro.alsoKnownAs.items.map((item) => (
-              <li class="flex gap-3"><span style="color: var(--accent);">✦</span><span>{item}</span></li>
-            ))}
-          </ul>
-        </div>
+      <div class="rounded-2xl p-6 border h-full" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+        <h3 class="font-semibold mb-3" style="color: var(--text-primary);">{om.title}</h3>
+        <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{om.text}</p>
       </div>
     </div>
   </div>

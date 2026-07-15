@@ -16,9 +16,9 @@ const { embedded = false } = Astro.props;
 
     <div class="space-y-6">
       {items.map((it) => (
-        <article class="rounded-2xl p-6 sm:p-8 border relative overflow-hidden" style="background: var(--bg-primary); border-color: var(--border-color);">
-          <span class="absolute top-2.5 right-3 text-[10px] tracking-[0.22em] uppercase opacity-30" aria-hidden="true">PLAQUE</span>
+        <article class="relative rounded-r-2xl p-6 sm:p-8 border-l-4 overflow-hidden" style="background: var(--bg-tertiary); border-color: var(--accent);">
           <div class="flex flex-wrap items-center gap-3 mb-4">
+            <span class="text-2xl" aria-hidden="true">🔍</span>
             <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full" style="background: var(--accent); color: #fff;">{it.badge}</span>
             <h4 class="font-semibold text-xl" style="color: var(--text-primary);">{it.title}</h4>
           </div>
@@ -29,7 +29,7 @@ const { embedded = false } = Astro.props;
               📍 <span><span class="opacity-60">{sp.locationLabel} · </span>{it.location}</span>
             </p>
           )}
-          <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{it.body}</p>
+          <blockquote class="text-base leading-relaxed border-l-2 pl-4" style="color: var(--text-secondary); border-color: color-mix(in srgb, var(--accent) 40%, transparent);">{it.body}</blockquote>
         </article>
       ))}
     </div>

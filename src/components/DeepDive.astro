@@ -91,9 +91,9 @@ const audItems = aud.items ?? [];
       <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{aud.subtitle}</p>
     </div>
 
-    <div class="grid sm:grid-cols-2 gap-5">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
       {audItems.map((item) => (
-        <div class="rounded-2xl p-6 border h-full" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+        <div class="group rounded-2xl p-6 border h-full transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
           <div class="flex items-center gap-3 mb-3">
             <span class="text-2xl" aria-hidden="true">{item.icon}</span>
             <h3 class="font-semibold text-lg" style="color: var(--text-primary);">{item.group}</h3>

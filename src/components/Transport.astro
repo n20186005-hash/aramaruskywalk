@@ -30,34 +30,64 @@ const section = messages.transportSection;
       </div>
     </div>
 
-    <!-- Mode cards -->
-    <div class="grid md:grid-cols-2 gap-6">
-      {section.modes.map((mode, index) => (
-        <article class="rounded-2xl p-6 border h-full" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
-          <div class="flex items-center gap-4 mb-4">
-            <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl font-semibold" style="background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent);">
-              {mode.icon ?? String(index + 1).padStart(2, '0')}
-            </div>
-            <div>
-              <p class="text-xs uppercase tracking-[0.18em]" style="color: var(--text-muted);">{mode.label}</p>
-              <h3 class="font-semibold text-xl" style="color: var(--text-primary);">{mode.title}</h3>
-            </div>
+    <!-- Mode tabs -->
+    <div id="transport-modes">
+      <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label={section.title}>
+        {section.modes.map((mode, index) => (
+          <button
+            type="button"
+            role="tab"
+            id={`mode-tab-${index}`}
+            aria-controls={`mode-panel-${index}`}
+            aria-selected={index === 0 ? 'true' : 'false'}
+            data-mode-tab={index}
+            class:list={[
+              'px-4 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap border transition',
+              index === 0 ? 'text-white' : 'hover:border-current',
+            ]}
+            style={index === 0 ? 'background: var(--accent); border-color: var(--accent);' : 'background: var(--bg-tertiary); border-color: var(--border-color); color: var(--text-secondary);'}
+          >
+            <span aria-hidden="true">{mode.icon} </span>{mode.title}
+          </button>
+        ))}
+      </div>
+
+      <div>
+        {section.modes.map((mode, index) => (
+          <div
+            role="tabpanel"
+            id={`mode-panel-${index}`}
+            aria-labelledby={`mode-tab-${index}`}
+            class="mode-panel"
+            style={index === 0 ? '' : 'display:none;'}
+          >
+            <article class="rounded-2xl p-6 md:p-8 border h-full" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+              <div class="flex items-center gap-4 mb-4">
+                <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl font-semibold" style="background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent);">
+                  {mode.icon ?? String(index + 1).padStart(2, '0')}
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-[0.18em]" style="color: var(--text-muted);">{mode.label}</p>
+                  <h3 class="font-semibold text-xl" style="color: var(--text-primary);">{mode.title}</h3>
+                </div>
+              </div>
+              <p class="text-base leading-relaxed mb-4" style="color: var(--text-secondary);">{mode.description}</p>
+              <ul class="space-y-3 text-sm" style="color: var(--text-secondary);">
+                {mode.details.map((detail) => (
+                  <li class="flex gap-3"><span style="color: var(--accent);">-</span><span>{detail}</span></li>
+                ))}
+              </ul>
+              {mode.steps && mode.steps.length > 0 && (
+                <ol class="mt-4 space-y-2 text-sm" style="color: var(--text-secondary);">
+                  {mode.steps.map((step) => (
+                    <li class="flex gap-3"><span class="shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-xs font-semibold" style="background: var(--accent); color: #fff;">{step.n}</span><span>{step.t}</span></li>
+                  ))}
+                </ol>
+              )}
+            </article>
           </div>
-          <p class="text-base leading-relaxed mb-4" style="color: var(--text-secondary);">{mode.description}</p>
-          <ul class="space-y-3 text-sm" style="color: var(--text-secondary);">
-            {mode.details.map((detail) => (
-              <li class="flex gap-3"><span style="color: var(--accent);">-</span><span>{detail}</span></li>
-            ))}
-          </ul>
-          {mode.steps && mode.steps.length > 0 && (
-            <ol class="mt-4 space-y-2 text-sm" style="color: var(--text-secondary); counter-reset: step;">
-              {mode.steps.map((step) => (
-                <li class="flex gap-3"><span class="shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-xs font-semibold" style="background: var(--accent); color: #fff;">{step.n}</span><span>{step.t}</span></li>
-              ))}
-            </ol>
-          )}
-        </article>
-      ))}
+        ))}
+      </div>
     </div>
 
     <!-- Parking table (driver & guide) -->
@@ -133,5 +163,27 @@ const section = messages.transportSection;
         </div>
       </div>
     )}
-  </div>
+
+  <script is:inline>
+    (function () {
+      var root = document.getElementById('transport-modes');
+      if (!root) return;
+      var tabs = root.querySelectorAll('[data-mode-tab]');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var idx = tab.getAttribute('data-mode-tab');
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.style.background = active ? 'var(--accent)' : 'var(--bg-tertiary)';
+            t.style.borderColor = active ? 'var(--accent)' : 'var(--border-color)';
+            t.style.color = active ? '#fff' : 'var(--text-secondary)';
+          });
+          root.querySelectorAll('.mode-panel').forEach(function (p) {
+            p.style.display = p.id === 'mode-panel-' + idx ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
 </section>

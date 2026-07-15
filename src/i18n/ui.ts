@@ -15,6 +15,24 @@ export const languages: Record<string, string> = {
 
 const ui: Record<string, any> = { zh, en, ja, ko };
 
+function isPlainObject(v: unknown): v is Record<string, any> {
+  return v != null && typeof v === 'object' && !Array.isArray(v);
+}
+
+function deepMerge<T>(base: T, override: any): T {
+  if (override === undefined) return base;
+  if (Array.isArray(base)) return (override ?? base) as T;
+  if (!isPlainObject(base) || !isPlainObject(override)) return (override ?? base) as T;
+
+  const out: Record<string, any> = { ...(base as any) };
+  for (const key of Object.keys(override)) {
+    const b = (base as any)[key];
+    const o = override[key];
+    out[key] = deepMerge(b, o);
+  }
+  return out as T;
+}
+
 export function getLangFromUrl(url: URL): string {
   const seg = url.pathname.split('/').filter(Boolean);
   const lang = seg[0];
@@ -23,7 +41,8 @@ export function getLangFromUrl(url: URL): string {
 
 export function getI18n(url: URL) {
   const lang = getLangFromUrl(url);
-  const messages = ui[lang];
+  const base = ui[defaultLang];
+  const messages = lang === defaultLang ? base : deepMerge(base, ui[lang] ?? {});
   const t = (key: string): string => {
     const found = key
       .split('.')

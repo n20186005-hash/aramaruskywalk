@@ -86,7 +86,7 @@
       { "icon": "🛡️", "label": "Glass / Glass", "value": "Triple tempered", "note": "The floor uses a triple-layer tempered-glass construction; in 2015 the railing glass and floor material were fully replaced, balancing transparency with safe load-bearing." },
       { "icon": "🏔️", "label": "Location / Location", "value": "Highest point", "note": "Sits at the highest section of the Gyeongin Ara Waterway (경인아라뱃길) — the Gyeyangsan gorge — with excellent elevation and views over the gorge and waterway." },
       { "icon": "💡", "label": "Night lights / Lights", "value": "Night lighting", "note": "Railings, glass floor and Ara Falls are all scenically lit after dark, making it a popular night-out and photo spot in suburban Incheon." },
-      { "icon": "📍", "label": "Coordinates / Coords", "value": "37°33′N, 126°44′E", "note": "Plus Code: HPF2+4F, Gyeyang-gu, Incheon. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon — next to the Gyeongin Ara Waterway." },
+      { "icon": "📍", "label": "Coordinates / Coords", "value": "37°34′N, 126°42′E", "note": "Plus Code: 8Q98HPF2+5H, Gyeyang-gu, Incheon. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon — next to the Gyeongin Ara Waterway." },
       { "icon": "🎟️", "label": "Admission / Admission", "value": "Free", "note": "The observatory and on-site parking are both free, managed by K-water as part of the Gyeongin Ara Waterway — easy to drop by anytime." }
     ]
   },
@@ -509,7 +509,7 @@
   },
   "mapSection": {
     "title": "How to get here",
-    "subtitle": "San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea (Plus Code: HPF2+4F)",
+    "subtitle": "San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea (Plus Code: 8Q98HPF2+5H)",
     "openMaps": "Open in Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66"
   },

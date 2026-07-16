@@ -86,7 +86,7 @@
       { "icon": "🛡️", "label": "玻璃工艺 / Glass", "value": "三层强化玻璃", "note": "地板采用三层叠加的强化玻璃构造，2015 年曾全面更换护栏玻璃与地板材质，兼顾通透视野与安全承重。" },
       { "icon": "🏔️", "label": "地理位置 / Location", "value": "航道最高点", "note": "坐落于京仁阿拉航道（경인아라뱃길）全程最高的桂阳山峡谷段，海拔与视野俱佳，可远眺峡谷与水道。" },
       { "icon": "💡", "label": "夜景照明 / Lights", "value": "夜间灯光", "note": "护栏、玻璃地板与阿拉瀑布均设景观照明，入夜后灯火通明，是仁川近郊热门的夜游与摄影点。" },
-      { "icon": "📍", "label": "地理坐标 / Coords", "value": "37°33′N, 126°44′E", "note": "Plus Code：HPF2+4F 仁川广域市桂阳区。地址：산77-9 둑실동 계양구 인천광역시，紧邻京仁阿拉航道。" },
+      { "icon": "📍", "label": "地理坐标 / Coords", "value": "37°34′N, 126°42′E", "note": "Plus Code：8Q98HPF2+5H 仁川广域市桂阳区。地址：산77-9 둑실동 계양구 인천광역시，紧邻京仁阿拉航道。" },
       { "icon": "🎟️", "label": "门票 / Admission", "value": "免费开放", "note": "观景台与现场停车场均免费，由韩国水资源公社（K-water）管理的京仁阿拉航道配套设施，适合随时轻装到访。" }
     ]
   },
@@ -509,7 +509,7 @@
   },
   "mapSection": {
     "title": "如何到达",
-    "subtitle": "San 77-9 Duksil-dong, Gyeyang-gu, Incheon, 韩国（Plus Code：HPF2+4F）",
+    "subtitle": "San 77-9 Duksil-dong, Gyeyang-gu, Incheon, 韩国（Plus Code：8Q98HPF2+5H）",
     "openMaps": "在 Google 地图上打开",
     "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66"
   },

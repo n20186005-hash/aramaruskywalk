@@ -41,9 +41,11 @@ export function getLangFromUrl(url: URL): string {
 
 export function getI18n(url: URL) {
   const lang = getLangFromUrl(url);
-  // 内容合并基准始终使用最完整的 zh.json，避免把不完整的语言作为基准导致缺键崩溃。
+  // 内容合并基准始终使用最完整的 zh.json；各语言文件现已全部完整，
+  // 统一以 zh 为基准做合并（deepMerge(zh, lang) 会由各语言自身的值覆盖），
+  // 避免访问默认语言时错误地回退到中文基准。
   const base = ui.zh;
-  const messages = lang === defaultLang ? base : deepMerge(base, ui[lang] ?? {});
+  const messages = deepMerge(base, ui[lang] ?? {});
   const t = (key: string): string => {
     const found = key
       .split('.')

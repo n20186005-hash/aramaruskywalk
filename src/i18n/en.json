@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "AraMaru Skywalk (아라마루 전망대) | Gyeyang-gu, Incheon, South Korea · Glass Observatory over the Gyeongin Ara Waterway & Ara Falls",
-    "description": "The complete guide to AraMaru Skywalk (Korean: 아라마루 전망대): a circular reinforced-glass observatory at the highest point of the Gyeongin Ara Waterway (경인아라뱃길) in Gyeyang-gu, Incheon. About 46 meters in diameter, with glass floor and railings made of triple-layer tempered glass, it lets you look straight down at the 18 km canal and the Gyeyangsan gorge. Next to the 150 m-wide Ara Falls (아라폭포), it glows with night lighting. Free admission and free parking, open 09:00–22:00. Hours, transport, glass structure, photo spots and visitor reviews all in one place."
+    "title": "AraMaru Skywalk Incheon: Hours, Free Entry & Glass Bridge Guide",
+    "description": "Free entry, open 09:00–22:00, free parking. See the glass floor over the Ara Canal, the night lights and Ara Falls — plus how to get there from Seoul."
   },
   "header": {
     "siteName": "AraMaru Skywalk",
@@ -53,8 +53,8 @@
   "hero": {
     "title": "AraMaru Skywalk (아라마루 전망대)",
     "subtitle": "A circular reinforced-glass observatory at the highest point of the Gyeongin Ara Waterway (경인아라뱃길) in Gyeyang-gu, Incheon. About 46 m in diameter, with glass floor and railings of triple-layer tempered glass looking straight down at the 18 km canal and the Gyeyangsan gorge. Next to the 150 m-wide Ara Falls (아라폭포), glowing with night lights. Free admission and free parking.",
-    "rating": "4.1 (6,609)",
-    "reviewCount": "6,609 reviews",
+    "rating": "4.1 (6,611)",
+    "reviewCount": "6,611 reviews",
     "hours": "09:00–22:00",
     "openMaps": "View location on Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
@@ -93,7 +93,7 @@
       { "icon": "🛡️", "label": "Glass / Glass", "value": "Triple tempered", "note": "The floor uses a triple-layer tempered-glass construction; in 2015 the railing glass and floor material were fully replaced, balancing transparency with safe load-bearing." },
       { "icon": "🏔️", "label": "Location / Location", "value": "Highest point", "note": "Sits at the highest section of the Gyeongin Ara Waterway (경인아라뱃길) — the Gyeyangsan gorge — with excellent elevation and views over the gorge and waterway." },
       { "icon": "💡", "label": "Night lights / Lights", "value": "Night lighting", "note": "Railings, glass floor and Ara Falls are all scenically lit after dark, making it a popular night-out and photo spot in suburban Incheon." },
-      { "icon": "📍", "label": "Coordinates / Coords", "value": "37°34′N, 126°42′E", "note": "Plus Code: 8Q98HPF2+5H, Gyeyang-gu, Incheon. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon — next to the Gyeongin Ara Waterway." },
+      { "icon": "📍", "label": "Coordinates / Coords", "value": "HPF2+4F Gyeyang-gu, Incheon, South Korea", "note": "Plus Code: 8Q98HPF2+4F, Gyeyang-gu, Incheon. Address: San 77-9, Duksil-dong, Gyeyang-gu, Incheon — next to the Gyeongin Ara Waterway." },
       { "icon": "🎟️", "label": "Admission / Admission", "value": "Free", "note": "The observatory and on-site parking are both free, managed by K-water as part of the Gyeongin Ara Waterway — easy to drop by anytime." }
     ]
   },
@@ -516,7 +516,7 @@
   },
   "mapSection": {
     "title": "How to get here",
-    "subtitle": "San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea (Plus Code: 8Q98HPF2+5H)",
+    "subtitle": "San 77-9, Duksil-dong, Gyeyang-gu, Incheon, South Korea (Plus Code: 8Q98HPF2+4F)",
     "openMaps": "Open in Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66"
   },
@@ -682,6 +682,10 @@
           {
             "q": "What else is worth visiting nearby?",
             "a": "From AraMaru you can link Ara Falls (아라폭포), the Gyeongin Ara Waterway waterside path (수변 산책길), Gyeyangsan (계양산) and Gyeyang-area shops into a 'glass–falls–waterway–gorge' half-day water-heritage route."
+          },
+          {
+            "q": "Is Ara Falls free, and when does the water run?",
+            "a": "Ara Falls (아라폭포) is a free public waterscape a short walk along the waterway path from the glass deck. The water curtain runs year-round — water by day, and after dark it joins the observatory's night lighting. Since the deck is open until 22:00, evening is the best time to see both lit."
           }
         ]
       }

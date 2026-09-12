@@ -16,7 +16,7 @@ const { lang, messages } = getI18n(Astro.url);
 const e = messages.entity;
 const homeHref = `/${lang}`;
 
-const coords = `${attraction.latitude}° N, ${attraction.longitude}° E`;
+const coords = attraction.coordinateLabel;
 const fullAddress = `${attraction.streetAddress}, ${attraction.city}, ${attraction.stateProvince} ${attraction.postalCode}, ${attraction.country}`;
 
 const nearby = e.nearby ?? [];

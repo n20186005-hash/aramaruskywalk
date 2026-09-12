@@ -43,6 +43,7 @@ const jsonLd = {
   description: messages.meta.description,
   url: canonical,
   mainEntityOfPage: canonical,
+  inLanguage: htmlLang,
   image: attraction.images.map((src, i) => ({
     '@type': 'ImageObject',
     '@id': `${attraction.baseUrl}${src}`,
@@ -160,7 +161,7 @@ const breadcrumbLd = (() => {
 
     <!-- Canonical 规范网址 -->
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="zh" href={alts.zh} />
+    <link rel="alternate" hreflang="zh-CN" href={alts.zh} />
     <link rel="alternate" hreflang="en" href={alts.en} />
     <link rel="alternate" hreflang="ja" href={alts.ja} />
     <link rel="alternate" hreflang="ko" href={alts.ko} />

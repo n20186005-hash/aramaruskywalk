@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { languagesList } from '../i18n/ui';
+import { languagesList, htmlLangAttr } from '../i18n/ui';
 import { attraction } from '../config/attraction';
 
 /** 需要进入 sitemap 的静态页面（与 /[lang] 路由一一对应） */
@@ -18,10 +18,11 @@ export const GET: APIRoute = () => {
 
   const entries = ROUTES.flatMap((route) =>
     languagesList.map((lang) => {
+      // hreflang 值与页面 <html lang> / 页面内 hreflang 保持一致（zh -> zh-CN）
       const alternates = [
         ...languagesList.map(
           (alt) =>
-            `    <xhtml:link rel="alternate" hreflang="${alt}" href="${urlFor(alt, route.path)}" />`,
+            `    <xhtml:link rel="alternate" hreflang="${htmlLangAttr(alt)}" href="${urlFor(alt, route.path)}" />`,
         ),
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor('ko', route.path)}" />`,
       ].join('\n');

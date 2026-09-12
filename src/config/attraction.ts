@@ -57,9 +57,12 @@ export const attraction = {
   /** Plus Code（Google Maps 本地码 HPF2+4F） */
   plusCode: '8Q98HPF2+4F',
 
-  /** 纬度 / 经度（取自 HPF2+4F 网格中心） */
+  /** 纬度 / 经度（取自 HPF2+4F 网格中心，仅用于机器可读的 geo 元数据） */
   latitude: 37.5728,
   longitude: 126.7012,
+
+  /** 展示用坐标串（Google Maps Plus Code + 行政区，页面统一显示此值） */
+  coordinateLabel: 'HPF2+4F Gyeyang-gu, Incheon, South Korea',
 
   /** 联系电话（K-water 阿拉航道代表号） */
   telephone: '+82-1899-3650',

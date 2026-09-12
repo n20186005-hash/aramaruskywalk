@@ -1,0 +1,64 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { lang, messages } = getI18n(Astro.url);
+const h = messages.guide.history;
+
+/** 区分「有文献记载」与「地方口传」两类内容，视觉上给出明确标识 */
+const badgeStyle = (badge: string) => {
+  const documented = badge.includes('Documented') || badge.includes('기록') || badge.includes('文献') || badge.includes('記録');
+  return documented
+    ? 'background: color-mix(in srgb, #4aa3a3 18%, transparent); color: #3f8f8f;'
+    : 'background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent);';
+};
+---
+
+<section id="history-story" class="section-padding" style="background: var(--bg-primary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{h.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{h.subtitle}</p>
+    </div>
+
+    <div class="rounded-3xl border p-6 md:p-9 mb-8" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+      <h3 class="font-display text-xl sm:text-2xl font-semibold mb-7" style="color: var(--text-primary);">{h.timelineTitle}</h3>
+      <ol class="relative">
+        <span class="absolute left-[0.4rem] top-2 bottom-2 w-px hidden sm:block" style="background: var(--border-color);" aria-hidden="true"></span>
+        {h.timeline.map((item: any) => (
+          <li class="flex flex-col sm:flex-row gap-2 sm:gap-6 pb-7 last:pb-0 relative">
+            <span class="hidden sm:block absolute left-0 top-1.5 w-3.5 h-3.5 rounded-full border-2" style="background: var(--bg-primary); border-color: var(--accent);" aria-hidden="true"></span>
+            <span class="sm:pl-8 sm:w-[11rem] flex-none text-sm font-semibold" style="color: var(--accent);">{item.year}</span>
+            <span class="min-w-0">
+              <span class="block font-semibold text-base mb-1.5" style="color: var(--text-primary);">{item.title}</span>
+              <span class="block text-sm leading-relaxed" style="color: var(--text-secondary);">{item.text}</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <h3 class="font-display text-xl sm:text-2xl font-semibold mb-5" style="color: var(--text-primary);">{h.storiesTitle}</h3>
+    <div class="grid sm:grid-cols-2 gap-5 mb-8">
+      {h.stories.map((story: any) => (
+        <article class="rounded-2xl border p-5 md:p-6 flex flex-col" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <span class="self-start text-[0.68rem] font-semibold uppercase tracking-[0.14em] px-2.5 py-1 rounded-full mb-3.5" style={badgeStyle(story.badge)}>{story.badge}</span>
+          <h4 class="font-display text-lg font-semibold mb-2.5 leading-snug" style="color: var(--text-primary);">{story.title}</h4>
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{story.text}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="rounded-3xl border p-6 md:p-8" style="background: var(--bg-secondary); border-color: var(--border-color);">
+      <h3 class="font-display text-lg sm:text-xl font-semibold mb-6" style="color: var(--text-primary);">{h.contextTitle}</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        {h.context.map((item: any) => (
+          <div>
+            <h4 class="font-semibold text-sm mb-2" style="color: var(--accent);">{item.title}</h4>
+            <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">{item.text}</p>
+          </div>
+        ))}
+      </div>
+      <p class="mt-6 pt-5 border-t text-xs leading-relaxed" style="color: var(--text-muted); border-color: var(--border-color);">{h.note}</p>
+    </div>
+  </div>
+</section>

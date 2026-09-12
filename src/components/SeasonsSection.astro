@@ -1,0 +1,84 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { messages } = getI18n(Astro.url);
+const s = messages.guide.seasons;
+---
+
+<section id="seasons" class="section-padding" style="background: var(--bg-primary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-10">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{s.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{s.subtitle}</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+      {s.rows.map((row: any) => (
+        <article class="rounded-2xl border p-5 flex flex-col" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <div class="flex items-start justify-between gap-3 mb-3">
+            <div>
+              <div class="text-2xl leading-none mb-2">{row.icon}</div>
+              <h3 class="font-display text-xl font-semibold" style="color: var(--text-primary);">{row.season}</h3>
+              <p class="text-xs mt-0.5" style="color: var(--text-muted);">{row.period}</p>
+            </div>
+          </div>
+          <p class="text-xs uppercase tracking-[0.14em] mb-1" style="color: var(--text-muted);">{s.cols.index}</p>
+          <p class="text-sm font-semibold mb-1" style="color: var(--accent);">{row.index}</p>
+          <p class="text-xs mb-3" style="color: var(--text-muted);">{row.indexNote}</p>
+          <p class="text-sm leading-relaxed mt-auto" style="color: var(--text-secondary);">{row.caution}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="rounded-2xl border overflow-x-auto" style="background: var(--card-bg); border-color: var(--border-color);">
+      <table class="w-full text-sm min-w-[58rem] border-collapse">
+        <thead>
+          <tr style="background: color-mix(in srgb, var(--accent) 8%, transparent);">
+            <th class="sea-th text-left">{s.cols.season}</th>
+            <th class="sea-th text-left">{s.cols.weather}</th>
+            <th class="sea-th text-left">{s.cols.water}</th>
+            <th class="sea-th text-left">{s.cols.wildlife}</th>
+            <th class="sea-th text-center">{s.cols.index}</th>
+            <th class="sea-th text-left">{s.cols.caution}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {s.rows.map((row: any) => (
+            <tr style="border-top: 1px solid var(--border-color);">
+              <td class="sea-td whitespace-nowrap align-top">
+                <span class="text-lg mr-1">{row.icon}</span>
+                <span class="font-semibold" style="color: var(--text-primary);">{row.season}</span>
+                <span class="block text-xs mt-1" style="color: var(--text-muted);">{row.period}</span>
+              </td>
+              <td class="sea-td align-top" style="color: var(--text-secondary);">{row.weather}</td>
+              <td class="sea-td align-top" style="color: var(--text-secondary);">{row.water}</td>
+              <td class="sea-td align-top" style="color: var(--text-secondary);">{row.wildlife}</td>
+              <td class="sea-td align-top text-center whitespace-nowrap">
+                <span class="block font-semibold" style="color: var(--accent);">{row.index}</span>
+                <span class="block text-xs mt-1" style="color: var(--text-muted);">{row.indexNote}</span>
+              </td>
+              <td class="sea-td align-top" style="color: var(--text-secondary);">{row.caution}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="mt-6 text-xs leading-relaxed max-w-4xl" style="color: var(--text-muted);">{s.methodNote}</p>
+  </div>
+</section>
+
+<style is:global>
+  .sea-th {
+    padding: 0.8rem 0.9rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+  .sea-td {
+    padding: 0.85rem 0.9rem;
+    line-height: 1.65;
+  }
+</style>

@@ -1,0 +1,5 @@
+# Cloudflare Workers 静态资源忽略清单
+# 构建产物 dist/ 同时包含静态页面与 Worker 服务端代码，
+# 这里显式排除服务端产物，避免私有代码被当作静态资源对外暴露。
+_worker.js
+_routes.json

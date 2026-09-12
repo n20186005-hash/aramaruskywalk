@@ -1,0 +1,206 @@
+---
+/**
+ * 单景点 SEO 实体绑定区块
+ * ---------------------------------------------------------------
+ * 把域名含义（shortName）与官方全称（fullName）在语义层面等同，
+ * 并围绕「位置 / 周边 / 历史」建立标题层级与地理面包屑：
+ *   H2.1 About {{ATTRACTION_FULL_NAME}}
+ *   H2.2 Location & How to Visit {{ATTRACTION_SHORT_NAME}} in {{CITY_NAME}}
+ *   H2.3 Landmarks & Attractions Around {{ATTRACTION_SHORT_NAME}}
+ *   H2.4 History & Significance of {{ATTRACTION_FULL_NAME}}
+ */
+import { getI18n } from '../i18n/ui';
+import { attraction } from '../config/attraction';
+
+const { lang, messages } = getI18n(Astro.url);
+const e = messages.entity;
+const homeHref = `/${lang}`;
+
+const coords = `${attraction.latitude}° N, ${attraction.longitude}° E`;
+const fullAddress = `${attraction.streetAddress}, ${attraction.city}, ${attraction.stateProvince} ${attraction.postalCode}, ${attraction.country}`;
+
+const nearby = e.nearby ?? [];
+
+const hierarchy = [
+  { name: attraction.fullName, href: homeHref },
+  { name: attraction.city, href: `/${lang}#map` },
+  { name: attraction.stateProvince, href: `/${lang}#transport` },
+  { name: attraction.country, href: attraction.officialTourism.homepage },
+];
+---
+
+<section id="attraction" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <!-- ============ H2.1 About {{ATTRACTION_FULL_NAME}} ============ -->
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-5" style="color: var(--text-primary);">
+      {e.headings.about}
+    </h2>
+
+    <p class="text-lg leading-relaxed mb-8 max-w-4xl" style="color: var(--text-secondary);">
+      {e.welcome}
+    </p>
+
+    <!-- 主视觉图：Alt 强制实体语义命名 -->
+    <figure class="rounded-2xl overflow-hidden border mb-10" style="border-color: var(--border-color); background: var(--bg-tertiary);">
+      <img
+        src={attraction.heroImage}
+        alt={e.heroImageAlt}
+        width={attraction.heroImageWidth}
+        height={attraction.heroImageHeight}
+        loading="eager"
+        decoding="async"
+        class="w-full h-auto block"
+      />
+      <figcaption class="px-4 py-3 text-xs sm:text-sm" style="color: var(--text-muted);">
+        {e.imageCaption} · <span>{e.imageCreditTitle}</span>
+      </figcaption>
+    </figure>
+
+    <!-- 地理面包屑与归属层级 -->
+    <div class="rounded-2xl p-5 border mb-10" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+      <p class="text-xs uppercase tracking-[0.18em] font-semibold mb-3" style="color: var(--accent);">{e.breadcrumbTitle}</p>
+      <nav aria-label={e.breadcrumbTitle}>
+        <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm" style="color: var(--text-secondary);">
+          {hierarchy.map((node, i) => (
+            <li class="inline-flex items-center gap-2">
+              {i > 0 && <span aria-hidden="true" style="color: var(--text-muted);">→</span>}
+              <a
+                href={node.href}
+                class="hover:opacity-70"
+                style="color: var(--text-primary);"
+                {...(i === hierarchy.length - 1 ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              >
+                {node.name}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </div>
+
+    <!-- 实体档案（结构化键值） -->
+    <div class="rounded-2xl p-6 border mb-16" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+      <h3 class="font-semibold text-lg mb-5" style="color: var(--text-primary);">{e.facts.title}</h3>
+      <dl class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 text-sm">
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.address}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{fullAddress}</dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.region}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">
+            {attraction.city}, {attraction.stateProvince}, {attraction.country} ({attraction.countryCode})
+          </dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.coords}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{coords}</dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.plusCode}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{attraction.plusCode}</dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.phone}</dt>
+          <dd>
+            <a href={`tel:${attraction.telephone.replace(/[^0-9+]/g, '')}`} class="hover:opacity-70" style="color: var(--accent);">
+              {attraction.telephone}
+            </a>
+          </dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.type}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{e.typeValue}</dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.hours}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{attraction.opens}–{attraction.closes}</dd>
+        </div>
+        <div>
+          <dt class="mb-1" style="color: var(--text-muted);">{e.facts.admission}</dt>
+          <dd style="color: var(--text-secondary);" class="leading-relaxed">{e.admissionValue}</dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- ============ H2.2 Location & How to Visit {{ATTRACTION_SHORT_NAME}} in {{CITY_NAME}} ============ -->
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-5" style="color: var(--text-primary);">
+      {e.headings.location}
+    </h2>
+    <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-4xl" style="color: var(--text-secondary);">
+      {e.locationIntro}
+    </p>
+
+    <div class="grid lg:grid-cols-[1.35fr_0.65fr] gap-6 mb-8">
+      <div class="map-container overflow-hidden border" style="border-color: var(--map-border);">
+        <iframe
+          src={attraction.mapsEmbedSrc}
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title={`${attraction.fullName} (${attraction.koreanName}) — ${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`}
+        ></iframe>
+      </div>
+
+      <div class="rounded-2xl p-5 border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+        <p class="text-xs uppercase tracking-[0.18em] font-semibold mb-3" style="color: var(--accent);">{e.facts.address}</p>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">{fullAddress}</p>
+        <p class="text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">{e.facts.plusCode}: <span style="color: var(--text-primary);">{attraction.plusCode}</span></p>
+        <a
+          href={attraction.mapsShareUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1 text-sm font-semibold hover:opacity-70"
+          style="color: var(--accent);"
+        >
+          📍 Google Maps ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- 权威出站链接（政府 / 官方旅游局：.go.kr / .or.kr） -->
+    <p class="text-sm leading-relaxed mb-16" style="color: var(--text-secondary);">
+      {e.officialPortal.text}
+      <a href={attraction.officialTourism.url} target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70" style="color: var(--accent);">
+        {e.officialPortal.label}
+      </a>.
+    </p>
+
+    <!-- ============ H2.3 Landmarks & Attractions Around {{ATTRACTION_SHORT_NAME}} ============ -->
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-5" style="color: var(--text-primary);">
+      {e.headings.landmarks}
+    </h2>
+    <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-4xl" style="color: var(--text-secondary);">
+      {e.nearbyIntro}
+    </p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+      {nearby.map((item) => (
+        <a
+          href={item.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block rounded-2xl p-5 border h-full transition hover:-translate-y-1 hover:shadow-lg"
+          style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow); color: var(--text-primary);"
+        >
+          <h3 class="font-semibold text-base mb-2" style="color: var(--text-primary);">{item.name} ↗</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{item.note}</p>
+        </a>
+      ))}
+    </div>
+
+    <!-- ============ H2.4 History & Significance of {{ATTRACTION_FULL_NAME}} ============ -->
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-5" style="color: var(--text-primary);">
+      {e.headings.history}
+    </h2>
+    <p class="text-base sm:text-lg leading-relaxed mb-6 max-w-4xl" style="color: var(--text-secondary);">
+      {e.historyIntro}
+    </p>
+    <a href={`/${lang}#history`} class="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70" style="color: var(--accent);">
+      {e.historyCta} →
+    </a>
+  </div>
+</section>

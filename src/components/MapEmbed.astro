@@ -1,8 +1,9 @@
 ---
 import { getI18n } from '../i18n/ui';
+import { attraction } from '../config/attraction';
 const { messages } = getI18n(Astro.url);
 const m = messages.mapSection;
-const embedUrl = 'https://www.google.com/maps?q=%EC%95%84%EB%9D%BC%EB%A7%88%EB%A3%A8+%EC%A0%84%EB%A7%9D%EB%8C%80&output=embed';
+const e = messages.entity;
 ---
 
 <section id="map" class="section-padding" style="background: var(--bg-secondary);">
@@ -10,16 +11,18 @@ const embedUrl = 'https://www.google.com/maps?q=%EC%95%84%EB%9D%BC%EB%A7%88%EB%A
     <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3 text-center" style="color: var(--text-primary);">{m.title}</h2>
     <p class="text-center text-base sm:text-lg mb-8" style="color: var(--text-secondary);">{m.subtitle}</p>
 
+    <!-- Google 地图嵌入（{{MAPS_EMBED_SRC}}） -->
     <div class="map-container overflow-hidden border" style="border-color: var(--map-border);">
       <iframe
-        src={embedUrl}
+        src={attraction.mapsEmbedSrc}
         class="w-full h-[320px] sm:h-[420px]"
         width="100%"
         height="420"
         style="border:0;"
         loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title={m.title}
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"
+        title={`${attraction.fullName} (${attraction.koreanName}) — ${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`}
       ></iframe>
     </div>
 
@@ -28,5 +31,13 @@ const embedUrl = 'https://www.google.com/maps?q=%EC%95%84%EB%9D%BC%EB%A7%88%EB%A
         📍 {m.openMaps}
       </a>
     </div>
+
+    <!-- 权威出站链接（政府 / 官方旅游局） -->
+    <p class="text-center text-sm leading-relaxed mt-6" style="color: var(--text-secondary);">
+      {e.officialPortal.text}
+      <a href={attraction.officialTourism.url} target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70" style="color: var(--accent);">
+        {e.officialPortal.label}
+      </a>.
+    </p>
   </div>
 </section>

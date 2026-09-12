@@ -1,0 +1,60 @@
+{
+  "id": "/?source=pwa",
+  "name": "AraMaru Skywalk (아라마루 전망대) — Visitor Guide & Location",
+  "short_name": "AraMaru Skywalk",
+  "description": "Visitor guide to AraMaru Skywalk (아라마루 전망대), the circular glass observation deck over the Gyeongin Ara Waterway in Gyeyang-gu, Incheon, South Korea. Location, map, opening hours, transport and photo spots.",
+  "start_url": "/ko/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#0f2015",
+  "theme_color": "#0f2015",
+  "lang": "ko",
+  "dir": "ltr",
+  "categories": ["travel", "navigation", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Transport & directions",
+      "short_name": "Transport",
+      "url": "/ko/#transport"
+    },
+    {
+      "name": "Location & map",
+      "short_name": "Map",
+      "url": "/ko/#map"
+    },
+    {
+      "name": "Photo gallery",
+      "short_name": "Gallery",
+      "url": "/ko/#gallery"
+    }
+  ],
+  "prefer_related_applications": false
+}

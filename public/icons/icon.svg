@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="AraMaru Skywalk (아라마루 전망대) app icon">
+  <defs>
+    <linearGradient id="icBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16452c" />
+      <stop offset="1" stop-color="#0b1a12" />
+    </linearGradient>
+    <linearGradient id="icWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5aa7bd" />
+      <stop offset="1" stop-color="#2f7c95" />
+    </linearGradient>
+    <radialGradient id="icGlow" cx="0.5" cy="0.06" r="0.62">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="icInner">
+      <circle cx="256" cy="233" r="121" />
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#icBg)" />
+  <rect width="512" height="512" fill="url(#icGlow)" />
+  <g clip-path="url(#icInner)">
+    <circle cx="256" cy="233" r="121" fill="#ffffff" fill-opacity="0.14" />
+    <rect x="120" y="233" width="272" height="140" fill="url(#icWater)" />
+  </g>
+  <circle cx="256" cy="233" r="134" fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="26" />
+  <circle cx="256" cy="178" r="20" fill="#e3913f" />
+</svg>

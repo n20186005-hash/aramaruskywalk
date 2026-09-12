@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare Workers 部署配置：
+  // - 静态页面（/zh /en /ja /ko、图片、_astro 资源）由边缘静态资源直接返回；
+  // - 未命中静态资源的请求（如 /api/weather.json）交给 Worker 运行时按需渲染。
+  "name": "aramaruskywalk",
+  "compatibility_date": "2025-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // Astro Cloudflare 适配器（v12）构建生成的 Worker 入口
+  "main": "./dist/_worker.js/index.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  // 关闭预览 URL，避免产生多余的公开预览地址
+  "preview_urls": false
+  // 自定义域名绑定（暂未启用）：
+  // 根域名 aramaruskywalk.com 在 DNS 中已存在「外部托管（externally managed）」记录，
+  // 且当前部署凭证没有 DNS 写权限，无法自动接管。
+  // 处理方式：先在 Cloudflare 控制台删除该域名的既有 A/CNAME 记录，
+  // 再取消下面 routes 的注释并重新 `npm run cf:deploy`。
+  // "routes": [
+  //   { "pattern": "aramaruskywalk.com", "custom_domain": true }
+  // ]
+}

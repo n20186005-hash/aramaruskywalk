@@ -1,13 +1,19 @@
 ---
 import { getI18n } from '../i18n/ui';
+import { attraction } from '../config/attraction';
 const { messages } = getI18n(Astro.url);
 const g = messages.gallery;
+const e = messages.entity;
 const totalImages = 23;
 const images = Array.from({ length: totalImages }, (_, i) => {
   const n = String(i + 1);
-  return `/gallery/aramaru-skywalk-${n}.jpg`;
+  return `/gallery/aramaru-skywalk-gallery-${n}.jpg`;
 });
-const photoAlts = g.photoAlts ?? images.map(() => g.photoAlt);
+// 图片 Alt 语义绑定：每张图的 Alt 都强制带上实体全称、韩文名与所在城市/国家
+const entitySuffix = `${attraction.fullName} (${attraction.koreanName}) · ${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`;
+const photoAlts = (g.photoAlts ?? images.map(() => g.photoAlt)).map(
+  (alt: string) => `${alt} — ${entitySuffix}`,
+);
 ---
 
 <section id="gallery" class="section-padding" style="background: var(--bg-secondary);">
@@ -28,6 +34,11 @@ const photoAlts = g.photoAlts ?? images.map(() => g.photoAlt);
         📍 {g.viewAll}
       </a>
     </div>
+
+    <!-- 图片产权与版权声明 -->
+    <p class="text-center text-xs leading-relaxed mt-8 max-w-3xl mx-auto" style="color: var(--text-muted);">
+      <span class="font-medium" style="color: var(--text-secondary);">{e.imageCreditTitle}：</span>{e.imageCredit}
+    </p>
   </div>
 </section>
 

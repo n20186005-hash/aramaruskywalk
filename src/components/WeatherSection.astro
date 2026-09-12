@@ -1,0 +1,547 @@
+---
+import { getI18n, htmlLangAttr } from '../i18n/ui';
+
+const { lang, messages } = getI18n(Astro.url);
+const w = messages.guide.weather;
+
+/** 传给浏览器端渲染脚本的文案与配置包 */
+const wxPack = {
+  endpoint: '/api/weather.json',
+  locale: htmlLangAttr(lang),
+  labels: w.labels,
+  adviceNotes: w.adviceNotes,
+  adviceTitle: w.adviceTitle,
+  umbrella: w.umbrella,
+  units: w.units,
+  codes: w.codes,
+  loading: w.loading,
+  unavailable: w.unavailable,
+  stickyNote: w.stickyNote,
+  dayToday: w.dayToday,
+  dayTomorrow: w.dayTomorrow,
+};
+---
+
+<section id="weather" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-10">
+      <p class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] mb-4 px-3 py-1.5 rounded-full border" style="color: var(--accent); border-color: var(--border-color);">
+        <span class="wx-dot"></span>{w.badge}
+      </p>
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{w.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{w.subtitle}</p>
+    </div>
+
+    <div class="rounded-3xl border overflow-hidden" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-baseline justify-between gap-3 mb-6">
+          <h3 class="font-display text-xl sm:text-2xl font-semibold" style="color: var(--text-primary);">{w.nowTitle}</h3>
+          <p class="text-xs" id="wx-updated" style="color: var(--text-muted);">{w.loading}</p>
+        </div>
+
+        <div id="wx-live">
+          <div class="wx-current">
+            <div class="wx-current-main">
+              <span class="wx-big-icon" id="wx-icon">🌤️</span>
+              <div class="min-w-0">
+                <p class="wx-temp" id="wx-temp">—</p>
+                <p class="wx-code" id="wx-code">{w.loading}</p>
+                <p class="wx-feels" id="wx-feels"></p>
+              </div>
+            </div>
+            <dl class="wx-metrics" id="wx-metrics"></dl>
+          </div>
+
+          <div class="wx-advice" id="wx-advice" hidden></div>
+
+          <div class="mt-8">
+            <h4 class="wx-subtitle">{w.hourlyTitle}</h4>
+            <div class="wx-strip-wrap">
+              <div class="wx-strip" id="wx-hourly"></div>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <h4 class="wx-subtitle">{w.forecastTitle}</h4>
+            <p class="wx-hint mb-4">{w.forecastHint}</p>
+            <div id="wx-days"></div>
+          </div>
+        </div>
+
+        <p class="mt-6 text-xs leading-relaxed" style="color: var(--text-muted);">{w.glassNote}</p>
+      </div>
+    </div>
+
+    <div class="mt-12">
+      <div class="max-w-3xl mb-6">
+        <h3 class="font-display text-2xl sm:text-3xl font-semibold mb-2" style="color: var(--text-primary);">{w.climateTitle}</h3>
+        <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);">{w.climateHint}</p>
+      </div>
+
+      <div class="rounded-2xl border overflow-x-auto" style="background: var(--card-bg); border-color: var(--border-color);">
+        <table class="w-full text-sm min-w-[46rem] border-collapse">
+          <thead>
+            <tr style="background: color-mix(in srgb, var(--accent) 8%, transparent);">
+              <th class="wx-th text-left">{w.climateCols.month}</th>
+              <th class="wx-th text-right">{w.climateCols.temp}</th>
+              <th class="wx-th text-right">{w.climateCols.precip}</th>
+              <th class="wx-th text-center">{w.climateCols.score}</th>
+              <th class="wx-th text-left">{w.climateCols.note}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {w.climate.map((row: any) => (
+              <tr class="wx-tr" style="border-top: 1px solid var(--border-color);">
+                <td class="wx-td font-semibold whitespace-nowrap" style="color: var(--text-primary);">{row.m}</td>
+                <td class="wx-td text-right whitespace-nowrap" style="color: var(--text-secondary);">{row.t}</td>
+                <td class="wx-td text-right whitespace-nowrap" style="color: var(--text-secondary);">{row.p}</td>
+                <td class="wx-td text-center whitespace-nowrap" style="color: var(--accent);">{row.score}</td>
+                <td class="wx-td" style="color: var(--text-secondary);">{row.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  .wx-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 999px;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent);
+  }
+  .wx-current {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .wx-current-main {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .wx-big-icon {
+    font-size: 3rem;
+    line-height: 1;
+  }
+  .wx-temp {
+    font-family: var(--font-display, inherit);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--text-primary);
+  }
+  .wx-code {
+    margin-top: 0.35rem;
+    font-size: 1rem;
+    color: var(--text-secondary);
+  }
+  .wx-feels {
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+  .wx-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 1rem;
+  }
+  .wx-metric {
+    border: 1px solid var(--border-color);
+    border-radius: 0.9rem;
+    padding: 0.6rem 0.75rem;
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+  .wx-metric dt {
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .wx-metric dd {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-top: 0.15rem;
+  }
+  .wx-subtitle {
+    font-family: var(--font-display, inherit);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.6rem;
+  }
+  .wx-hint {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+  .wx-strip-wrap {
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+  }
+  .wx-strip {
+    display: flex;
+    gap: 0.5rem;
+    min-width: max-content;
+  }
+  .wx-hour {
+    width: 4.25rem;
+    flex: none;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 0.85rem;
+    padding: 0.55rem 0.35rem;
+    background: var(--bg-primary);
+  }
+  .wx-hour span {
+    display: block;
+  }
+  .wx-hour-h {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+  .wx-hour-i {
+    font-size: 1.1rem;
+    margin: 0.25rem 0;
+  }
+  .wx-hour-t {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+  .wx-hour-p {
+    font-size: 0.68rem;
+    color: var(--accent);
+    margin-top: 0.15rem;
+  }
+  .wx-day {
+    display: grid;
+    grid-template-columns: 3.6rem 1.85rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--border-color);
+  }
+  .wx-day:first-child {
+    border-top: none;
+  }
+  .wx-day-date {
+    line-height: 1.15;
+  }
+  .wx-dow {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  .wx-dnum {
+    display: block;
+    font-size: 0.68rem;
+    color: var(--text-muted);
+  }
+  .wx-day-icon {
+    font-size: 1.25rem;
+    text-align: center;
+  }
+  .wx-day-body {
+    min-width: 0;
+  }
+  .wx-day-text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+  .wx-day-pop {
+    font-size: 0.7rem;
+    color: var(--accent);
+    margin-left: 0.35rem;
+  }
+  .wx-day-bar {
+    position: relative;
+    height: 0.3rem;
+    border-radius: 999px;
+    margin-top: 0.4rem;
+    background: color-mix(in srgb, var(--text-muted) 25%, transparent);
+  }
+  .wx-day-bar i {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 45%, #6ec3d8));
+  }
+  .wx-day-temp {
+    text-align: right;
+    white-space: nowrap;
+    font-size: 0.9rem;
+  }
+  .wx-day-temp b {
+    color: var(--text-primary);
+  }
+  .wx-day-temp span {
+    color: var(--text-muted);
+    margin-left: 0.3rem;
+  }
+  .wx-advice {
+    margin-top: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    padding: 1rem 1.15rem;
+    background: color-mix(in srgb, var(--accent) 7%, transparent);
+  }
+  .wx-advice-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+  }
+  .wx-advice ul {
+    margin-top: 0.6rem;
+    display: grid;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+  .wx-advice li {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .wx-th {
+    padding: 0.75rem 0.9rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+  .wx-td {
+    padding: 0.7rem 0.9rem;
+    vertical-align: top;
+  }
+  .wx-tr:hover {
+    background: color-mix(in srgb, var(--accent) 4%, transparent);
+  }
+  @media (min-width: 768px) {
+    .wx-current {
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+      align-items: center;
+    }
+    .wx-metrics {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .wx-day {
+      grid-template-columns: 4.5rem 2.25rem minmax(0, 1fr) 5.5rem;
+      gap: 1rem;
+    }
+  }
+</style>
+
+<script is:inline define:vars={{ wxPack }}>
+  (function () {
+    var pack = wxPack;
+    var live = document.getElementById('wx-live');
+    var updated = document.getElementById('wx-updated');
+    var iconEl = document.getElementById('wx-icon');
+    var tempEl = document.getElementById('wx-temp');
+    var codeEl = document.getElementById('wx-code');
+    var feelsEl = document.getElementById('wx-feels');
+    var metricsEl = document.getElementById('wx-metrics');
+    var adviceEl = document.getElementById('wx-advice');
+    var hourlyEl = document.getElementById('wx-hourly');
+    var daysEl = document.getElementById('wx-days');
+    if (!live || !pack) return;
+
+    var ICONS = {
+      0: '☀️', 1: '🌤️', 2: '⛅', 3: '☁️',
+      45: '🌫️', 48: '🌫️',
+      51: '🌦️', 53: '🌦️', 55: '🌦️', 56: '🌧️', 57: '🌧️',
+      61: '🌧️', 63: '🌧️', 65: '🌧️', 66: '🌧️', 67: '🌧️',
+      71: '❄️', 73: '❄️', 75: '❄️', 77: '🌨️',
+      80: '🌦️', 81: '🌧️', 82: '🌧️', 85: '🌨️', 86: '🌨️',
+      95: '⛈️', 96: '⛈️', 99: '⛈️'
+    };
+
+    function icon(code) {
+      return ICONS[code] || '🌡️';
+    }
+    function text(code) {
+      var t = pack.codes[String(code)];
+      return t || '—';
+    }
+    function num(v) {
+      return typeof v === 'number' && isFinite(v) ? v : null;
+    }
+    function round(v) {
+      var n = num(v);
+      return n === null ? null : Math.round(n);
+    }
+    function deg(v, digits) {
+      var n = num(v);
+      if (n === null) return '—';
+      return (digits ? n.toFixed(digits) : String(Math.round(n))) + pack.units.temp;
+    }
+    function unit(v, suffix, digits) {
+      var n = num(v);
+      if (n === null) return '—';
+      return (digits ? n.toFixed(digits) : String(Math.round(n))) + ' ' + suffix;
+    }
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function dayName(iso, index) {
+      if (index === 0) return pack.dayToday;
+      if (index === 1) return pack.dayTomorrow;
+      try {
+        var d = new Date(iso + 'T12:00:00');
+        return new Intl.DateTimeFormat(pack.locale, { weekday: 'short' }).format(d);
+      } catch (e) {
+        return '';
+      }
+    }
+    function shortDate(iso) {
+      var parts = String(iso).split('-');
+      if (parts.length < 3) return '';
+      return Number(parts[1]) + '/' + Number(parts[2]);
+    }
+    function hourLabel(iso) {
+      var t = String(iso).split('T')[1];
+      return t ? t.slice(0, 2) + ':00' : '';
+    }
+
+    function metric(label, value) {
+      return '<div class="wx-metric"><dt>' + esc(label) + '</dt><dd>' + esc(value) + '</dd></div>';
+    }
+
+    function renderAdvice(current, days) {
+      var notes = [];
+      var today = days[0] || {};
+      var pop = num(today.precipitationProbability);
+      var rain = num(today.precipitationSum) || 0;
+      var gust = num(current.windGust);
+      var feels = num(current.apparent);
+      var code = current.code;
+      var snow = code >= 71 && code <= 77;
+      var freezing = code === 48 || code === 56 || code === 57 || code === 66 || code === 67;
+
+      var umbrella = rain >= 0.5 || (pop !== null && pop >= 50) || (code >= 51 && code <= 67) || (code >= 80 && code <= 82) || snow;
+      notes.push('<li><span>☂️</span><span>' + esc(umbrella ? pack.umbrella.yes : pack.umbrella.no) + '</span></li>');
+
+      var wet = rain >= 0.5 || (pop !== null && pop >= 40);
+      notes.push(
+        wet
+          ? '<li><span>🌧️</span><span>' + esc(pack.adviceNotes.rain) + '</span></li>'
+          : '<li><span>🌤️</span><span>' + esc(pack.adviceNotes.rainLow) + '</span></li>'
+      );
+
+      var extra = 0;
+      if (gust !== null && gust >= 40) { notes.push('<li><span>💨</span><span>' + esc(pack.adviceNotes.wind) + '</span></li>'); extra++; }
+      if (feels !== null && feels >= 30) { notes.push('<li><span>🥵</span><span>' + esc(pack.adviceNotes.heat) + '</span></li>'); extra++; }
+      if (feels !== null && feels <= -3) { notes.push('<li><span>🥶</span><span>' + esc(pack.adviceNotes.cold) + '</span></li>'); extra++; }
+      if (snow || freezing || (feels !== null && feels <= 0)) { notes.push('<li><span>🧊</span><span>' + esc(pack.adviceNotes.ice) + '</span></li>'); extra++; }
+      if (num(today.uvMax) !== null && num(today.uvMax) >= 7) { notes.push('<li><span>🕶️</span><span>' + esc(pack.adviceNotes.uv) + '</span></li>'); extra++; }
+      if (current.isDay === false) { notes.push('<li><span>🌙</span><span>' + esc(pack.adviceNotes.night) + '</span></li>'); extra++; }
+      if (extra === 0) notes.push('<li><span>✅</span><span>' + esc(pack.adviceNotes.good) + '</span></li>');
+
+      adviceEl.innerHTML =
+        '<div class="wx-advice-head"><span>🧭</span><span>' + esc(pack.adviceTitle) + '</span></div>' +
+        '<ul>' + notes.join('') + '</ul>';
+      adviceEl.hidden = false;
+    }
+
+    function render(data) {
+      var current = data.current;
+      if (!data.ok || !current) {
+        codeEl.textContent = pack.unavailable;
+        updated.textContent = '';
+        return;
+      }
+
+      iconEl.textContent = icon(current.code);
+      tempEl.textContent = deg(current.temp, 1);
+      codeEl.textContent = text(current.code);
+      feelsEl.textContent = pack.labels.feelsLike + ' ' + deg(current.apparent, 1);
+
+      var days = data.days || [];
+      var hours = data.hours || [];
+      var today = days[0] || {};
+
+      metricsEl.innerHTML = [
+        metric(pack.labels.humidity, unit(current.humidity, pack.units.percent)),
+        metric(pack.labels.wind, unit(current.windSpeed, pack.units.wind, 1)),
+        metric(pack.labels.gust, unit(current.windGust, pack.units.wind, 1)),
+        metric(pack.labels.probability, unit(today.precipitationProbability, pack.units.percent)),
+        metric(pack.labels.cloud, unit(current.cloudCover, pack.units.percent)),
+        metric(pack.labels.pressure, unit(current.pressure, pack.units.hpa, 1)),
+        metric(pack.labels.sunrise, esc(today.sunrise || '—')),
+        metric(pack.labels.sunset, esc(today.sunset || '—'))
+      ].join('');
+
+      hourlyEl.innerHTML = hours.map(function (h) {
+        var p = round(h.precipitationProbability);
+        return '<div class="wx-hour">' +
+          '<span class="wx-hour-h">' + esc(hourLabel(h.time)) + '</span>' +
+          '<span class="wx-hour-i">' + icon(h.code) + '</span>' +
+          '<span class="wx-hour-t">' + deg(h.temp) + '</span>' +
+          '<span class="wx-hour-p">' + (p === null ? '&nbsp;' : '💧' + p + '%') + '</span>' +
+          '</div>';
+      }).join('');
+
+      var lows = [], highs = [];
+      days.forEach(function (d) {
+        var lo = num(d.tempMin), hi = num(d.tempMax);
+        if (lo !== null) lows.push(lo);
+        if (hi !== null) highs.push(hi);
+      });
+      var lo = lows.length ? Math.min.apply(null, lows) : 0;
+      var hi = highs.length ? Math.max.apply(null, highs) : 1;
+      var span = hi - lo || 1;
+
+      daysEl.innerHTML = days.map(function (d, i) {
+        var mn = num(d.tempMin), mx = num(d.tempMax);
+        var left = mn === null ? 0 : ((mn - lo) / span) * 100;
+        var width = mn === null || mx === null ? 0 : Math.max(4, ((mx - mn) / span) * 100);
+        var p = round(d.precipitationProbability);
+        return '<div class="wx-day">' +
+          '<div class="wx-day-date"><span class="wx-dow">' + esc(dayName(d.date, i)) + '</span><span class="wx-dnum">' + esc(shortDate(d.date)) + '</span></div>' +
+          '<div class="wx-day-icon">' + icon(d.code) + '</div>' +
+          '<div class="wx-day-body">' +
+          '<div class="wx-day-text">' + esc(text(d.code)) +
+          (p === null ? '' : '<span class="wx-day-pop">💧' + p + '%</span>') + '</div>' +
+          '<div class="wx-day-bar"><i style="left:' + left.toFixed(1) + '%;width:' + width.toFixed(1) + '%"></i></div>' +
+          '</div>' +
+          '<div class="wx-day-temp"><b>' + deg(mx) + '</b><span>' + deg(mn) + '</span></div>' +
+          '</div>';
+      }).join('');
+
+      renderAdvice(current, days);
+
+      var stamp = '';
+      if (current.time) stamp = current.time.replace('T', ' ').slice(0, 16);
+      updated.textContent = (stamp ? stamp + ' · ' : '') + pack.stickyNote;
+    }
+
+    function load() {
+      fetch(pack.endpoint, { headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error('bad status');
+          return r.json();
+        })
+        .then(render)
+        .catch(function () {
+          codeEl.textContent = pack.unavailable;
+          updated.textContent = '';
+        });
+    }
+
+    load();
+    window.addEventListener('pageshow', function (e) {
+      if (e.persisted) load();
+    });
+  })();
+</script>

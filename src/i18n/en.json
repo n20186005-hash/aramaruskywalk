@@ -36,6 +36,13 @@
   },
   "stickyNav": {
     "facts": "Key facts",
+    "weather": "Weather",
+    "seasons": "Seasons",
+    "profiles": "Visitor plans",
+    "routes": "Routes",
+    "facilities": "Facilities",
+    "responsibility": "Responsibility",
+    "historyStory": "History & stories",
     "etiquette": "Good manners",
     "route": "Half-day route",
     "transport": "Transport",
@@ -75,7 +82,7 @@
       "seaGlare": "Night Lights tip: the railings, glass floor and neighbouring Ara Falls are all lit at night — the golden combo for 'glass + lights + water'. For handheld night shots, raise ISO or use a stabilizer.",
       "arriveLabel": "Suggested arrival",
       "blueHourLabel": "Blue hour",
-      "lightCaption": "Light data computed live by Open-Meteo"
+      "lightCaption": "Golden-hour reference"
     }
   },
   "quickFactsDashboard": {

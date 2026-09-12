@@ -1,0 +1,46 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { messages } = getI18n(Astro.url);
+const r = messages.guide.routes;
+const plans = [r.halfDay, r.fullDay];
+---
+
+<section id="routes" class="section-padding" style="background: var(--bg-primary);">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{r.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{r.subtitle}</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-6">
+      {plans.map((plan: any, index: number) => (
+        <article class="rounded-3xl border overflow-hidden flex flex-col" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <header class="p-6 md:p-7 pb-5" style="background: color-mix(in srgb, var(--accent) 7%, transparent);">
+            <p class="text-xs uppercase tracking-[0.18em] mb-1.5" style="color: var(--accent);">{index === 0 ? 'Ⅰ' : 'Ⅱ'}</p>
+            <h3 class="font-display text-2xl font-semibold mb-2" style="color: var(--text-primary);">{plan.title}</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">{plan.meta}</p>
+          </header>
+
+          <ol class="p-6 md:p-7 pt-5 flex-1">
+            {plan.rows.map((row: any, i: number) => (
+              <li class="flex gap-4 pb-5 last:pb-0 relative">
+                {i !== plan.rows.length - 1 && (
+                  <span class="absolute left-[3.35rem] top-6 bottom-0 w-px" style="background: var(--border-color);" aria-hidden="true"></span>
+                )}
+                <span class="flex-none w-[3.1rem] text-xs font-semibold pt-0.5" style="color: var(--accent);">{row.time}</span>
+                <span class="relative flex-none w-2.5 h-2.5 rounded-full mt-1.5" style="background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);" aria-hidden="true"></span>
+                <span class="min-w-0">
+                  <span class="block font-semibold text-sm mb-1" style="color: var(--text-primary);">{row.leg}</span>
+                  <span class="block text-sm leading-relaxed" style="color: var(--text-secondary);">{row.detail}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </article>
+      ))}
+    </div>
+
+    <p class="mt-8 text-xs leading-relaxed max-w-4xl mx-auto text-center" style="color: var(--text-muted);">{r.note}</p>
+  </div>
+</section>

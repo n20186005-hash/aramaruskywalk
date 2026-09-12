@@ -5,6 +5,7 @@ import NoticeBanner from '../components/NoticeBanner.astro';
 import Footer from '../components/Footer.astro';
 import { getLangFromUrl, buildAlternates, htmlLangAttr, getI18n } from '../i18n/ui';
 import { ogLocale, siteConfig } from '../config';
+import { attraction } from '../config/attraction';
 
 interface Props {
   title: string;
@@ -18,36 +19,73 @@ const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
 const canonical = alts[lang] ?? alts.ko;
 const { messages } = getI18n(Astro.url);
+const e = messages.entity;
 
+/* ---------------- 实体绑定派生值 ---------------- */
+const ogImage = `${attraction.baseUrl}${attraction.heroImage}`;
+const attractionId = `${attraction.baseUrl}/#attraction`;
+const websiteId = `${attraction.baseUrl}/#website`;
+const ogImageAlt = e?.heroImageAlt ?? `${attraction.fullName} in ${attraction.city}`;
+const ogLocaleAlternates = Object.values(ogLocale).filter((l) => l !== ogLocale[lang]);
+
+/* ---------------- 1. 结构化数据：TouristAttraction ---------------- */
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
-  name: messages.meta.title,
+  '@id': attractionId,
+  name: attraction.fullName,
+  alternateName: [
+    attraction.shortName,
+    attraction.koreanName,
+    attraction.officialKoreanName,
+    `${attraction.city} ${attraction.fullName}`,
+  ],
   description: messages.meta.description,
   url: canonical,
-  image: 'https://aramaruskywalk.com/gallery/aramaru-skywalk-20.jpg',
+  mainEntityOfPage: canonical,
+  image: attraction.images.map((src, i) => ({
+    '@type': 'ImageObject',
+    '@id': `${attraction.baseUrl}${src}`,
+    contentUrl: `${attraction.baseUrl}${src}`,
+    url: `${attraction.baseUrl}${src}`,
+    width: i === 0 ? attraction.heroImageWidth : undefined,
+    height: i === 0 ? attraction.heroImageHeight : undefined,
+    caption: e?.imageCaption,
+    creditText: attraction.imageCopyrightNotice,
+    copyrightNotice: attraction.imageCopyrightNotice,
+  })),
+  isAccessibleForFree: attraction.isAccessibleForFree,
+  publicAccess: true,
+  telephone: attraction.telephone,
+  touristType: [attraction.category, 'Skywalk', 'Glass floor observation deck'],
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'San 77-9, Duksil-dong',
-    addressLocality: 'Gyeyang-gu',
-    addressRegion: 'Incheon',
-    postalCode: '21012',
-    addressCountry: 'KR',
+    streetAddress: `${attraction.streetAddress}`,
+    addressLocality: attraction.city,
+    addressRegion: attraction.stateProvince,
+    postalCode: attraction.postalCode,
+    addressCountry: attraction.countryCode,
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 37.5729,
-    longitude: 126.7014,
+    latitude: attraction.latitude,
+    longitude: attraction.longitude,
   },
+  hasMap: attraction.mapsShareUrl,
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '09:00',
-      closes: '22:00',
+      opens: attraction.opens,
+      closes: attraction.closes,
     },
   ],
-  isAccessibleForFree: true,
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: String(attraction.rating),
+    bestRating: '5',
+    reviewCount: String(attraction.reviewCount),
+  },
   offers: [
     {
       '@type': 'Offer',
@@ -55,28 +93,49 @@ const jsonLd = {
       priceCurrency: 'KRW',
       url: canonical,
       description: messages.meta.description,
+      availability: 'https://schema.org/InStock',
     },
   ],
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.1',
-    reviewCount: '6609',
-  },
-  sameAs: ['https://maps.app.goo.gl/AQzVkH2uzBv9zMd66'],
+  containedInPlace: [
+    { '@type': 'AdministrativeArea', name: attraction.city, containedInPlace: { '@type': 'AdministrativeArea', name: attraction.stateProvince } },
+    { '@type': 'Country', name: attraction.country },
+  ],
+  sameAs: [
+    attraction.mapsShareUrl,
+    attraction.officialTourism.url,
+    attraction.authorityLinks.kwater,
+    attraction.authorityLinks.visitKorea,
+    attraction.authorityLinks.barrierFree,
+    attraction.authorityLinks.incheonCity,
+  ],
 };
-  const breadcrumbLd = (() => {
-    const bc = messages.breadcrumb;
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: bc.home, item: `${siteConfig.baseUrl}/${lang}` },
-        { '@type': 'ListItem', position: 2, name: bc.region, item: `${siteConfig.baseUrl}/${lang}#overview` },
-        { '@type': 'ListItem', position: 3, name: bc.city, item: `${siteConfig.baseUrl}/${lang}#transport` },
-        { '@type': 'ListItem', position: 4, name: bc.current, item: canonical },
-      ],
-    };
-  })();
+
+/* ---------------- 2. 结构化数据：WebSite（为 @id 提供站点锚点） ---------------- */
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': websiteId,
+  url: attraction.baseUrl,
+  name: `${attraction.fullName} (${attraction.koreanName})`,
+  description: messages.meta.description,
+  inLanguage: ['zh-CN', 'en', 'ja', 'ko'],
+  about: { '@id': attractionId },
+};
+
+/* ---------------- 3. 结构化数据：BreadcrumbList ---------------- */
+const breadcrumbLd = (() => {
+  const bc = messages.breadcrumb;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: bc.home, item: `${siteConfig.baseUrl}/${lang}` },
+      { '@type': 'ListItem', position: 2, name: bc.region, item: `${siteConfig.baseUrl}/${lang}#overview` },
+      { '@type': 'ListItem', position: 3, name: bc.city, item: `${siteConfig.baseUrl}/${lang}#transport` },
+      { '@type': 'ListItem', position: 4, name: bc.current, item: canonical },
+    ],
+  };
+})();
 ---
 
 <!doctype html>
@@ -85,7 +144,7 @@ const jsonLd = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Google tag (gtag.js) -->
+    <!-- Google tag (gtag.js) · GA4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -94,8 +153,12 @@ const jsonLd = {
       gtag('config', 'G-HXM22WWPKP');
     </script>
 
+    <!-- Title / Meta Description -->
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <!-- Canonical 规范网址 -->
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="zh" href={alts.zh} />
     <link rel="alternate" hreflang="en" href={alts.en} />
@@ -103,17 +166,56 @@ const jsonLd = {
     <link rel="alternate" hreflang="ko" href={alts.ko} />
     <link rel="alternate" hreflang="x-default" href={alts.xDefault} />
 
+    <!-- Open Graph -->
+    <meta property="og:site_name" content={`${attraction.fullName} (${attraction.koreanName})`} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content={String(attraction.heroImageWidth)} />
+    <meta property="og:image:height" content={String(attraction.heroImageHeight)} />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
+    {ogLocaleAlternates.map((l) => <meta property="og:locale:alternate" content={l} />)}
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
+
+    <!-- 地理实体信号 -->
+    <meta name="geo.region" content={attraction.stateProvinceCode} />
+    <meta name="geo.placename" content={`${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`} />
+    <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />
+    <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0f2015" />
+    <meta name="application-name" content={attraction.fullName} />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content={attraction.fullName} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- 图片产权声明（机器可读） -->
+    <meta name="copyright" content={attraction.imageCopyrightNotice} />
 
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(websiteLd)}></script>
     <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
 
     <script is:inline>
@@ -136,5 +238,15 @@ const jsonLd = {
       <slot />
     </main>
     <Footer />
+
+    <!-- PWA：注册 Service Worker -->
+    <script is:inline>
+      (function () {
+        if (!('serviceWorker' in navigator)) return;
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+        });
+      })();
+    </script>
   </body>
 </html>

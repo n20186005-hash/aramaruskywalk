@@ -1,0 +1,480 @@
+{
+  "weather": {
+    "badge": "Live",
+    "title": "Weather now & 7-day outlook",
+    "subtitle": "The glass deck sits in the Gyeongin Ara Waterway gorge, where wind, rain and chill read stronger than in the city centre. Check temperature, rain chance and gusts together before you set out.",
+    "nowTitle": "Right now at the deck",
+    "forecastTitle": "Next 7 days",
+    "forecastHint": "Daily high and low, rain chance and daylight window at the platform.",
+    "hourlyTitle": "Next 24 hours",
+    "loading": "Reading the latest observation…",
+    "unavailable": "Live conditions are temporarily unavailable. The seasonal baseline below still applies.",
+    "stickyNote": "Values refresh automatically and are normally only a few minutes old.",
+    "labels": {
+      "feelsLike": "Feels like",
+      "humidity": "Humidity",
+      "wind": "Wind",
+      "gust": "Gusts",
+      "precipitation": "Precipitation",
+      "probability": "Rain chance",
+      "cloud": "Cloud cover",
+      "pressure": "Pressure",
+      "uv": "UV index",
+      "sunrise": "Sunrise",
+      "sunset": "Sunset"
+    },
+    "climateTitle": "Monthly climate baseline and visit index",
+    "climateHint": "Long-term averages for the Incheon area. Use this table to choose a month, then use the live panel above to choose a day.",
+    "climateCols": {
+      "month": "Month",
+      "temp": "Mean temp",
+      "precip": "Precipitation",
+      "score": "Visit index",
+      "note": "What it means on site"
+    },
+    "climate": [
+      { "m": "Jan", "t": "−1.2 °C", "p": "20 mm", "score": "★★☆☆☆", "note": "Coldest month. Wind chill on the open deck is the main discomfort." },
+      { "m": "Feb", "t": "0.5 °C", "p": "24 mm", "score": "★★☆☆☆", "note": "Still cold, but clear days give the sharpest glass reflections." },
+      { "m": "Mar", "t": "5.9 °C", "p": "39 mm", "score": "★★★★☆", "note": "Riverside green returns; occasional dust haze softens the long view." },
+      { "m": "Apr", "t": "12.0 °C", "p": "70 mm", "score": "★★★★★", "note": "Best balance of light, temperature and air clarity." },
+      { "m": "May", "t": "17.5 °C", "p": "96 mm", "score": "★★★★★", "note": "Long bright evenings; the gorge is at its greenest." },
+      { "m": "Jun", "t": "21.9 °C", "p": "117 mm", "score": "★★★☆☆", "note": "Rainy season opens; check the radar before you walk." },
+      { "m": "Jul", "t": "24.9 °C", "p": "307 mm", "score": "★★☆☆☆", "note": "Highest rainfall. The canal runs high and often turbid." },
+      { "m": "Aug", "t": "25.7 °C", "p": "272 mm", "score": "★★☆☆☆", "note": "Hottest and most humid. Go early morning or after sunset." },
+      { "m": "Sep", "t": "21.5 °C", "p": "144 mm", "score": "★★★★☆", "note": "Heat breaks and deep blue skies return." },
+      { "m": "Oct", "t": "15.2 °C", "p": "54 mm", "score": "★★★★★", "note": "Driest and clearest month — the classic photography season." },
+      { "m": "Nov", "t": "8.3 °C", "p": "46 mm", "score": "★★★★☆", "note": "Reeds and maples colour the banks; afternoon gusts pick up." },
+      { "m": "Dec", "t": "1.4 °C", "p": "23 mm", "score": "★★★☆☆", "note": "Night lighting is at its best; ice becomes the main hazard." }
+    ],
+    "adviceTitle": "Today's on-site advice",
+    "adviceNotes": {
+      "rain": "Rain is expected. Bring an umbrella and shoes with grip.",
+      "rainLow": "Rain chance is low, but glance at the sky once more before leaving.",
+      "wind": "Gusts are strong. Hold on to hats and loose items on the circular deck.",
+      "heat": "Apparent temperature reaches heat-alert territory. Rest in shade and drink water often.",
+      "cold": "Feels-like temperature is below freezing. Insulated gloves are worth carrying.",
+      "ice": "Freezing conditions are likely. Take extra care on the glass floor and ramps.",
+      "uv": "UV is high. Sunscreen and a hat make the walk far more comfortable.",
+      "good": "Conditions are comfortable for outdoor walking.",
+      "night": "After dark the lighting is beautiful, but wind and perceived cold are stronger."
+    },
+    "umbrella": {
+      "yes": "Bring an umbrella",
+      "no": "No umbrella needed"
+    },
+    "units": { "temp": "°C", "wind": "km/h", "mm": "mm", "percent": "%", "hpa": "hPa" },
+    "dayToday": "Today",
+    "dayTomorrow": "Tomorrow",
+    "glassNote": "The tempered-glass floor turns slippery after rain, snow or morning dew. Grip matters more than the view.",
+    "codes": {
+      "0": "Clear sky",
+      "1": "Mainly clear",
+      "2": "Partly cloudy",
+      "3": "Overcast",
+      "45": "Fog",
+      "48": "Freezing fog",
+      "51": "Light drizzle",
+      "53": "Drizzle",
+      "55": "Heavy drizzle",
+      "56": "Freezing drizzle",
+      "57": "Freezing drizzle",
+      "61": "Light rain",
+      "63": "Rain",
+      "65": "Heavy rain",
+      "66": "Freezing rain",
+      "67": "Freezing rain",
+      "71": "Light snow",
+      "73": "Snow",
+      "75": "Heavy snow",
+      "77": "Snow grains",
+      "80": "Light showers",
+      "81": "Showers",
+      "82": "Violent showers",
+      "85": "Snow showers",
+      "86": "Heavy snow showers",
+      "95": "Thunderstorm",
+      "96": "Thunderstorm with hail",
+      "99": "Severe thunderstorm"
+    }
+  },
+
+  "seasons": {
+    "title": "Seasonal visiting strategy",
+    "subtitle": "Weather, water condition and wildlife read together. The same deck feels like four different places across the year — and each season asks something different of the visitor.",
+    "methodNote": "Each row combines three variables that change in step with one another: air and rain, the canal's water condition, and what the riverside ecosystem is doing. Long-term monthly averages are used as the baseline, so any single year can sit well outside the pattern.",
+    "cols": {
+      "season": "Season",
+      "weather": "Weather & air",
+      "water": "Water condition",
+      "wildlife": "Wildlife & vegetation",
+      "index": "Visit index",
+      "caution": "What to watch"
+    },
+    "rows": [
+      {
+        "icon": "🌱",
+        "season": "Spring",
+        "period": "Mar – May",
+        "weather": "5 → 20 °C. Dry, bright and windy; dust episodes can soften the far view. Day–night swing is the widest of the year.",
+        "water": "Snowmelt turbidity settles by late March. Algal activity is low, so the canal reads clear and blue-green.",
+        "wildlife": "Migratory birds push north, riverside trees leaf out, early blossoms open on the lower slope.",
+        "index": "★★★★★",
+        "indexNote": "Prime window",
+        "caution": "Dust haze and pollen; by May the midday sun is already strong on the glass."
+      },
+      {
+        "icon": "☀️",
+        "season": "Summer",
+        "period": "Jun – Aug",
+        "weather": "22 → 31 °C. Rainy season from late June to mid-July, then sudden convective downpours and tropical nights.",
+        "water": "Rain drives turbidity up quickly and the flow rises. Stagnant reaches can develop surface algae in August.",
+        "wildlife": "Peak insect and bird activity; waterside vegetation is dense and hides the banks.",
+        "index": "★★☆☆☆",
+        "indexNote": "Early or late only",
+        "caution": "Heat, lightning and slippery glass. Leave the open deck at the first thunder."
+      },
+      {
+        "icon": "🍁",
+        "season": "Autumn",
+        "period": "Sep – Nov",
+        "weather": "22 → 8 °C. Stable high pressure, low humidity and the longest clear spells of the year.",
+        "water": "The most stable and transparent water of the year, with little flow variation.",
+        "wildlife": "Migratory flocks pass through; reeds and maples colour both banks.",
+        "index": "★★★★★",
+        "indexNote": "First choice",
+        "caution": "Large day–night temperature swing — carry a windproof layer for the evening."
+      },
+      {
+        "icon": "❄️",
+        "season": "Winter",
+        "period": "Dec – Feb",
+        "weather": "−5 → 3 °C. Cold snaps, snow events and occasional sea fog drifting inland from the west.",
+        "water": "Still sections can freeze at the surface; the canal carries its lowest flow of the year.",
+        "wildlife": "Wintering waterfowl gather; bare branches open long sightlines across the gorge.",
+        "index": "★★★☆☆",
+        "indexNote": "Clear midday hours",
+        "caution": "Ice on the deck and ramps, and fog that can erase the view entirely."
+      }
+    ]
+  },
+
+  "profiles": {
+    "title": "Three visiting plans by traveller type",
+    "subtitle": "Not what you might like, but how you should actually walk it: where to start, how long it takes, and what to skip.",
+    "durationLabel": "Duration",
+    "difficultyLabel": "Effort",
+    "startLabel": "Start point",
+    "stopsLabel": "Route",
+    "tipsLabel": "Practical tips",
+    "cautionLabel": "Watch out",
+    "items": [
+      {
+        "icon": "👨‍👩‍👧‍👦",
+        "name": "Families with children",
+        "audience": "Parents with toddlers, strollers or grandparents in the group.",
+        "duration": "90 – 120 minutes",
+        "difficulty": "Low · mostly level, step-free",
+        "start": "Free public car park → step-free ramp up to the deck",
+        "stops": [
+          { "title": "Free car park", "text": "Unload here. Restrooms are the first stop — the ones nearest the deck can queue at weekends." },
+          { "title": "Ramp to the glass deck", "text": "One gentle slope gets a stroller onto the platform. Walk the circle once so children get the surprise of seeing water under their feet." },
+          { "title": "Ara Falls viewpoint", "text": "A few minutes along the waterside path. A wide, fenced area where children can stand safely and watch." },
+          { "title": "Lawn rest area", "text": "Shade, benches and space to run. Good place for a packed snack before heading back." }
+        ],
+        "tips": [
+          "Grip shoes rather than sandals — the glass is slick when damp.",
+          "Hold hands on the waterside path; there is no barrier along every metre.",
+          "Late morning on a weekday is the calmest window for strollers."
+        ],
+        "caution": "Never let children lie down or sit on the glass for photos; the deck is a walkway, not a playground."
+      },
+      {
+        "icon": "📷",
+        "name": "Photographers & nature watchers",
+        "audience": "Travellers chasing light, reflections and the gorge landscape.",
+        "duration": "3 – 4 hours",
+        "difficulty": "Medium · standing and waiting",
+        "start": "Waterside path entrance, 40 minutes before sunrise or 90 minutes before sunset",
+        "stops": [
+          { "title": "Golden-hour arrival", "text": "Get there before the light turns. The walk from the car park is short, but you want the platform uncrowded." },
+          { "title": "Centre of the circle", "text": "Crouch low and aim along the glass; the floor becomes a leading line toward the canal." },
+          { "title": "Waterside railing", "text": "Frames glass, canal and hillside in one shot — the signature composition of the site." },
+          { "title": "Blue hour on the lower path", "text": "After sunset the lighting comes on. Shoot from below for the illuminated circle against the dark gorge." }
+        ],
+        "tips": [
+          "A polarising filter is the single most useful accessory on the glass.",
+          "Wipe the lens between shots — spray from the falls drifts across the deck.",
+          "In autumn, October gives the clearest air and the longest usable light."
+        ],
+        "caution": "Do not climb, lean over the railing or enter closed sections to improve a composition."
+      },
+      {
+        "icon": "♿",
+        "name": "Low-mobility & step-free visitors",
+        "audience": "Wheelchair users, visitors using canes, and anyone who prefers the shortest possible walk.",
+        "duration": "60 – 90 minutes",
+        "difficulty": "Low · designed for step-free access",
+        "start": "Accessible parking bay → main ramp",
+        "stops": [
+          { "title": "Accessible parking", "text": "Park as close to the ramp as possible and check the ramp surface before committing." },
+          { "title": "Main ramp", "text": "A gradual slope with handrails leads to the platform. Take it slowly; the surface can be damp." },
+          { "title": "Shaded bench circle", "text": "Seating around the platform lets you rest while still keeping the full panorama." },
+          { "title": "Return by the short path", "text": "Skip the waterside loop on cold or windy days; the deck view is the essential part." }
+        ],
+        "tips": [
+          "Weekday mornings have the fewest people and the smoothest ramp conditions.",
+          "The gorge wind is noticeably stronger than in the car park — bring a windproof layer.",
+          "In winter, ask at the site if ramps have been cleared after snow."
+        ],
+        "caution": "If ice or heavy rain is present, consider viewing from the lawn area instead of the glass surface."
+      }
+    ]
+  },
+
+  "routes": {
+    "title": "General itineraries: half day and full day",
+    "subtitle": "Two ready-to-walk plans. One fits around a morning or an evening; the other fills a whole day and connects the deck with the wider waterway.",
+    "cols": { "time": "Time", "leg": "Section", "detail": "What you do" },
+    "totalLabel": "Total",
+    "halfDay": {
+      "title": "Half-day route",
+      "meta": "3 – 4 hours · 2.5 km on foot · best in the morning or before sunset",
+      "rows": [
+        { "time": "09:30", "leg": "Arrive & park", "detail": "Free public car park. Use the restroom first; the deck has no facilities of its own." },
+        { "time": "09:45", "leg": "Glass deck", "detail": "Walk the full circle once clockwise. Read the orientation panels, then find the canal axis." },
+        { "time": "10:30", "leg": "Ara Falls", "detail": "A short waterside walk to the falls viewpoint. Fifteen minutes of watching is usually enough." },
+        { "time": "11:00", "leg": "Waterside path", "detail": "Follow the canal-side greenway for about a kilometre, then turn back at your own pace." },
+        { "time": "12:00", "leg": "Snack & finish", "detail": "Rest on the lawn or in a nearby café type of establishment, then return to the car park." }
+      ]
+    },
+    "fullDay": {
+      "title": "Full-day route",
+      "meta": "6 – 8 hours · 6 – 9 km · combines the deck, the waterway and central Incheon",
+      "rows": [
+        { "time": "09:00", "leg": "Glass deck, morning light", "detail": "Start on the platform while it is quiet and the light is coming across the gorge." },
+        { "time": "10:00", "leg": "Ara Falls & waterside greenway", "detail": "Walk the canal path at a slow pace. Watch for waterfowl and the working lock structures." },
+        { "time": "12:00", "leg": "Lunch", "detail": "Choose any nearby restaurant or convenience-store type of outlet. No single business is endorsed." },
+        { "time": "13:30", "leg": "Gyeongin Ara Waterway or Gyeyang-san", "detail": "Either continue along the waterway or take the hillside trail for a wider view over the canal." },
+        { "time": "16:00", "leg": "Central Incheon or Songdo", "detail": "Optional extension by subway toward the coast for a harbour or waterfront walk." },
+        { "time": "18:30", "leg": "Return for the lighting", "detail": "Come back to the deck for blue hour — the illuminated circle against the dark gorge is the day's finale." }
+      ]
+    },
+    "note": "Timings assume a relaxed pace and normal traffic. Add buffer time on weekends and public holidays, and check the live weather panel before committing to the evening leg."
+  },
+
+  "facilities": {
+    "title": "Visitor services & nearby facilities",
+    "subtitle": "What is actually available on and around the site, described by category rather than by business. This is a non-commercial reference: no specific shop, restaurant or hotel is recommended.",
+    "neutralNote": "Listing a category does not mean endorsing any particular operator. Prices, opening hours and availability change — confirm locally before you rely on them.",
+    "items": [
+      {
+        "icon": "🚻",
+        "title": "Restrooms",
+        "type": "Public park restrooms near the car park and rest areas",
+        "note": "The deck itself has no toilet. Facilities closest to the platform can queue at weekends; the accessible cubicle is normally in the main rest area."
+      },
+      {
+        "icon": "🅿️",
+        "title": "Parking",
+        "type": "Free on-site public car park",
+        "note": "No ticket or reservation is needed. Weekend afternoons fill first; when the main car park is full, look for a signed alternative lot and walk in."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Food & drink",
+        "type": "Korean restaurants, snack bars, bakeries and cafés in the surrounding district",
+        "note": "There is no restaurant on the deck. Convenience stores cover drinks and simple meals; a packed picnic on the lawn is common and welcome."
+      },
+      {
+        "icon": "🏨",
+        "title": "Lodging",
+        "type": "Business hotels and motels in the Gyeyang district; larger hotels toward central Incheon and Songdo",
+        "note": "Nothing is on the site itself. Staying in the Gyeyang area shortens the morning trip; staying downtown trades that for restaurants and transit links."
+      },
+      {
+        "icon": "🛒",
+        "title": "Shops & supplies",
+        "type": "Convenience stores, supermarkets and pharmacies in the surrounding district",
+        "note": "Buy water and snacks before arriving. Pharmacies keep normal commercial hours and may be closed on public holidays."
+      },
+      {
+        "icon": "⚡",
+        "title": "Fuel & EV charging",
+        "type": "Petrol, diesel and LPG stations nearby; EV chargers at public car parks and commercial lots",
+        "note": "Charging bays at the busiest times are occupied, so check the operator's own app for live availability before depending on one."
+      },
+      {
+        "icon": "♿",
+        "title": "Step-free access",
+        "type": "Ramps and accessible restrooms in the public areas",
+        "note": "The main ramp reaches the deck without steps. Handrails are fitted, but the surface can be wet — take the slope slowly."
+      },
+      {
+        "icon": "🚑",
+        "title": "Safety & medical",
+        "type": "Emergency services (119 / 112) and hospitals or clinics in the district",
+        "note": "Note the location of the nearest defibrillator and the emergency call point on arrival. The gorge path has no lighting along every metre."
+      },
+      {
+        "icon": "♻️",
+        "title": "Waste & recycling",
+        "type": "Limited public bins in the park area",
+        "note": "Bins are sparse by design and are often full after busy weekends. Carry a small bag and take your waste away with you."
+      },
+      {
+        "icon": "📶",
+        "title": "Connectivity",
+        "type": "Normal mobile coverage, with weak spots in the gorge",
+        "note": "Signal can drop on the lower waterside path. Save the map offline if you are navigating by phone."
+      }
+    ]
+  },
+
+  "responsibility": {
+    "title": "Understanding the site & visitor responsibility",
+    "subtitle": "This is a working waterway and a public garden, not an amusement park. A few habits keep the glass intact, the canal clean and the next visitor's experience as good as yours.",
+    "principlesTitle": "Visitor responsibility",
+    "principles": [
+      {
+        "icon": "🚮",
+        "title": "Carry your waste out",
+        "text": "Bins are deliberately limited. Cigarette ends, plastic and food scraps are the most common litter on site — take them with you."
+      },
+      {
+        "icon": "🪟",
+        "title": "Respect the glass",
+        "text": "The floor and railing are a public asset. Do not scrape, jump on, or attach anything to the panels."
+      },
+      {
+        "icon": "🔇",
+        "title": "Keep the noise down",
+        "text": "The circular deck amplifies sound. Keep music personal and give way to people taking photographs."
+      },
+      {
+        "icon": "🚭",
+        "title": "Follow smoking and fire rules",
+        "text": "Parts of the walkway and car park are smoke-free. Open flame and portable stoves are unsuitable for the grassland."
+      },
+      {
+        "icon": "🐦",
+        "title": "Do not feed wildlife",
+        "text": "Bread and snacks harm waterfowl and foul the water. Watch from a distance; do not approach nests or resting birds."
+      },
+      {
+        "icon": "🚁",
+        "title": "Check drone and filming rules",
+        "text": "The waterway is managed infrastructure with airspace restrictions. Obtain permission before any drone flight."
+      }
+    ],
+    "scienceTitle": "What there is to learn here",
+    "science": [
+      {
+        "title": "A canal that reconnects two coasts",
+        "text": "The waterway links the Han River to the Yellow Sea. Watching the lock and flow structures explains how a modern canal manages water level and navigation."
+      },
+      {
+        "title": "Reading water quality from the surface",
+        "text": "After heavy rain the canal turns brown with suspended sediment, then clears as particles settle. Colour and clarity are a live lesson in sediment transport."
+      },
+      {
+        "title": "An urban gorge ecosystem",
+        "text": "The hillside beside the deck shelters birds and insects that a flat city park cannot. Species counts peak in spring and autumn migration."
+      },
+      {
+        "title": "Public engineering as public space",
+        "text": "Industrial water infrastructure was converted into a free civic viewpoint. It is a useful case study in how cities reuse engineering heritage."
+      }
+    ],
+    "safetyTitle": "Safety essentials",
+    "safety": [
+      "Stay behind the railing; never climb onto or over it.",
+      "The glass is slippery when wet or icy — choose footwear accordingly.",
+      "Leave the open deck at the first sign of lightning or severe gusts.",
+      "Keep children within arm's reach on the waterside path.",
+      "In an emergency call 119 for ambulance and fire, 112 for police."
+    ],
+    "educationNote": "This page is an independent, non-commercial educational reference. It exists to explain a public place accurately, not to sell anything."
+  },
+
+  "history": {
+    "title": "History, place names and local storytelling",
+    "subtitle": "A century-old engineering ambition, a folk song, and a hillside that has been a transport corridor since pre-modern times — the deck makes more sense once you know what lies under it.",
+    "timelineTitle": "Milestones",
+    "timeline": [
+      {
+        "year": "1890s – 1910s",
+        "title": "The canal idea appears",
+        "text": "Turning the Gyeyang–Gimpo lowland into a navigable shortcut between the Han River and the sea was proposed repeatedly during the late Joseon period and the years that followed, but the engineering and finance of the day could not deliver it."
+      },
+      {
+        "year": "1970s – 1980s",
+        "title": "Flood control reshapes the valley",
+        "text": "Rapid urban growth around Incheon and Bucheon made the valley's flooding a recurring problem, and the channel that drains it was straightened and enlarged as flood defence."
+      },
+      {
+        "year": "2009",
+        "title": "Waterway construction begins",
+        "text": "Work started on the modern canal: a route that would carry small vessels, control water levels with locks, and leave a continuous public greenway along both banks."
+      },
+      {
+        "year": "2011",
+        "title": "The waterway opens",
+        "text": "The navigation channel between the Han River and the Yellow Sea opened to traffic, and the surrounding corridor was laid out as a linear park with viewpoints, walkways and cycle routes."
+      },
+      {
+        "year": "2012",
+        "title": "The circular deck is opened to the public",
+        "text": "The glass observation platform above the gorge became the waterway's landmark structure — a free, unbooked civic space rather than a ticketed attraction."
+      },
+      {
+        "year": "2015",
+        "title": "Full renewal of the glass",
+        "text": "The railing glazing and the multi-layer reinforced glass floor were replaced, improving transparency and load performance while keeping the original circular form."
+      },
+      {
+        "year": "Today",
+        "title": "A civic room over the water",
+        "text": "The deck and the falls next to it are maintained as public open space, used daily by local walkers and by visitors who arrive specifically for the view."
+      }
+    ],
+    "storiesTitle": "Names and stories",
+    "stories": [
+      {
+        "badge": "Documented",
+        "title": "Ara: borrowed from a folk refrain",
+        "text": "The first element of the name is generally linked to the refrain of Arirang, the best-known Korean folk song, whose syllables echo through the waterway's branding. It also carries the plain sense of the sea and of a wide open reach."
+      },
+      {
+        "badge": "Documented",
+        "title": "Maru: floor, summit, or the open deck",
+        "text": "In Korean, maru refers both to a raised wooden floor and to a ridge or high point. Applied to a circular platform hanging over a gorge, the word works in both senses at once."
+      },
+      {
+        "badge": "Local storytelling",
+        "title": "The boat that never came home",
+        "text": "Among local walkers a gentler story circulates: that the great canal project was dreamed of for generations and abandoned again and again, and that the deck was built on the highest point of the valley so that the imagined boats could at last be watched arriving. It is told as a story about patience rather than as recorded history."
+      },
+      {
+        "badge": "Local storytelling",
+        "title": "Water under your feet as a promise kept",
+        "text": "A second telling says the glass floor was deliberately made transparent so that the canal would never be hidden from the people who paid for it with decades of disruption. Residents' groups repeat it as a reminder that infrastructure and civic space can share the same structure."
+      }
+    ],
+    "contextTitle": "Deeper context",
+    "context": [
+      {
+        "title": "A hillside that has always been a crossing",
+        "text": "The Gyeyang area sits on the historic route between the Han River settlements and the port of Incheon, which is why fortifications, roads and later railways and canals all gathered here."
+      },
+      {
+        "title": "The colonial-era survey and after",
+        "text": "Interest in a Han River – Yellow Sea canal was revived during the colonial period for shipping and irrigation surveys, and the idea resurfaced repeatedly in post-war development plans before finally being built as a smaller recreational and navigation waterway."
+      },
+      {
+        "title": "Why the geometry looks the way it does",
+        "text": "The circular form, the wide glass railing and the adjacent falls are all responses to the same constraint: a narrow gorge with a working canal below, where the visitor must be lifted above the water without interrupting navigation."
+      }
+    ],
+    "note": "This section separates recorded history from storytelling on purpose. Items marked as local storytelling are presented as community narrative and are not documented historical claims."
+  }
+}

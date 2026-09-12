@@ -24,6 +24,12 @@ const homeHref = `/${getI18n(Astro.url).lang}`;
             <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{s.content}</p>
           </div>
         ))}
+
+        <!-- 图片产权：本网站所展示的所有图片产权及版权均归原摄影者所有 -->
+        <div>
+          <h2 class="font-display text-xl sm:text-2xl font-semibold mb-3" style="color: var(--text-primary);">{messages.entity.imageCreditTitle}</h2>
+          <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{messages.entity.imageCredit}</p>
+        </div>
       </div>
     </div>
   </section>

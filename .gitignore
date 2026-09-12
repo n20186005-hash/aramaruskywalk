@@ -36,6 +36,12 @@ Thumbs.db
 .vercel
 .netlify
 
+# Cloudflare Workers
+.wrangler/
+.dev.vars
+.wrangler.state
+
+
 # Local scripts / scratch files (legacy update & rename scripts, temp docs)
 *.update.*
 *rename_*

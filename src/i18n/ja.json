@@ -36,6 +36,13 @@
   },
   "stickyNav": {
     "facts": "基本データ",
+    "weather": "天気",
+    "seasons": "季節戦略",
+    "profiles": "タイプ別プラン",
+    "routes": "おすすめコース",
+    "facilities": "周辺施設",
+    "responsibility": "来訪者の責任",
+    "historyStory": "歴史と物語",
     "etiquette": "マナー",
     "route": "半日コース",
     "transport": "アクセス",
@@ -75,7 +82,7 @@
       "seaGlare": "夜景のヒント（Night Lights）：手すり・ガラス床・アラの滝はすべてライトアップされ、「ガラス＋光＋水」の黄金構図に。夜間の手持ち撮影はISOを上げるか手ぶれ補正を。",
       "arriveLabel": "おすすめ到着",
       "blueHourLabel": "ブルーアワー",
-      "lightCaption": "光データは Open-Meteo で算出"
+      "lightCaption": "ゴールデンアワー参考"
     }
   },
   "quickFactsDashboard": {

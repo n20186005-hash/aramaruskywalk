@@ -3,6 +3,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionNav from '../../components/SectionNav.astro';
 import Hero from '../../components/Hero.astro';
+import EntitySection from '../../components/EntitySection.astro';
+import WeatherSection from '../../components/WeatherSection.astro';
+import SeasonsSection from '../../components/SeasonsSection.astro';
+import VisitorProfiles from '../../components/VisitorProfiles.astro';
+import RoutesSection from '../../components/RoutesSection.astro';
+import FacilitiesSection from '../../components/FacilitiesSection.astro';
+import ResponsibilitySection from '../../components/ResponsibilitySection.astro';
+import HistoryStory from '../../components/HistoryStory.astro';
+import SourcesSection from '../../components/SourcesSection.astro';
 import QuickFactsDashboard from '../../components/QuickFactsDashboard.astro';
 import ComplianceGuide from '../../components/ComplianceGuide.astro';
 import HigashiyamaRoute from '../../components/HigashiyamaRoute.astro';
@@ -48,19 +57,28 @@ const faqLd = (() => {
   <Breadcrumbs />
   <SectionNav />
   <Hero />
+  <EntitySection />
   <QuickFactsDashboard />
+  <WeatherSection />
+  <SeasonsSection />
+  <VisitorProfiles />
+  <RoutesSection />
   <Intro />
+  <HistoryStory />
   <HumanitiesDossier />
   <DeepDive />
   <Transport />
+  <FacilitiesSection />
   <HigashiyamaRoute />
   <HiddenRules />
   <ComplianceGuide />
   <Lodging />
+  <ResponsibilitySection />
   <MapEmbed />
   <FAQ />
   <OutdoorMuseum />
   <Gallery />
   <FeaturedQuotes />
   <Reviews />
+  <SourcesSection />
 </BaseLayout>

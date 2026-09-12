@@ -1,0 +1,9 @@
+# AraMaru Skywalk (아라마루 전망대) — aramaruskywalk.com
+User-agent: *
+Allow: /
+
+# 图片资源与画廊对抓取开放（Google 图片 / Discover）
+User-agent: Googlebot-Image
+Allow: /gallery/
+
+Sitemap: https://aramaruskywalk.com/sitemap.xml

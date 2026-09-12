@@ -1,0 +1,33 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { messages } = getI18n(Astro.url);
+const f = messages.guide.facilities;
+---
+
+<section id="facilities" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{f.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{f.subtitle}</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {f.items.map((item: any) => (
+        <article class="rounded-2xl border p-5 flex flex-col" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <div class="flex items-start gap-3.5 mb-3.5">
+            <span class="flex-none w-11 h-11 rounded-xl flex items-center justify-center text-xl" style="background: color-mix(in srgb, var(--accent) 12%, transparent);">{item.icon}</span>
+            <h3 class="font-display text-lg font-semibold leading-snug mt-1" style="color: var(--text-primary);">{item.title}</h3>
+          </div>
+          <p class="text-sm font-medium leading-relaxed mb-2" style="color: var(--text-secondary);">{item.type}</p>
+          <p class="text-xs leading-relaxed mt-auto pt-3 border-t" style="color: var(--text-muted); border-color: var(--border-color);">{item.note}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="mt-8 rounded-2xl border p-5 md:p-6 flex gap-4 items-start max-w-4xl mx-auto" style="background: color-mix(in srgb, var(--accent) 6%, transparent); border-color: var(--border-color);">
+      <span class="flex-none text-lg" aria-hidden="true">⚖️</span>
+      <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">{f.neutralNote}</p>
+    </div>
+  </div>
+</section>

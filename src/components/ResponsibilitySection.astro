@@ -1,0 +1,62 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { messages } = getI18n(Astro.url);
+const r = messages.guide.responsibility;
+---
+
+<section id="responsibility" class="section-padding" style="background: var(--bg-primary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{r.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{r.subtitle}</p>
+    </div>
+
+    <div class="grid lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] gap-6 items-start">
+      <div class="rounded-3xl border p-6 md:p-8" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+        <h3 class="font-display text-xl sm:text-2xl font-semibold mb-6" style="color: var(--text-primary);">{r.principlesTitle}</h3>
+        <div class="grid sm:grid-cols-2 gap-x-6 gap-y-5">
+          {r.principles.map((item: any) => (
+            <div class="flex gap-3.5">
+              <span class="flex-none w-10 h-10 rounded-xl flex items-center justify-center text-lg" style="background: color-mix(in srgb, var(--accent) 12%, transparent);">{item.icon}</span>
+              <div class="min-w-0">
+                <h4 class="font-semibold text-sm mb-1" style="color: var(--text-primary);">{item.title}</h4>
+                <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">{item.text}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="rounded-3xl border p-6 md:p-8" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+        <h3 class="font-display text-xl sm:text-2xl font-semibold mb-6" style="color: var(--text-primary);">{r.scienceTitle}</h3>
+        <ol class="space-y-5">
+          {r.science.map((item: any, i: number) => (
+            <li class="flex gap-3.5">
+              <span class="flex-none w-7 h-7 rounded-full flex items-center justify-center text-xs font-semibold mt-0.5" style="background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent);">{i + 1}</span>
+              <span class="min-w-0">
+                <span class="block font-semibold text-sm mb-1" style="color: var(--text-primary);">{item.title}</span>
+                <span class="block text-xs leading-relaxed" style="color: var(--text-secondary);">{item.text}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+
+    <div class="mt-6 rounded-3xl border p-6 md:p-8" style="background: color-mix(in srgb, var(--accent) 6%, transparent); border-color: var(--border-color);">
+      <h3 class="font-display text-lg sm:text-xl font-semibold mb-5 flex items-center gap-2.5" style="color: var(--text-primary);">
+        <span aria-hidden="true">🦺</span>{r.safetyTitle}
+      </h3>
+      <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-3">
+        {r.safety.map((item: string) => (
+          <li class="flex gap-3 text-sm leading-relaxed" style="color: var(--text-secondary);">
+            <span style="color: var(--accent);">✓</span><span>{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <p class="mt-8 text-xs leading-relaxed max-w-4xl mx-auto text-center" style="color: var(--text-muted);">{r.educationNote}</p>
+  </div>
+</section>

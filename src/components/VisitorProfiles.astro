@@ -1,0 +1,71 @@
+---
+import { getI18n } from '../i18n/ui';
+
+const { messages } = getI18n(Astro.url);
+const p = messages.guide.profiles;
+---
+
+<section id="profiles" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{p.title}</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{p.subtitle}</p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6">
+      {p.items.map((item: any) => (
+        <article class="rounded-3xl border p-6 md:p-7 flex flex-col" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl flex-none" style="background: color-mix(in srgb, var(--accent) 14%, transparent);">
+              {item.icon}
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-semibold leading-tight" style="color: var(--text-primary);">{item.name}</h3>
+          </div>
+
+          <p class="text-sm leading-relaxed mb-5" style="color: var(--text-secondary);">{item.audience}</p>
+
+          <dl class="grid gap-2 mb-5 text-xs">
+            <div class="flex gap-2">
+              <dt class="font-semibold whitespace-nowrap" style="color: var(--text-muted);">{p.durationLabel}</dt>
+              <dd style="color: var(--text-secondary);">{item.duration}</dd>
+            </div>
+            <div class="flex gap-2">
+              <dt class="font-semibold whitespace-nowrap" style="color: var(--text-muted);">{p.difficultyLabel}</dt>
+              <dd style="color: var(--text-secondary);">{item.difficulty}</dd>
+            </div>
+            <div class="flex gap-2">
+              <dt class="font-semibold whitespace-nowrap" style="color: var(--text-muted);">{p.startLabel}</dt>
+              <dd style="color: var(--text-secondary);">{item.start}</dd>
+            </div>
+          </dl>
+
+          <p class="text-xs uppercase tracking-[0.14em] mb-3" style="color: var(--text-muted);">{p.stopsLabel}</p>
+          <ol class="space-y-3 mb-6">
+            {item.stops.map((stop: any, i: number) => (
+              <li class="flex gap-3 text-sm">
+                <span class="flex-none w-6 h-6 rounded-full flex items-center justify-center text-xs font-semibold" style="background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent);">{i + 1}</span>
+                <span>
+                  <span class="block font-semibold" style="color: var(--text-primary);">{stop.title}</span>
+                  <span class="block leading-relaxed mt-0.5" style="color: var(--text-secondary);">{stop.text}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+
+          <div class="mb-5">
+            <p class="text-xs uppercase tracking-[0.14em] mb-2" style="color: var(--text-muted);">{p.tipsLabel}</p>
+            <ul class="space-y-2 text-sm" style="color: var(--text-secondary);">
+              {item.tips.map((tip: string) => (
+                <li class="flex gap-2"><span style="color: var(--accent);">✦</span><span class="leading-relaxed">{tip}</span></li>
+              ))}
+            </ul>
+          </div>
+
+          <p class="text-xs leading-relaxed mt-auto pt-4 border-t" style="color: var(--text-muted); border-color: var(--border-color);">
+            <span class="font-semibold" style="color: var(--text-secondary);">{p.cautionLabel} · </span>{item.caution}
+          </p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

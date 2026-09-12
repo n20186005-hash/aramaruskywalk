@@ -1,0 +1,254 @@
+{
+  "zh": {
+    "h1Location": "韩国仁川广域市桂阳区",
+    "headings": {
+      "about": "关于阿拉马鲁天空步道（AraMaru Skywalk）",
+      "location": "阿拉马鲁天空步道的位置与到达方式（仁川 · 桂阳区）",
+      "landmarks": "阿拉马鲁天空步道周边地标与景点",
+      "history": "阿拉马鲁天空步道的历史与意义"
+    },
+    "welcome": "欢迎来到 AraMaru Skywalk（阿拉马鲁天空步道）——人们熟知的「阿拉马鲁（AraMaru）」，也正是域名 aramaruskywalk.com 所指的同一处地标。它位于韩国仁川广域市桂阳区（Gyeyang-gu, Incheon, South Korea）京仁阿拉航道（경인아라뱃길）的最高点，是旅客游览该区域的核心枢纽。",
+    "breadcrumbTitle": "地理归属层级",
+    "facts": {
+      "title": "实体档案",
+      "address": "地址",
+      "region": "行政区",
+      "coords": "地理坐标",
+      "plusCode": "Plus Code",
+      "phone": "电话",
+      "type": "景点类型",
+      "hours": "开放时间",
+      "admission": "门票"
+    },
+    "typeValue": "观景台（Observation deck）",
+    "admissionValue": "免费开放 · 免费停车",
+    "locationIntro": "阿拉马鲁天空步道位于仁川广域市桂阳区杜实洞（Duksil-dong）一带的京仁阿拉航道绿地上，紧邻宽约 150 米的阿拉瀑布。自驾可将导航设为「AraMaru Skywalk」；公共交通可在仁川地铁 1 号线桂阳站换乘公交或出租车，约 10–15 分钟即可抵达。",
+    "officialPortal": {
+      "text": "如需官方最新公告与区域旅游资讯，请访问",
+      "label": "韩国 / 仁川广域市官方旅游门户"
+    },
+    "nearbyIntro": "在游览 AraMaru Skywalk 时，游客可以顺路探索周边的历史地标与兴趣点，包括阿拉瀑布（아라폭포）与桂阳山（계양산）。",
+    "nearby": [
+      {
+        "name": "阿拉瀑布（아라폭포）",
+        "note": "宽约 150 米的峡谷人工瀑布，白天水幕、夜间灯光，与玻璃观景台互为景致。",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "桂阳山（계양산）",
+        "note": "环抱航道的城市山体，可俯瞰运河与观景台全景，是黄昏取景的高点。",
+        "url": "https://itour.incheon.go.kr"
+      },
+      {
+        "name": "京仁阿拉航道滨水步道（경인아라뱃길 수변 산책로）",
+        "note": "全长约 18 公里的亲水步道，平坦好走，串联观景台、瀑布与绿地。",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "仁川大公园（인천대공원）",
+        "note": "仁川的代表性城市公园，适合与观景台组合成半日或一日的行程。",
+        "url": "https://itour.incheon.go.kr"
+      }
+    ],
+    "historyIntro": "阿拉马鲁是「阿里郎（아리랑）」副歌「아라리오（Ara-ri-o）」与韩国水利记忆的交汇点：京仁阿拉航道于 2011 年通水，把汉江与西海相连，全长约 18 公里；阿拉马鲁位于航道最高点的桂阳山峡谷，2015 年整体更换了玻璃地板与护栏，成为韩国辨识度最高的玻璃天空步道之一。",
+    "historyCta": "阅读完整的历史与由来",
+    "heroImageAlt": "AraMaru Skywalk（阿拉马鲁天空步道）主视觉 —— 韩国仁川广域市桂阳区运河上方的圆形玻璃观景台",
+    "imageCaption": "AraMaru Skywalk（阿拉马鲁天空步道）· 韩国仁川广域市桂阳区",
+    "imageCreditTitle": "图片产权",
+    "imageCredit": "本网站所展示的所有图片，其产权与版权均归原摄影者所有；本站仅作非商业性信息展示，如涉版权问题请联系我们。",
+    "sources": {
+      "title": "资料来源与权威参考",
+      "subtitle": "本站信息均对照下列政府与公共机构的公开资料整理，以增强内容的专业性与可信度（E-E-A-T）。",
+      "note": "以上均为外部权威来源，本站不对第三方内容的更新与准确性负责。"
+    }
+  },
+  "en": {
+    "h1Location": "Gyeyang-gu, Incheon, South Korea",
+    "headings": {
+      "about": "About AraMaru Skywalk",
+      "location": "Location & How to Visit AraMaru in Gyeyang-gu",
+      "landmarks": "Landmarks & Attractions Around AraMaru",
+      "history": "History & Significance of AraMaru Skywalk"
+    },
+    "welcome": "Welcome to AraMaru Skywalk, widely recognized as the central AraMaru. Located in the heart of Gyeyang-gu, Incheon, South Korea, at the highest point of the Gyeongin Ara Waterway (경인아라뱃길), this destination serves as a primary hub for travelers visiting the region — and it is the same landmark that the domain aramaruskywalk.com refers to.",
+    "breadcrumbTitle": "Geographic hierarchy",
+    "facts": {
+      "title": "Entity profile",
+      "address": "Address",
+      "region": "Administrative region",
+      "coords": "Coordinates",
+      "plusCode": "Plus Code",
+      "phone": "Phone",
+      "type": "Attraction type",
+      "hours": "Opening hours",
+      "admission": "Admission"
+    },
+    "typeValue": "Observation deck",
+    "admissionValue": "Free entry · free parking",
+    "locationIntro": "AraMaru Skywalk stands on the Gyeongin Ara Waterway green belt near Duksil-dong, Gyeyang-gu, Incheon, right beside the 150 m-wide Ara Falls. By car, set your navigation to \"AraMaru Skywalk\"; by public transport, take Incheon Metro Line 1 to Gyeyang Station and transfer to a bus or taxi for about 10–15 minutes.",
+    "officialPortal": {
+      "text": "For official updates and regional tourism information, visit",
+      "label": "South Korea / Incheon Official Tourism Portal"
+    },
+    "nearbyIntro": "When visiting AraMaru Skywalk, visitors can easily explore surrounding historical landmarks and points of interest, including Ara Falls (아라폭포) and Gyeyangsan (계양산).",
+    "nearby": [
+      {
+        "name": "Ara Falls (아라폭포)",
+        "note": "A 150 m-wide canyon waterfall — water curtain by day, lit up at night, framing the glass observatory.",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "Gyeyangsan (계양산)",
+        "note": "The city mountain enclosing the waterway; a high point for panoramic sunset views of the canal and the skywalk.",
+        "url": "https://itour.incheon.go.kr"
+      },
+      {
+        "name": "Gyeongin Ara Waterway waterfront trail (경인아라뱃길 수변 산책로)",
+        "note": "An 18 km waterside promenade linking the observatory, the falls and the green belt on level ground.",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "Incheon Grand Park (인천대공원)",
+        "note": "Incheon's best-known urban park — an easy half-day or full-day pairing with the skywalk.",
+        "url": "https://itour.incheon.go.kr"
+      }
+    ],
+    "historyIntro": "AraMaru sits where the refrain of the Korean folk song \"Arirang\" (Ara-ri-o) meets Korea's water-engineering memory: the Gyeongin Ara Waterway opened in 2011, reconnecting the Han River with the West Sea across roughly 18 km. AraMaru occupies the highest point of that waterway in the Gyeyangsan gorge, and in 2015 its glass floor and railings were fully replaced — making it one of Korea's most recognizable glass skywalks.",
+    "historyCta": "Read the full history & origins",
+    "heroImageAlt": "AraMaru Skywalk - Main view in Gyeyang-gu, Incheon, South Korea",
+    "imageCaption": "AraMaru Skywalk · Gyeyang-gu, Incheon, South Korea",
+    "imageCreditTitle": "Image rights",
+    "imageCredit": "All images displayed on this website remain the property and copyright of their original photographers. They are shown here for non-commercial information purposes only; please contact us for any copyright concern.",
+    "sources": {
+      "title": "Sources & authoritative references",
+      "subtitle": "All information on this site is cross-checked against the public materials of the government and public bodies listed below, to support the site's E-E-A-T credibility.",
+      "note": "These are external authoritative sources; we are not responsible for updates or accuracy of third-party content."
+    }
+  },
+  "ja": {
+    "h1Location": "韓国・仁川広域市桂陽区",
+    "headings": {
+      "about": "アラマルー スカイウォーク（AraMaru Skywalk）について",
+      "location": "アラマルーの場所と行き方（仁川・桂陽区）",
+      "landmarks": "アラマルー周辺のランドマークと見どころ",
+      "history": "アラマルー スカイウォークの歴史と意義"
+    },
+    "welcome": "AraMaru Skywalk（アラマルー スカイウォーク）へようこそ。一般に「アラマルー（AraMaru）」として知られ、ドメイン aramaruskywalk.com が指すのと同じランドマークです。韓国・仁川広域市桂陽区（Gyeyang-gu, Incheon, South Korea）、京仁アラ水路（경인아라뱃길）の最高地点に位置し、この地域を訪れる旅行者にとって中心となる拠点です。",
+    "breadcrumbTitle": "地理的な所属階層",
+    "facts": {
+      "title": "エンティティ情報",
+      "address": "住所",
+      "region": "行政区",
+      "coords": "座標",
+      "plusCode": "Plus Code",
+      "phone": "電話",
+      "type": "スポット種別",
+      "hours": "営業時間",
+      "admission": "入場料"
+    },
+    "typeValue": "展望台（Observation deck）",
+    "admissionValue": "入場無料・駐車無料",
+    "locationIntro": "アラマルー スカイウォークは仁川広域市桂陽区トゥクシル洞（Duksil-dong）一帯、京仁アラ水路の緑地にあり、幅約150mのアラの滝のすぐ横に位置します。車の場合はナビを「AraMaru Skywalk」に設定、公共交通の場合は仁川都市鉄道1号線・桂陽駅でバスまたはタクシーに乗り換え、約10〜15分で到着します。",
+    "officialPortal": {
+      "text": "公式の最新情報と地域観光情報は",
+      "label": "韓国／仁川広域市 公式観光ポータル"
+    },
+    "nearbyIntro": "アラマルー スカイウォークを訪れる際は、周辺の歴史的ランドマークや見どころも合わせて巡れます。特にアラの滝（아라폭포）と桂陽山（계양산）が代表的です。",
+    "nearby": [
+      {
+        "name": "アラの滝（아라폭포）",
+        "note": "幅約150mの峡谷の人工滝。昼は水幕、夜はライトアップで、ガラス展望台と互いを引き立てます。",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "桂陽山（계양산）",
+        "note": "水路を囲む市街地の山。運河と展望台の全景を見渡せる、夕暮れ撮影の高台です。",
+        "url": "https://itour.incheon.go.kr"
+      },
+      {
+        "name": "京仁アラ水路の水辺遊歩道（경인아라뱃길 수변 산책로）",
+        "note": "全長約18kmの親水遊歩道。展望台・滝・緑地を平坦な道でつなぎます。",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "仁川大公園（인천대공원）",
+        "note": "仁川を代表する都市公園。展望台と組み合わせて半日〜1日の行程に。",
+        "url": "https://itour.incheon.go.kr"
+      }
+    ],
+    "historyIntro": "アラマルーは、韓国民謡「アリラン」の囃子「アラリオ（Ara-ri-o）」と韓国の水利の記憶が交わる場所です。京仁アラ水路は2011年に通水し、漢江と西海を約18kmで結びました。アラマルーはその最高地点である桂陽山の峡谷にあり、2015年にガラス床と手すりを全面的に交換。韓国で最も識別されやすいガラス製スカイウォークの一つになりました。",
+    "historyCta": "歴史と由来をすべて読む",
+    "heroImageAlt": "AraMaru Skywalk（アラマルー スカイウォーク）- 韓国・仁川広域市桂陽区のメインビュー",
+    "imageCaption": "AraMaru Skywalk（アラマルー スカイウォーク）・韓国 仁川広域市桂陽区",
+    "imageCreditTitle": "画像の権利",
+    "imageCredit": "当サイトに掲載されているすべての画像の所有権および著作権は、それぞれの撮影者に帰属します。非営利の情報提供のみを目的として掲載しており、権利上の問題があればご連絡ください。",
+    "sources": {
+      "title": "出典と権威ある参考資料",
+      "subtitle": "当サイトの情報は、以下に挙げる政府・公共機関の公開資料と照合しています。E-E-A-T の観点から専門性と信頼性を高めるためです。",
+      "note": "いずれも外部の権威ある情報源です。第三者コンテンツの更新・正確性について当サイトは責任を負いません。"
+    }
+  },
+  "ko": {
+    "h1Location": "대한민국 인천광역시 계양구",
+    "headings": {
+      "about": "아라마루 전망대(AraMaru Skywalk) 소개",
+      "location": "아라마루 위치와 오시는 길 (인천 · 계양구)",
+      "landmarks": "아라마루 주변 랜드마크와 명소",
+      "history": "아라마루 전망대의 역사와 의의"
+    },
+    "welcome": "아라마루 전망대(AraMaru Skywalk)에 오신 것을 환영합니다. 흔히 '아라마루(AraMaru)'로 알려진 이곳은 도메인 aramaruskywalk.com이 가리키는 바로 그 랜드마크입니다. 대한민국 인천광역시 계양구(Gyeyang-gu, Incheon, South Korea), 경인아라뱃길(경인아라뱃길) 최고점에 자리해 이 지역을 찾는 여행자에게 중심 거점이 되어 줍니다.",
+    "breadcrumbTitle": "지리적 소속 계층",
+    "facts": {
+      "title": "엔터티 정보",
+      "address": "주소",
+      "region": "행정구역",
+      "coords": "좌표",
+      "plusCode": "Plus Code",
+      "phone": "전화",
+      "type": "관광지 유형",
+      "hours": "운영시간",
+      "admission": "입장료"
+    },
+    "typeValue": "전망대(Observation deck)",
+    "admissionValue": "무료 개방 · 무료 주차",
+    "locationIntro": "아라마루 전망대는 인천광역시 계양구 둑실동(Duksil-dong) 일대 경인아라뱃길 녹지에 있으며, 폭 약 150m의 아라폭포 바로 옆에 있습니다. 자가용은 내비게이션을 'AraMaru Skywalk'로 설정하고, 대중교통은 인천 지하철 1호선 계양역에서 버스나 택시로 갈아타면 약 10~15분이면 도착합니다.",
+    "officialPortal": {
+      "text": "공식 최신 공지와 지역 관광 정보는",
+      "label": "대한민국 / 인천광역시 공식 관광 포털"
+    },
+    "nearbyIntro": "아라마루 전망대를 방문할 때 주변의 역사적 랜드마크와 명소도 함께 둘러볼 수 있습니다. 대표적으로 아라폭포(아라폭포)와 계양산(계양산)이 있습니다.",
+    "nearby": [
+      {
+        "name": "아라폭포(아라폭포)",
+        "note": "폭 약 150m 협곡 인공 폭포. 낮에는 물막이, 밤에는 조명이 유리 전망대와 서로를 돋보이게 합니다.",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "계양산(계양산)",
+        "note": "수로를 감싸는 도시 산. 운하와 전망대 전경을 내려다보는 황혼 촬영의 고지입니다.",
+        "url": "https://itour.incheon.go.kr"
+      },
+      {
+        "name": "경인아라뱃길 수변 산책로(경인아라뱃길 수변 산책로)",
+        "note": "총 길이 약 18km의 친수 산책로. 전망대·폭포·녹지를 평탄한 길로 잇습니다.",
+        "url": "https://www.kwater.or.kr/giwaterway/ara/sub03_03.do"
+      },
+      {
+        "name": "인천대공원(인천대공원)",
+        "note": "인천을 대표하는 도시공원. 전망대와 함께 반나절~하루 일정으로 묶기 좋습니다.",
+        "url": "https://itour.incheon.go.kr"
+      }
+    ],
+    "historyIntro": "아라마루는 한국 민요 '아리랑'의 후렴 '아라리오(Ara-ri-o)'와 한국의 수리(水利) 기억이 만나는 지점입니다. 경인아라뱃길은 2011년 통수해 한강과 서해를 약 18km로 다시 이었고, 아라마루는 그 최고점인 계양산 협곡에 자리합니다. 2015년에는 유리 바닥과 난간을 전면 교체해 한국에서 가장 알아보기 쉬운 유리 스카이워크 중 하나가 되었습니다.",
+    "historyCta": "역사와 유래 전체 읽기",
+    "heroImageAlt": "AraMaru Skywalk(아라마루 전망대) - 대한민국 인천광역시 계양구 메인 뷰",
+    "imageCaption": "AraMaru Skywalk(아라마루 전망대) · 대한민국 인천광역시 계양구",
+    "imageCreditTitle": "이미지 저작권",
+    "imageCredit": "이 웹사이트에 표시된 모든 이미지의 소유권과 저작권은 각 원 촬영자에게 있습니다. 비영리 정보 제공 목적으로만 게시하며, 권리 문제가 있으면 알려 주시기 바랍니다.",
+    "sources": {
+      "title": "출처 및 권위 있는 참고 자료",
+      "subtitle": "이 사이트의 정보는 아래 정부·공공기관의 공개 자료와 대조했습니다. E-E-A-T 관점에서 전문성과 신뢰성을 높이기 위함입니다.",
+      "note": "모두 외부 권위 출처입니다. 제3자 콘텐츠의 갱신과 정확성에 대해서는 책임지지 않습니다."
+    }
+  }
+}

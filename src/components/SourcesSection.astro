@@ -1,0 +1,60 @@
+---
+/**
+ * 资料来源板块（SourcesSection）
+ * 通过政府 / 公共机构的公开资料引用增强 E-E-A-T（专业性与可信度）。
+ */
+import { getI18n } from '../i18n/ui';
+import { attraction } from '../config/attraction';
+
+const { messages } = getI18n(Astro.url);
+const s = messages.entity.sources;
+const officialLinks = messages.footer.officialLinksList ?? [];
+
+const sources = [
+  ...officialLinks.map((l: any) => ({ name: l.name, url: l.url })),
+  {
+    name: `${attraction.fullName} on Google Maps (rating ${attraction.rating}, ${attraction.reviewCount.toLocaleString('en-US')} reviews)`,
+    url: attraction.mapsShareUrl,
+  },
+];
+
+const sourcesLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: s.title,
+  itemListElement: sources.map((item: any, i: number) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: item.name,
+    url: item.url,
+  })),
+};
+---
+
+<section id="sources" class="section-padding" style="background: var(--bg-tertiary);">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3 text-center" style="color: var(--text-primary);">{s.title}</h2>
+    <p class="text-center text-base sm:text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{s.subtitle}</p>
+
+    <ul class="space-y-3 mb-8">
+      {sources.map((item: any) => (
+        <li class="rounded-xl p-4 border" style="background: var(--card-bg); border-color: var(--border-color);">
+          <a href={item.url} target="_blank" rel="noopener noreferrer" class="text-sm leading-relaxed hover:opacity-70 break-words" style="color: var(--accent);">
+            {item.name} ↗
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="text-sm leading-relaxed text-center mb-4" style="color: var(--text-secondary);">
+      {messages.entity.officialPortal.text}
+      <a href={attraction.officialTourism.url} target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70" style="color: var(--accent);">
+        {messages.entity.officialPortal.label}
+      </a>.
+    </p>
+
+    <p class="text-xs leading-relaxed text-center" style="color: var(--text-muted);">{s.note}</p>
+
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(sourcesLd)}></script>
+  </div>
+</section>

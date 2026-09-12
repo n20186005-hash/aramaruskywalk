@@ -36,6 +36,13 @@
   },
   "stickyNav": {
     "facts": "硬核数据",
+    "weather": "天气",
+    "seasons": "季节策略",
+    "profiles": "人群方案",
+    "routes": "推荐路线",
+    "facilities": "周边设施",
+    "responsibility": "访客责任",
+    "historyStory": "历史故事",
     "etiquette": "文明游览",
     "route": "半日路线",
     "transport": "交通",
@@ -75,7 +82,7 @@
       "seaGlare": "夜景提示（Night Lights）：阿拉马鲁的护栏、玻璃地板与紧邻的阿拉瀑布均设夜景照明，是拍摄「玻璃 + 灯光 + 水面」黄金组合的绝佳时段；夜间手持拍摄建议提高 ISO 或借助稳定设备。",
       "arriveLabel": "建议抵达",
       "blueHourLabel": "蓝调时刻",
-      "lightCaption": "光影由 Open-Meteo 实时计算"
+      "lightCaption": "黄金时刻参考"
     }
   },
   "quickFactsDashboard": {

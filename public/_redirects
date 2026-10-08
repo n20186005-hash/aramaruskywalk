@@ -1,1 +1,11 @@
-/  /ko/  302
+# 根路径跳转到韩语首页（带末尾斜杠）
+/ /ko/ 302
+
+# 语言根路径统一为末尾斜杠，避免 /en 与 /en/ 被分别索引
+/en /en/ 301
+/ko /ko/ 301
+/zh /zh/ 301
+/ja /ja/ 301
+
+# www 统一到 apex 域名（http→https 由 Cloudflare 控制台 Always Use HTTPS 处理）
+https://www.aramaruskywalk.com/* https://aramaruskywalk.com/:splat 301

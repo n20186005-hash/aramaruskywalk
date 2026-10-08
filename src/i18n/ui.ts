@@ -80,7 +80,7 @@ export function getI18n(url: URL) {
 export function buildAlternates(path = ''): Record<string, string> {
   const base = 'https://aramaruskywalk.com';
   const clean = path.replace(/^\/+/, '').replace(/\/+$/, '');
-  const mk = (l: string) => `${base}/${l}${clean ? '/' + clean : ''}`;
+  const mk = (l: string) => `${base}/${l}${clean ? '/' + clean : ''}/`;
   return {
     zh: mk('zh'),
     en: mk('en'),

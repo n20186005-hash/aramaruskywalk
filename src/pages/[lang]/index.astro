@@ -33,7 +33,10 @@ export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
 }
 
-const { messages } = getI18n(Astro.url);
+const { messages, lang } = getI18n(Astro.url);
+const araFallsLink = ['ko', 'en'].includes(lang)
+  ? { href: `/${lang}/ara-falls/`, label: lang === 'ko' ? '아라폭포 자세히 보기' : 'Ara Falls full guide' }
+  : null;
 const faq = messages.faq;
 const faqLd = (() => {
   const categories = faq?.categories ?? [];
@@ -81,4 +84,18 @@ const faqLd = (() => {
   <FeaturedQuotes />
   <Reviews />
   <SourcesSection />
+
+  {araFallsLink && (
+    <section class="section-padding" style="background: var(--bg-secondary);">
+      <div class="max-w-3xl mx-auto px-4">
+        <a
+          href={araFallsLink.href}
+          class="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70"
+          style="color: var(--accent);"
+        >
+          {araFallsLink.label} →
+        </a>
+      </div>
+    </section>
+  )}
 </BaseLayout>

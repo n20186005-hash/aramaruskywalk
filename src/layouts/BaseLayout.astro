@@ -11,12 +11,16 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  /** 法律/低价值页设为 true，输出 noindex, follow，避免与首页竞争收录 */
+  noindex?: boolean;
+  /** 自定义 hreflang 集合（子页仅部分语言版本存在时，可只声明已有语言） */
+  alternates?: Record<string, string>;
 }
 
-const { title, description, path = '' } = Astro.props;
+const { title, description, path = '', noindex = false, alternates } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
-const alts = buildAlternates(path);
+const alts = alternates ?? buildAlternates(path);
 const canonical = alts[lang] ?? alts.ko;
 const { messages } = getI18n(Astro.url);
 const e = messages.entity;
@@ -130,9 +134,9 @@ const breadcrumbLd = (() => {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: bc.home, item: `${siteConfig.baseUrl}/${lang}` },
-      { '@type': 'ListItem', position: 2, name: bc.region, item: `${siteConfig.baseUrl}/${lang}#overview` },
-      { '@type': 'ListItem', position: 3, name: bc.city, item: `${siteConfig.baseUrl}/${lang}#transport` },
+      { '@type': 'ListItem', position: 1, name: bc.home, item: `${siteConfig.baseUrl}/${lang}/` },
+      { '@type': 'ListItem', position: 2, name: bc.region, item: `${siteConfig.baseUrl}/${lang}/#overview` },
+      { '@type': 'ListItem', position: 3, name: bc.city, item: `${siteConfig.baseUrl}/${lang}/#transport` },
       { '@type': 'ListItem', position: 4, name: bc.current, item: canonical },
     ],
   };
@@ -157,15 +161,15 @@ const breadcrumbLd = (() => {
     <!-- Title / Meta Description -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content={noindex ? 'noindex, follow, max-image-preview:large' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
 
     <!-- Canonical 规范网址 -->
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="zh-CN" href={alts.zh} />
-    <link rel="alternate" hreflang="en" href={alts.en} />
-    <link rel="alternate" hreflang="ja" href={alts.ja} />
-    <link rel="alternate" hreflang="ko" href={alts.ko} />
-    <link rel="alternate" hreflang="x-default" href={alts.xDefault} />
+    {alts.zh && <link rel="alternate" hreflang="zh-CN" href={alts.zh} />}
+    {alts.en && <link rel="alternate" hreflang="en" href={alts.en} />}
+    {alts.ja && <link rel="alternate" hreflang="ja" href={alts.ja} />}
+    {alts.ko && <link rel="alternate" hreflang="ko" href={alts.ko} />}
+    {alts.xDefault && <link rel="alternate" hreflang="x-default" href={alts.xDefault} />}
 
     <!-- Open Graph -->
     <meta property="og:site_name" content={`${attraction.fullName} (${attraction.koreanName})`} />

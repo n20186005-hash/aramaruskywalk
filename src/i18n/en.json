@@ -22,7 +22,7 @@
   },
   "nonprofitBanner": {
     "text": "This is an independent non-profit guide put together by keen travellers, offering the most objective information on visiting AraMaru Skywalk — free of charge and affiliated with no organization.",
-    "dataSource": "All attraction information on this site is checked against public materials from the Korea Tourism Organization (VisitKorea), Incheon Metropolitan City and K-water, with no commercial recommendations."
+    "dataSource": "All attraction information on this site is checked against public materials from the Korea Tourism Organization (VisitKorea), Incheon Metropolitan City and K-water, with no commercial recommendations. Last verified 2026-09-30. This is an independent travel-information site and is not the attraction's official operator; the visitor ratings shown are sourced from Google Maps."
   },
   "mission": {
     "title": "Our mission",
@@ -53,8 +53,8 @@
   "hero": {
     "title": "AraMaru Skywalk (아라마루 전망대)",
     "subtitle": "A circular reinforced-glass observatory at the highest point of the Gyeongin Ara Waterway (경인아라뱃길) in Gyeyang-gu, Incheon. About 46 m in diameter, with glass floor and railings of triple-layer tempered glass looking straight down at the 18 km canal and the Gyeyangsan gorge. Next to the 150 m-wide Ara Falls (아라폭포), glowing with night lights. Free admission and free parking.",
-    "rating": "4.1 (6,611)",
-    "reviewCount": "6,611 reviews",
+    "rating": "4.1 (6,618)",
+    "reviewCount": "6,618 reviews",
     "hours": "09:00–22:00",
     "openMaps": "View location on Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/AQzVkH2uzBv9zMd66",
@@ -152,7 +152,7 @@
     "subtitle": "Not just 'who it suits' — a walkable half-day line. Centred on the glass observatory, it links Ara Falls, the waterway path and nearby rest spots.",
     "steps": [
       { "title": "[Start] Glass observatory & see-through view", "meta": "Core experience · ~40 min", "text": "Begin on the circular glass platform of AraMaru Skywalk, looking down at the Gyeongin Ara Waterway and Gyeyangsan gorge, tracing the canal and distant ridges — save the soft morning or dusk light for this transparent landscape.", "tips": ["Glass floor is clearest at morning/dusk with fewer crowds."] },
-      { "title": "[Star] Ara Falls & night lights", "meta": "Water experience · ~30 min", "text": "Walk along the waterway to the neighbouring Ara Falls (아라폭포) — a ~150 m artificial waterfall using the Gyeyangsan gorge; water by day, lights by night, AraMaru's most photogenic partner.", "tips": ["Ara Falls flows year-round; save its lights for the evening."] },
+      { "title": "[Star] Ara Falls & night lights", "meta": "Water experience · ~30 min", "text": "Walk along the waterway to the neighbouring Ara Falls (아라폭포) — a ~150 m artificial waterfall using the Gyeyangsan gorge; water by day, lights by night, AraMaru's most photogenic partner.", "tips": ["Ara Falls runs on a seasonal, scheduled calendar (not year-round) — check the K-water notice for the current flow and lighting times, and save its lights for the evening."] },
       { "title": "[Extend] Waterway waterside path", "meta": "Local life · ~60 min", "text": "Stroll the Gyeongin Ara Waterway waterside path (수변 산책길), feeling the glass skywalk and canal greenbelt together — Incheon's most comfortable flat, waterside route.", "tips": ["Gentle path, good for walking and shooting, little by little."] },
       { "title": "[Refuel] Rest area & light meal", "meta": "Culture break · ~40 min", "text": "Refuel at rest areas and snack spots near the waterway, then look back at the canal and hills, collecting nature and urban water heritage.", "tips": ["On-site amenities are modest — bring your own water."] },
       { "title": "[End] Return or extend to Gyeyang", "meta": "Wrap · ~60 min+", "text": "If energy allows, explore Gyeyangsan or Gyeyang-area shops; otherwise bus or drive back, wrapping the route into a complete 'glass + falls + waterway' half-day pack.", "tips": ["Lights are best after dusk — save Ara Falls for the finish."] }
@@ -685,7 +685,7 @@
           },
           {
             "q": "Is Ara Falls free, and when does the water run?",
-            "a": "Ara Falls (아라폭포) is a free public waterscape a short walk along the waterway path from the glass deck. The water curtain runs year-round — water by day, and after dark it joins the observatory's night lighting. Since the deck is open until 22:00, evening is the best time to see both lit."
+            "a": "Ara Falls (아라폭포) is a free public waterscape a short walk along the waterway path from the glass deck. However, it is a seasonal, scheduled water feature — the flow and lighting follow K-water's operating calendar and may pause for weather or maintenance, so it does not run year-round. The viewing deck (Skywalk) is generally open 09:00–22:00, and evening is the best time to see both lit. Always check the official K-water notice for the current schedule before you go."
           }
         ]
       }

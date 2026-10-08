@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AraFallsContent from '../../components/AraFallsContent.astro';
+import { araFalls, araFallsAlternates } from '../../data/ara-falls';
+
+/** 仅韩文 / 英文两个版本存在（对应 GSC 已出现的 아라폭포 / ara falls 搜索意图）；其余语言不生成，避免 hreflang 指向 404。 */
+export function getStaticPaths() {
+  return [{ params: { lang: 'ko' } }, { params: { lang: 'en' } }];
+}
+
+const { lang } = Astro.params;
+const data = araFalls[lang];
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: data.faq.items.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={data.metaTitle}
+  description={data.metaDescription}
+  path="ara-falls"
+  alternates={araFallsAlternates}
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>
+  <AraFallsContent data={data} lang={lang} />
+</BaseLayout>

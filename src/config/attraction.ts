@@ -49,8 +49,8 @@ export const attraction = {
   countryCode: 'KR',
   /** 邮政编码 */
   postalCode: '21012',
-  /** 详细地址（英文） */
-  streetAddress: 'San 77-9, Duksil-dong, Gyeyang-gu',
+  /** 详细地址（英文）。注意：streetAddress 不含 city（Gyeyang-gu），city 已在 JSON-LD 的 addressLocality 单独输出，避免重复。 */
+  streetAddress: 'San 77-9, Duksil-dong',
   /** 详细地址（韩文） */
   streetAddressLocal: '인천광역시 계양구 둑실동 산77-9',
 
@@ -74,9 +74,9 @@ export const attraction = {
   opens: '09:00',
   closes: '22:00',
 
-  /** Google 评分与评价数（最新） */
+  /** Google 评分与评价数（最新，同步 2026-09） */
   rating: 4.1,
-  reviewCount: 6611,
+  reviewCount: 6618,
 
   /** 需关注的无障碍 / 免费属性 */
   isAccessibleForFree: true,
@@ -114,6 +114,28 @@ export const attraction = {
     visitKorea: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=190377',
     barrierFree: 'https://access.visitkorea.or.kr/ms/detail.do?cotId=c53e0f29-5d59-4e8a-b705-a4bf74296411',
     incheonCity: 'https://www.incheon.go.kr/en/EN030115/view?curPage=7&contentid=3099850',
+  },
+
+  /**
+   * 信息最后核实日期。
+   * 用于页面声明「信息核对时间」，避免游客把本站当成景区官方实时公告源。
+   * 2026-08-31 K-water 曾因天气暂停阿拉瀑布通行，9/1 恢复；阿拉瀑布为季节性、按时段运行，不以「全年持续开放」陈述。
+   */
+  lastVerifiedOn: '2026-09-30',
+
+  /**
+   * 阿拉瀑布（Ara Falls）运营方与公告入口。
+   * 瀑布为季节性、按时段运行的水景设施，非全年持续流动；具体运行时段与停运以 K-water 当年运营公告为准。
+   */
+  araFalls: {
+    name: 'Ara Falls (아라폭포)',
+    operator: 'K-water Gyeongin Ara Waterway',
+    noticeUrl: 'https://www.kwater.or.kr/giwaterway/ara/sub03_03.do',
+    /** 观景台（Skywalk）固定开放时间，与瀑布的季节性运行区分开 */
+    skywalkHours: '09:00–22:00',
+    /** 瀑布运行说明（页面统一引用，避免各语言各自杜撰） */
+    operatingNote:
+      'Ara Falls is a seasonal, scheduled water feature — its flow and lighting follow K-water’s operating calendar and may pause for weather or maintenance. The viewing deck (Skywalk) is generally open 09:00–22:00, but the falls themselves do not run year-round.',
   },
 
   /** 图片版权声明 */

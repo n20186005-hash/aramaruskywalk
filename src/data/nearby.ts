@@ -59,6 +59,12 @@ export const operatorNames: Record<string, Record<NearbyLanguage, string>> = {
   nibr: { ko: '국립생물자원관', en: 'National Institute of Biological Resources', zh: '韩国国立生物资源馆', ja: '国立生物資源館' },
   heritage: { ko: '국가유산청 궁능유적본부', en: 'Royal Palaces and Tombs Center, Korea Heritage Service', zh: '韩国国家遗产厅宫陵遗迹本部', ja: '国家遺産庁宮陵遺跡本部' },
   gcf: { ko: '김포문화재단', en: 'Gimpo Cultural Foundation', zh: '金浦文化财团', ja: '金浦文化財団' },
+  gimpoParks: { ko: '김포시 공원과', en: 'Gimpo City Parks Department', zh: '金浦市公园科', ja: '金浦市公園課' },
+  gimpoCity: { ko: '김포시', en: 'Gimpo City', zh: '金浦市政府', ja: '金浦市' },
+  guc: { ko: '김포도시공사', en: 'Gimpo Urban Corporation', zh: '金浦都市公社', ja: '金浦都市公社' },
+  ujeo: { ko: '우저서원 유림', en: 'the Ujeo Seowon Confucian community', zh: '牛渚书院儒林', ja: '牛渚書院の儒林' },
+  temple: { ko: '금정사', en: 'Geumjeongsa Temple', zh: '金井寺', ja: '金井寺' },
+  waterwayPlus: { ko: '워터웨이플러스', en: 'Waterway Plus', zh: 'Waterway Plus', ja: 'ウォーターウェイプラス' },
   parish: { ko: '천주교 인천교구 김포성당', en: 'Gimpo Parish, Catholic Diocese of Incheon', zh: '天主教仁川教区金浦堂区', ja: 'カトリック仁川教区金浦小教区' },
 };
 

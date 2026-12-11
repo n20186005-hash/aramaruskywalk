@@ -1,5 +1,6 @@
 ---
-import { nearbyCopy, type NearbyLanguage } from '../../data/nearby';
+import { guideLabels } from '../../data/nearby-guide';
+import { nearbyPlaces, nearbyCopy, type NearbyLanguage } from '../../data/nearby';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionNav from '../../components/SectionNav.astro';
@@ -36,6 +37,11 @@ export function getStaticPaths() {
 
 const { messages, lang } = getI18n(Astro.url);
 const nearby = nearbyCopy[lang as NearbyLanguage];
+const nearbyLabels = guideLabels[lang as NearbyLanguage];
+const featured = Object.entries(nearby.areas).map(([area, label]) => {
+  const place = nearbyPlaces.find(item => item.area === area)!;
+  return { label, slug: place.slug, name: place.copy[lang as NearbyLanguage].name };
+});
 const araFallsLink = { href: `/${lang}/ara-falls/`, label: lang === 'ko' ? '아라폭포 자세히 보기' : lang === 'en' ? 'Ara Falls full guide' : nearby.falls };
 const faq = messages.faq;
 const faqLd = (() => {
@@ -83,6 +89,23 @@ const faqLd = (() => {
   <Gallery />
   <FeaturedQuotes />
   <Reviews />
+  <section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="font-display text-3xl font-semibold mb-3">{nearby.title}</h2>
+      <p class="mb-5" style="color: var(--text-secondary);">{nearby.description}</p>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
+        {featured.map(place => (
+          <li>
+            <a href={`/${lang}/nearby/${place.slug}/`} class="block h-full p-4 rounded-xl border hover:opacity-70" style="background: var(--card-bg); border-color: var(--border-color);">
+              <span class="block text-sm mb-1" style="color: var(--text-secondary);">{place.label}</span>
+              <span class="font-semibold" style="color: var(--accent);">{place.name} →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a href={`/${lang}/nearby/`} class="font-semibold underline" style="color: var(--accent);">{nearbyLabels.seeAll}</a>
+    </div>
+  </section>
   <SourcesSection />
 
   {araFallsLink && (
@@ -95,7 +118,6 @@ const faqLd = (() => {
         >
           {araFallsLink.label} →
         </a>
-        <a href={`/${lang}/nearby/`} class="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70 ml-4" style="color: var(--accent);">{nearby.title} →</a>
       </div>
     </section>
   )}

@@ -1,4 +1,7 @@
 ---
+import guide from '../../../data/nearby-guide.json';
+import { guideLabels } from '../../../data/nearby-guide';
+import { managementDetails, managementSources } from '../../../data/nearby-management';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { visitInfo, transitNotes } from '../../../data/nearby-visit';
 import { languagesList } from '../../../i18n/ui';
@@ -13,13 +16,22 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const { place } = Astro.props;
 const copy = nearbyCopy[lang];
+const labels = guideLabels[lang];
+const details = guide[place.slug as keyof typeof guide][lang];
 const { name, intro } = place.copy[lang];
 const path = `nearby/${place.slug}`;
 const image = `/${path}.webp`;
 const links = placeLinks(place.copy.ko.name, place.address);
+const arrival = place.slug === 'seeodo' ? {
+  links: placeLinks('세어도 임시 선착장', '인천 서해구 오류동 1554'),
+  name: { ko: '세어도 임시 선착장', en: 'Seeodo temporary ferry pier', zh: '细鱼岛临时渡轮码头', ja: '細魚島の仮設船着き場' }[lang],
+} : { links, name };
 const visit = visitInfo[place.slug];
 const transit = transitNotes[place.slug]?.[lang];
 const operator = place.operator && operatorNames[place.operator]?.[lang];
+const scopedManagement = managementDetails[place.slug as keyof typeof managementDetails];
+const management = scopedManagement?.[lang] ?? (operator && labels.managedBy(name, operator));
+const managementSource = scopedManagement?.source ?? managementSources[place.slug] ?? place.source;
 const area = copy.areas[place.area as keyof typeof copy.areas];
 const related = nearbyPlaces.filter(item => item.area === place.area && item.slug !== place.slug).slice(0, 3);
 const entity = {
@@ -43,7 +55,13 @@ const entity = {
       <p class="text-sm font-semibold mt-6 mb-2" style="color: var(--accent);">{area}</p>
       <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4">{name}</h1>
       <p class="text-lg leading-relaxed mb-4">{intro}</p>
-      <a href={links.map} class="underline" style="color: var(--accent);">{copy.map}</a>
+      <a href={links.map} class="underline" style="color: var(--accent);">{labels.find(name)}</a>
+      <section class="mt-8 mb-10 rounded-xl p-5 sm:p-7 border" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h2 class="font-display text-2xl font-semibold mb-3">{labels.about(name)}</h2>
+        {management && <p class="font-semibold mb-3">{management}</p>}
+        <p class="leading-relaxed">{details.background}</p>
+        {management && <a href={managementSource} class="inline-block mt-3 text-sm underline" style="color: var(--accent);">{labels.authority}</a>}
+      </section>
       <figure class="mt-6 mb-10">
         <img src={image} alt={name} width={place.size[0]} height={place.size[1]} class="w-full rounded-xl" decoding="async" />
         <figcaption class="mt-2 text-sm" style="color: var(--text-muted);"><a href={place.source} class="underline">{copy.source}</a></figcaption>
@@ -62,6 +80,13 @@ const entity = {
         </dl>
       </section>
       <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-4">{copy.planning}</h2>
+        <h3 class="font-semibold mb-2">{labels.route}</h3>
+        <p class="leading-relaxed mb-4">{details.walk}</p>
+        <h3 class="font-semibold mb-2">{labels.photos}</h3>
+        <p class="leading-relaxed">{details.photo}</p>
+      </section>
+      <section class="mb-10">
         <h2 class="font-display text-2xl font-semibold mb-4">{copy.visitorInfo}</h2>
         {visit && <ul class="space-y-2 mb-3">
           {visit.hours && <li>{visit.hours[lang]}</li>}
@@ -75,8 +100,8 @@ const entity = {
         <h2 class="font-display text-2xl font-semibold mb-4">{copy.access}</h2>
         {transit && <p class="mb-3">{transit}</p>}
         <ul class="flex flex-wrap gap-4" style="color: var(--accent);">
-          <li><a href={links.transit} class="underline">{copy.directions}</a></li>
-          <li><a href={links.drive} class="underline">{copy.drive}</a></li>
+          <li><a href={arrival.links.transit} class="underline">{labels.transit(arrival.name)}</a></li>
+          <li><a href={arrival.links.drive} class="underline">{labels.drive(arrival.name)}</a></li>
         </ul>
       </section>
       <section class="mb-10">
@@ -91,7 +116,14 @@ const entity = {
             <summary class="font-semibold">{copy.questions[0]}</summary><p class="mt-2" lang="ko">{place.address}</p>
           </details>
           <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
-            <summary class="font-semibold">{copy.questions[1]}</summary><p class="mt-2"><a href={place.source} class="underline">{copy.source}</a></p>
+            <summary class="font-semibold">{copy.questions[1]}</summary>
+            <p class="mt-2">{visit?.hours?.[lang]} {visit?.admission?.[lang]} <a href={place.source} class="underline">{copy.source}</a></p>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{labels.walkQuestion(name)}</summary><p class="mt-2">{details.walk}</p>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{labels.photoQuestion(name)}</summary><p class="mt-2">{details.photo}</p>
           </details>
           <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
             <summary class="font-semibold">{copy.questions[2]}</summary><p class="mt-2"><a href={links.map} class="underline">{copy.review}</a></p>

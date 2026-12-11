@@ -220,7 +220,8 @@
         "name": "始川公園",
         "intro": "運河沿いから公園の中へ入ると、始川泉周辺の遊歩道に出ます。サイクリングの途中に歩いて休憩できます。"
       }
-    }
+    },
+    "operator": "kwater"
   },
   {
     "slug": "gyeyangsan",
@@ -503,7 +504,8 @@
         "name": "傑浦中央公園",
         "intro": "傑浦北辺駅側から向かい、園路と芝生を巡ります。金浦市街でひと息つける場所です。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "naval-park",
@@ -533,7 +535,8 @@
         "name": "金浦艦上公園",
         "intro": "大明港の隣に退役艦が展示されています。甲板を見学するなら乗艦時間と階段の経路を確認しましょう。"
       }
-    }
+    },
+    "operator": "guc"
   },
   {
     "slug": "sculpture-park",
@@ -563,7 +566,8 @@
         "name": "金浦国際彫刻公園",
         "intro": "森の道に平和と統一をテーマにした彫刻が並びます。作品の間には上り坂もあるので時間に余裕を持ちましょう。"
       }
-    }
+    },
+    "operator": "gcf"
   },
   {
     "slug": "hangang-central",
@@ -593,7 +597,8 @@
         "name": "金浦漢江中央公園",
         "intro": "芝生広場と野草の庭を巡った後、水路沿いにラベニチェへ歩けます。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "gimpo-lake",
@@ -623,7 +628,8 @@
         "name": "金浦漢江新都市湖水公園",
         "intro": "橋と水辺の休憩スペースを通るコースで歩きます。日が傾くと湖面の映り込みを撮りやすくなります。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "eunyeoul-park",
@@ -653,7 +659,8 @@
         "name": "ウンヨウル公園",
         "intro": "麻山洞の近隣公園で、園路と運動スペースを利用できます。長い移動の合間に立ち寄れます。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "modam-park",
@@ -683,7 +690,8 @@
         "name": "モダム公園",
         "intro": "雲陽洞で森の道を歩ける公園です。近くの文化施設の見学とは別に散策時間を取りましょう。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "aegibong",
@@ -713,7 +721,8 @@
         "name": "愛妓峰平和生態公園",
         "intro": "展示館と祖江展望台を合わせて巡ります。管理区域を通るため、予約・身分証明書・入場手続きを出発前に確認しましょう。"
       }
-    }
+    },
+    "operator": "gcf"
   },
   {
     "slug": "taesan-park",
@@ -743,7 +752,8 @@
         "name": "泰山ファミリーパーク",
         "intro": "家族で屋外を散策し、体験施設にも立ち寄れます。体験を目当てにする場合は開催日を確認しましょう。"
       }
-    }
+    },
+    "operator": "guc"
   },
   {
     "slug": "art-village",
@@ -804,7 +814,8 @@
         "name": "ラベニチェ運河",
         "intro": "水路の両岸に商店と遊歩道が続きます。橋から対岸の灯りを撮影でき、水上体験は運航日程を確認しましょう。"
       }
-    }
+    },
+    "operator": "gimpoParks"
   },
   {
     "slug": "ara-marina",
@@ -813,7 +824,7 @@
     "region": "김포",
     "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=385&pageUnit=8&pageIndex=1&searchCnd=all&key=6838&ctgry=9&sortTy=RECOMEND",
     "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_3_2.jpg",
-    "operator": "kwater",
+    "operator": "waterwayPlus",
     "size": [
       550,
       340
@@ -865,7 +876,8 @@
         "name": "大明港",
         "intro": "水産市場と漁船が出入りする港を見学できます。作業区域を避け、見学者用の通路を歩きましょう。"
       }
-    }
+    },
+    "operator": "guc"
   },
   {
     "slug": "munsusan-fortress",
@@ -895,7 +907,8 @@
         "name": "文殊山城",
         "intro": "石垣に沿って登ると江華海峡方面が開けます。坂や石の道があるので下山時間も確保しましょう。"
       }
-    }
+    },
+    "operator": "gimpoCity"
   },
   {
     "slug": "jangneung",
@@ -956,7 +969,8 @@
         "name": "徳浦鎮砲台",
         "intro": "江華海峡を向く砲台と土塁を巡り、水路防衛に使われた地形を見学できます。屋根付きの砲台と海峡を一緒に撮れます。"
       }
-    }
+    },
+    "operator": "gimpoCity"
   },
   {
     "slug": "gimpo-cathedral",
@@ -1017,7 +1031,8 @@
         "name": "牛渚書院",
         "intro": "趙憲を顕彰する書院です。門・中庭・講学の建物の並びを見て、内部の見学は現地案内に従ってください。"
       }
-    }
+    },
+    "operator": "ujeo"
   },
   {
     "slug": "geumjeongsa",
@@ -1047,6 +1062,7 @@
         "name": "金井寺",
         "intro": "境内の庭から堂宇の配置と軒を眺めます。法要中は参拝者の通り道を空け、静かに見学しましょう。"
       }
-    }
+    },
+    "operator": "temple"
   }
 ]

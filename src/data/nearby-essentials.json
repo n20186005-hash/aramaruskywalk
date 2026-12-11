@@ -1,0 +1,1283 @@
+{
+  "rose-garden": {
+    "kind": "garden",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 표지",
+          "중앙 장미 화단",
+          "산자락 둘레길"
+        ],
+        "note": "꽃 가까이에서 사진을 찍을 때도 화단 가장자리 길에 서세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance sign",
+          "central rose beds",
+          "hillside path"
+        ],
+        "note": "Stay on the paths beside the beds when photographing flowers at close range."
+      },
+      "zh": {
+        "steps": [
+          "入口标牌",
+          "中央玫瑰花坛",
+          "山脚园路"
+        ],
+        "note": "近拍花朵时也站在花坛边的园路上。"
+      },
+      "ja": {
+        "steps": [
+          "入口の標識",
+          "中央のバラ花壇",
+          "山側の園路"
+        ],
+        "note": "花を近くから撮るときも花壇脇の園路にとどまります。"
+      }
+    }
+  },
+  "fortress-museum": {
+    "kind": "museum",
+    "phone": "032-450-8313",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 계단",
+          "산성 자료 전시",
+          "출토 유물 전시"
+        ],
+        "note": "등산과 함께 간다면 개관 시간에 맞춰 전시부터 보고 산에 오르세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance stairs",
+          "fortification displays",
+          "excavated artifacts"
+        ],
+        "note": "If combining the visit with a hike, see the exhibits during opening hours before heading uphill."
+      },
+      "zh": {
+        "steps": [
+          "入口台阶",
+          "山城资料展区",
+          "出土文物展区"
+        ],
+        "note": "搭配登山时，先在开馆时间内看展，再上山。"
+      },
+      "ja": {
+        "steps": [
+          "入口の階段",
+          "城郭資料",
+          "出土遺物"
+        ],
+        "note": "登山もするなら開館時間内に展示を見てから山へ向かいます。"
+      }
+    }
+  },
+  "danam-park": {
+    "kind": "park",
+    "copy": {
+      "ko": {
+        "steps": [
+          "운동장 바깥길",
+          "수변 산책로",
+          "운하 조망 지점"
+        ],
+        "note": "운동장에서는 경기 동선 밖으로 걷고 운하 쪽에서는 자전거를 살피세요."
+      },
+      "en": {
+        "steps": [
+          "Outside of the sports grounds",
+          "waterside path",
+          "canal overlook"
+        ],
+        "note": "Stay outside the playing area and watch for cyclists near the canal."
+      },
+      "zh": {
+        "steps": [
+          "运动场外侧",
+          "滨水步道",
+          "运河观景点"
+        ],
+        "note": "经过运动场时走场地外侧，走到水边注意自行车。"
+      },
+      "ja": {
+        "steps": [
+          "運動場の外周",
+          "水辺の遊歩道",
+          "運河の展望場所"
+        ],
+        "note": "グラウンドの外側を通り、運河沿いでは自転車に注意します。"
+      }
+    }
+  },
+  "parkway-madang": {
+    "kind": "park",
+    "copy": {
+      "ko": {
+        "steps": [
+          "도착 지점",
+          "조형 갯벌",
+          "들판 데크"
+        ],
+        "note": "아이와 갈 때는 자전거길을 가로지르는 횟수가 적은 동선을 택하세요."
+      },
+      "en": {
+        "steps": [
+          "Arrival area",
+          "landscaped mudflat",
+          "field deck"
+        ],
+        "note": "With kids, choose a route that minimizes crossings of the cycle path."
+      },
+      "zh": {
+        "steps": [
+          "下车点",
+          "人工潮滩",
+          "草地观景平台"
+        ],
+        "note": "带儿童游览时，优先选少横穿自行车道的走法。"
+      },
+      "ja": {
+        "steps": [
+          "到着地点",
+          "造形干潟",
+          "原っぱのデッキ"
+        ],
+        "note": "子ども連れなら自転車道を横切る回数が少ない道を選びます。"
+      }
+    }
+  },
+  "suhyangwon": {
+    "kind": "garden",
+    "copy": {
+      "ko": {
+        "steps": [
+          "정원 입구",
+          "수향루 앞",
+          "운하 쪽 정원길"
+        ],
+        "note": "누각의 단청은 멀리서 지붕선을 본 뒤 가까이에서 처마 밑을 보면 잘 드러납니다."
+      },
+      "en": {
+        "steps": [
+          "Garden entrance",
+          "Suhyangnu pavilion",
+          "canal-facing path"
+        ],
+        "note": "Take in the roofline from afar, then look up beneath the eaves to see the painted details."
+      },
+      "zh": {
+        "steps": [
+          "园门",
+          "水乡楼前",
+          "靠运河一侧的园路"
+        ],
+        "note": "先退远看屋顶轮廓，再走近抬头看檐下彩绘。"
+      },
+      "ja": {
+        "steps": [
+          "庭園入口",
+          "水郷楼前",
+          "運河側の園路"
+        ],
+        "note": "少し離れて屋根の輪郭を見てから、軒下の彩色を眺めます。"
+      }
+    }
+  },
+  "gyulhyeon-naru": {
+    "kind": "waterfront",
+    "copy": {
+      "ko": {
+        "steps": [
+          "나루 데크",
+          "전망 엘리베이터",
+          "맞은편 수변 데크"
+        ],
+        "note": "짧게 들를 때는 한쪽 데크에서 교각을 보고 같은 쪽으로 돌아오세요."
+      },
+      "en": {
+        "steps": [
+          "Landing deck",
+          "viewing elevator",
+          "opposite-bank boardwalk"
+        ],
+        "note": "For a short stop, see the bridge piers from one bank and return without crossing."
+      },
+      "zh": {
+        "steps": [
+          "渡口栈道",
+          "观景电梯",
+          "对岸栈道"
+        ],
+        "note": "时间短时，留在同一岸看桥墩，再沿原岸返回。"
+      },
+      "ja": {
+        "steps": [
+          "船着き場のデッキ",
+          "展望エレベーター",
+          "対岸のデッキ"
+        ],
+        "note": "短時間なら片岸のデッキから橋脚を眺め、渡らずに戻ります。"
+      }
+    }
+  },
+  "sicheon-park": {
+    "kind": "park",
+    "phone": "070-8671-0851",
+    "copy": {
+      "ko": {
+        "steps": [
+          "검암역 쪽 접근로",
+          "시천교 주변",
+          "시천샘"
+        ],
+        "note": "산책이 목적이라면 운하 자전거길보다 시천샘으로 이어지는 공원 안길에 시간을 두세요."
+      },
+      "en": {
+        "steps": [
+          "Geomam Station approach",
+          "Sicheon Bridge area",
+          "Sicheonsaem spring"
+        ],
+        "note": "For a walk, spend more time on the park path to the spring than on the canal cycle path."
+      },
+      "zh": {
+        "steps": [
+          "黔岩站一侧",
+          "始川桥一带",
+          "始川泉"
+        ],
+        "note": "以散步为主时，把时间留给通往始川泉的园内步道。"
+      },
+      "ja": {
+        "steps": [
+          "黔岩駅側の道",
+          "始川橋周辺",
+          "始川泉"
+        ],
+        "note": "徒歩なら運河の自転車道より泉へ向かう園路をゆっくり歩きます。"
+      }
+    }
+  },
+  "gyeyangsan": {
+    "kind": "mountain",
+    "phone": "032-450-4903",
+    "copy": {
+      "ko": {
+        "steps": [
+          "산성박물관 쪽 등산로",
+          "능선",
+          "정상과 원점 회귀"
+        ],
+        "note": "일몰 전 하산할 수 있게 출발하고 물과 미끄럼이 적은 신발을 준비하세요."
+      },
+      "en": {
+        "steps": [
+          "Fortress Museum trail approach",
+          "ridge",
+          "summit and return"
+        ],
+        "note": "Allow enough daylight for descent and bring water and shoes with good grip."
+      },
+      "zh": {
+        "steps": [
+          "山城博物馆一侧登山口",
+          "山脊",
+          "山顶后原路返回"
+        ],
+        "note": "预留日落前下山的时间，带水并穿防滑鞋。"
+      },
+      "ja": {
+        "steps": [
+          "山城博物館側の登山口",
+          "尾根",
+          "山頂から往路を下山"
+        ],
+        "note": "日没前に下山できる時間に出発し、水と滑りにくい靴を用意します。"
+      }
+    }
+  },
+  "ara-tower": {
+    "kind": "observatory",
+    "copy": {
+      "ko": {
+        "steps": [
+          "인천터미널 방면 광장",
+          "전망층",
+          "정서진 방향 수변"
+        ],
+        "note": "실내에서 촬영할 때 렌즈를 유리에 가까이 대고 플래시를 끄세요."
+      },
+      "en": {
+        "steps": [
+          "Incheon Terminal plaza",
+          "observation floor",
+          "waterfront toward Jeongseojin"
+        ],
+        "note": "For photos through glass, hold the lens close to the window and turn off the flash."
+      },
+      "zh": {
+        "steps": [
+          "仁川客运站前广场",
+          "观景层",
+          "正西津方向的水岸"
+        ],
+        "note": "隔着玻璃拍摄时，镜头靠近玻璃，关闭闪光灯。"
+      },
+      "ja": {
+        "steps": [
+          "仁川ターミナル前の広場",
+          "展望階",
+          "正西津側の水辺"
+        ],
+        "note": "ガラス越しに撮るときはレンズを窓に近づけ、フラッシュを切ります。"
+      }
+    }
+  },
+  "jeongseojin": {
+    "kind": "waterfront",
+    "phone": "032-560-5930",
+    "copy": {
+      "ko": {
+        "steps": [
+          "여객터미널 쪽",
+          "노을종",
+          "바다 쪽 난간"
+        ],
+        "note": "일몰이 목적이라면 밝을 때 돌아갈 길과 타고 갈 교통편부터 정해두세요."
+      },
+      "en": {
+        "steps": [
+          "Passenger terminal side",
+          "Sunset Bell",
+          "seaward railing"
+        ],
+        "note": "For sunset, work out your return route and transport while it is still light."
+      },
+      "zh": {
+        "steps": [
+          "客运站一侧",
+          "落日钟",
+          "面海栏杆"
+        ],
+        "note": "专程看日落时，趁天亮确认返程步行路线和交通。"
+      },
+      "ja": {
+        "steps": [
+          "旅客ターミナル側",
+          "夕日の鐘",
+          "海側の柵"
+        ],
+        "note": "夕日を見に行くなら明るいうちに帰り道と交通手段を決めます。"
+      }
+    }
+  },
+  "cheongna-lake": {
+    "kind": "park",
+    "phone": "032-456-2748",
+    "copy": {
+      "ko": {
+        "steps": [
+          "호숫가 진입로",
+          "분수 광장",
+          "맞은편 호숫길"
+        ],
+        "note": "분수만 볼 때는 호수 전체를 돌기보다 분수 광장에 가까운 쪽으로 들어가세요."
+      },
+      "en": {
+        "steps": [
+          "Lakeside entrance path",
+          "fountain plaza",
+          "opposite-shore path"
+        ],
+        "note": "If the fountain is your focus, approach from the plaza side and skip the full loop."
+      },
+      "zh": {
+        "steps": [
+          "湖边入口",
+          "喷泉广场",
+          "对岸步道"
+        ],
+        "note": "专程看喷泉时，从靠喷泉广场的一侧进园，省去绕湖全程。"
+      },
+      "ja": {
+        "steps": [
+          "湖畔の入口",
+          "噴水広場",
+          "対岸の遊歩道"
+        ],
+        "note": "噴水が目当てなら湖を一周せず、噴水広場に近い側から入ります。"
+      }
+    }
+  },
+  "canalway": {
+    "kind": "waterfront",
+    "phone": "032-456-2749",
+    "copy": {
+      "ko": {
+        "steps": [
+          "물가 보행로",
+          "보행교",
+          "맞은편 상가 쪽 연결로"
+        ],
+        "note": "수로 가까이 걷다가 쉴 때는 상가 쪽으로 이어지는 계단이나 통로를 이용하세요."
+      },
+      "en": {
+        "steps": [
+          "Waterside path",
+          "footbridge",
+          "steps toward the opposite shopfronts"
+        ],
+        "note": "For a break, leave the lower canal path using a connection up to the shops."
+      },
+      "zh": {
+        "steps": [
+          "滨水步道",
+          "步行桥",
+          "对岸上商街的连接路"
+        ],
+        "note": "要休息时，从低处水道步道沿连接通道上到商街。"
+      },
+      "ja": {
+        "steps": [
+          "水辺の道",
+          "歩道橋",
+          "対岸の商店街への連絡路"
+        ],
+        "note": "休憩するなら低い水辺の道から商店街への連絡路で上がります。"
+      }
+    }
+  },
+  "biological-resources": {
+    "kind": "museum",
+    "phone": "032-590-7000",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 안내도",
+          "표본 전시",
+          "서식지 재현 전시"
+        ],
+        "note": "아이와 함께라면 먼저 익숙한 동물 표본을 찾고, 그 동물의 서식지 전시로 이어보세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance map",
+          "specimen exhibits",
+          "habitat displays"
+        ],
+        "note": "With kids, start by finding a familiar animal specimen and then look for its habitat."
+      },
+      "zh": {
+        "steps": [
+          "入口导览图",
+          "标本展区",
+          "栖息地复原展区"
+        ],
+        "note": "亲子看展时，先找孩子熟悉的动物标本，再去看它的栖息地。"
+      },
+      "ja": {
+        "steps": [
+          "入口の案内図",
+          "標本展示",
+          "生息地の再現展示"
+        ],
+        "note": "子ども連れなら身近な動物の標本を探し、その生息地の展示へ進みます。"
+      }
+    }
+  },
+  "seeodo": {
+    "kind": "island",
+    "phone": "032-560-4163",
+    "copy": {
+      "ko": {
+        "steps": [
+          "섬 선착장",
+          "마을길",
+          "해안길에서 돌아오기"
+        ],
+        "note": "육지 임시 선착장에서 배에 오릅니다. 돌아오는 배의 출항 시간을 기준으로 섬 산책을 잡으세요."
+      },
+      "en": {
+        "steps": [
+          "Island landing",
+          "village lanes",
+          "coastal path and return"
+        ],
+        "note": "Board at the temporary mainland pier and plan the island walk around your return sailing."
+      },
+      "zh": {
+        "steps": [
+          "岛上码头",
+          "村路",
+          "海岸步道后折返"
+        ],
+        "note": "从大陆临时码头登船，按返程班次倒推岛上的步行时间。"
+      },
+      "ja": {
+        "steps": [
+          "島の船着き場",
+          "集落の道",
+          "海岸路から折り返し"
+        ],
+        "note": "本土の仮設船着き場から乗船し、帰りの便の時刻に合わせて島内を歩きます。"
+      }
+    }
+  },
+  "cheongna-camping": {
+    "kind": "camp",
+    "phone": "0507-1321-6734",
+    "copy": {
+      "ko": {
+        "steps": [
+          "캠핑장 관리동",
+          "배정받은 사이트",
+          "공원 연결로"
+        ],
+        "note": "투숙객은 산책부터 시작하기보다 관리동에서 먼저 입실 안내를 받으세요."
+      },
+      "en": {
+        "steps": [
+          "Camp reception",
+          "assigned campsite",
+          "path to the park"
+        ],
+        "note": "Overnight guests should check in at reception before heading into the park."
+      },
+      "zh": {
+        "steps": [
+          "露营地管理处",
+          "分配到的营位",
+          "公园连接步道"
+        ],
+        "note": "过夜游客先到管理处办理入住，再出发散步。"
+      },
+      "ja": {
+        "steps": [
+          "キャンプ場受付",
+          "指定サイト",
+          "公園への連絡路"
+        ],
+        "note": "宿泊する場合は公園を散策する前に受付を済ませます。"
+      }
+    }
+  },
+  "geolpo-central": {
+    "kind": "park",
+    "phone": "031-980-5631",
+    "copy": {
+      "ko": {
+        "steps": [
+          "걸포북변역 쪽 입구",
+          "나무길",
+          "잔디광장"
+        ],
+        "note": "가볍게 쉬려면 잔디 중앙까지 가지 않고 나무길을 따라 그늘을 찾아보세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance on the Geolpo Bukbyeon side",
+          "tree-lined path",
+          "lawn"
+        ],
+        "note": "For a short rest, follow the tree-lined path to shade near the lawn."
+      },
+      "zh": {
+        "steps": [
+          "杰浦北边站一侧入口",
+          "林荫道",
+          "草坪广场"
+        ],
+        "note": "短歇时可沿林荫道找草坪旁的阴凉处。"
+      },
+      "ja": {
+        "steps": [
+          "傑浦北辺駅側の入口",
+          "並木道",
+          "芝生広場"
+        ],
+        "note": "短い休憩なら並木道を歩き、芝生の近くの日陰を探します。"
+      }
+    }
+  },
+  "naval-park": {
+    "kind": "museum",
+    "phone": "031-987-4097",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 광장",
+          "함정 외관",
+          "개방 시 함내 관람로"
+        ],
+        "note": "갑판과 함내 동선에 계단이 있습니다. 계단이 부담되면 광장에서 선체를 감상하세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance plaza",
+          "exterior of the ship",
+          "shipboard route when open"
+        ],
+        "note": "The deck and interior route involve stairs. For a stair-free visit, view the hull from the plaza."
+      },
+      "zh": {
+        "steps": [
+          "入口广场",
+          "舰艇外观",
+          "开放时走舰内参观线"
+        ],
+        "note": "登甲板和进入舰内要走楼梯。希望避开台阶时，在广场看船体。"
+      },
+      "ja": {
+        "steps": [
+          "入口広場",
+          "艦の外観",
+          "公開時は艦内見学路"
+        ],
+        "note": "甲板と艦内の経路には階段があります。階段を避けるなら広場から船体を見学します。"
+      }
+    }
+  },
+  "sculpture-park": {
+    "kind": "art",
+    "phone": "031-984-5167",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 작품 안내도",
+          "숲길 아래 작품",
+          "오르막 위 전시"
+        ],
+        "note": "오르막까지 돌 시간이 없으면 지도에서 입구 가까운 작품 몇 점을 골라보세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance artwork map",
+          "sculptures on the lower path",
+          "uphill exhibits"
+        ],
+        "note": "If short on time, use the map to pick a few works near the entrance."
+      },
+      "zh": {
+        "steps": [
+          "入口作品分布图",
+          "下段林道作品",
+          "坡上展区"
+        ],
+        "note": "来不及上坡时，按地图选几件入口附近的作品细看。"
+      },
+      "ja": {
+        "steps": [
+          "入口の作品案内図",
+          "低い園路の作品",
+          "坂の上の展示"
+        ],
+        "note": "時間が短ければ地図で入口に近い作品をいくつか選びます。"
+      }
+    }
+  },
+  "hangang-central": {
+    "kind": "park",
+    "phone": "031-5186-4627",
+    "copy": {
+      "ko": {
+        "steps": [
+          "잔디광장",
+          "야생화정원",
+          "금빛수로 방면 출구"
+        ],
+        "note": "라베니체까지 이어 걸을 계획이면 출발할 때 돌아오는 교통편도 함께 정하세요."
+      },
+      "en": {
+        "steps": [
+          "Lawn plaza",
+          "wildflower garden",
+          "exit toward Goldwater Canal"
+        ],
+        "note": "For a one-way walk to Laveniche, plan your return transport before starting."
+      },
+      "zh": {
+        "steps": [
+          "草坪广场",
+          "野花园",
+          "金色水道方向出口"
+        ],
+        "note": "如计划单程走到拉维尼切，出发时一并安排返程交通。"
+      },
+      "ja": {
+        "steps": [
+          "芝生広場",
+          "野草園",
+          "金色水路側の出口"
+        ],
+        "note": "ラベニチェまで片道で歩くなら出発前に帰りの交通手段を決めます。"
+      }
+    }
+  },
+  "gimpo-lake": {
+    "kind": "park",
+    "phone": "031-5186-4627",
+    "copy": {
+      "ko": {
+        "steps": [
+          "물가 안내판",
+          "다리",
+          "호숫가 쉼터"
+        ],
+        "note": "반영 사진을 원한다면 물결이 잔잔한 쪽 호숫길에서 멈춰보세요."
+      },
+      "en": {
+        "steps": [
+          "Waterside signs",
+          "bridge",
+          "lakeside rest area"
+        ],
+        "note": "For reflections, stop on the side of the lake where the surface is calmest."
+      },
+      "zh": {
+        "steps": [
+          "水边导览牌",
+          "桥",
+          "湖岸休息区"
+        ],
+        "note": "拍倒影时，走到水面最平静的一侧停留。"
+      },
+      "ja": {
+        "steps": [
+          "湖畔の案内板",
+          "橋",
+          "湖畔の休憩場所"
+        ],
+        "note": "映り込みを撮るなら湖面が穏やかな側で足を止めます。"
+      }
+    }
+  },
+  "eunyeoul-park": {
+    "kind": "park",
+    "phone": "031-5186-4627",
+    "copy": {
+      "ko": {
+        "steps": [
+          "근린공원 입구",
+          "둘레 산책로",
+          "잔디 구역 가장자리"
+        ],
+        "note": "운동 공간을 지날 때는 기구 사용 구역 바깥의 길을 이용하세요."
+      },
+      "en": {
+        "steps": [
+          "Neighborhood entrance",
+          "perimeter path",
+          "lawn edge"
+        ],
+        "note": "Follow the path outside the exercise area when passing the equipment."
+      },
+      "zh": {
+        "steps": [
+          "社区公园入口",
+          "外围园路",
+          "草坪边缘"
+        ],
+        "note": "经过运动设施时，从器械区外侧的园路通过。"
+      },
+      "ja": {
+        "steps": [
+          "近隣公園の入口",
+          "外周の園路",
+          "芝生の縁"
+        ],
+        "note": "運動器具の脇を通るときは利用区画の外側を歩きます。"
+      }
+    }
+  },
+  "modam-park": {
+    "kind": "park",
+    "phone": "031-980-5638",
+    "copy": {
+      "ko": {
+        "steps": [
+          "주거지 쪽 입구",
+          "숲 속 오르막",
+          "열린 조망 지점"
+        ],
+        "note": "비가 온 뒤에는 흙길 내리막에서 발밑을 살피고 짧게 돌아오세요."
+      },
+      "en": {
+        "steps": [
+          "Neighborhood entrance",
+          "wooded uphill path",
+          "open viewpoint"
+        ],
+        "note": "After rain, take care on downhill dirt paths and keep the walk short."
+      },
+      "zh": {
+        "steps": [
+          "住宅区一侧入口",
+          "林中上坡路",
+          "视野开阔处"
+        ],
+        "note": "雨后走泥土下坡要留意脚下，可从短线折返。"
+      },
+      "ja": {
+        "steps": [
+          "住宅地側の入口",
+          "森の坂道",
+          "視界が開ける場所"
+        ],
+        "note": "雨上がりは土の下り坂に注意し、短めに折り返します。"
+      }
+    }
+  },
+  "aegibong": {
+    "kind": "observatory",
+    "phone": "031-989-3949",
+    "copy": {
+      "ko": {
+        "steps": [
+          "매표소",
+          "전시관",
+          "조강 전망대"
+        ],
+        "note": "신분증을 챙기고 입장 예약을 먼저 하세요. 퇴장 시간에 맞춰 전망대에서 내려오세요."
+      },
+      "en": {
+        "steps": [
+          "Ticket office",
+          "exhibition hall",
+          "Jogang Observatory"
+        ],
+        "note": "Bring ID, reserve admission first and leave the observatory in time for the required exit."
+      },
+      "zh": {
+        "steps": [
+          "售票处",
+          "展览馆",
+          "祖江观景台"
+        ],
+        "note": "先预约入场并带好身份证件，按规定离场时间从观景台下来。"
+      },
+      "ja": {
+        "steps": [
+          "券売所",
+          "展示館",
+          "祖江展望台"
+        ],
+        "note": "身分証を用意して先に入場を予約し、退出時刻に間に合うよう展望台から下ります。"
+      }
+    }
+  },
+  "taesan-park": {
+    "kind": "park",
+    "phone": "031-997-6868",
+    "copy": {
+      "ko": {
+        "steps": [
+          "입구 안내판",
+          "야외 놀이터와 산책 공간",
+          "체험시설"
+        ],
+        "note": "공예 체험을 일정에 넣었다면 공원 개방 시간과 별도로 체험 시간표를 확인하세요."
+      },
+      "en": {
+        "steps": [
+          "Entrance map",
+          "outdoor play and walking areas",
+          "activity facilities"
+        ],
+        "note": "For a craft session, check its timetable separately from the park’s opening hours."
+      },
+      "zh": {
+        "steps": [
+          "入口导览牌",
+          "户外游乐及步行区",
+          "体验设施"
+        ],
+        "note": "想参加手工体验时，分别查看体验场次和公园开放时间。"
+      },
+      "ja": {
+        "steps": [
+          "入口の案内板",
+          "屋外の遊び場と園路",
+          "体験施設"
+        ],
+        "note": "工芸体験をする場合は公園の開園時間と別に体験の時間割を確認します。"
+      }
+    }
+  },
+  "art-village": {
+    "kind": "art",
+    "phone": "031-999-3971",
+    "copy": {
+      "ko": {
+        "steps": [
+          "한옥마을 골목",
+          "마당",
+          "아트센터 전시실"
+        ],
+        "note": "전시가 목적이라면 방문 날짜에 아트센터 프로그램이 열리는지 먼저 살펴보세요."
+      },
+      "en": {
+        "steps": [
+          "Hanok lanes",
+          "courtyard",
+          "Art Center galleries"
+        ],
+        "note": "If visiting for an exhibition, look up the Art Center’s program for your date."
+      },
+      "zh": {
+        "steps": [
+          "韩屋巷道",
+          "庭院",
+          "艺术中心展厅"
+        ],
+        "note": "以看展为主时，先查当天艺术中心的展览安排。"
+      },
+      "ja": {
+        "steps": [
+          "韓屋の路地",
+          "中庭",
+          "アートセンターの展示室"
+        ],
+        "note": "展示が目当てなら訪問日のアートセンターの催しを先に確認します。"
+      }
+    }
+  },
+  "laveniche": {
+    "kind": "waterfront",
+    "phone": "070-4242-0340",
+    "copy": {
+      "ko": {
+        "steps": [
+          "수로 한쪽 보행로",
+          "다리 위",
+          "맞은편 상가길"
+        ],
+        "note": "수상레저 매표 시간은 산책 동선과 별도로 확인하세요. 다리에서는 다른 통행객이 지나갈 공간을 남겨두세요."
+      },
+      "en": {
+        "steps": [
+          "Path along one bank",
+          "bridge",
+          "shopfront walk on the other side"
+        ],
+        "note": "Check boating ticket hours separately. Leave room for other walkers when stopping on a bridge."
+      },
+      "zh": {
+        "steps": [
+          "一岸步道",
+          "桥上",
+          "对岸商街"
+        ],
+        "note": "乘船购票时间单独查看，在桥上停留时给行人留出通道。"
+      },
+      "ja": {
+        "steps": [
+          "片岸の遊歩道",
+          "橋の上",
+          "対岸の商店街"
+        ],
+        "note": "水上レジャーの券売時間は別に確認し、橋では通行人のために道を空けます。"
+      }
+    }
+  },
+  "ara-marina": {
+    "kind": "waterfront",
+    "phone": "031-980-5631",
+    "copy": {
+      "ko": {
+        "steps": [
+          "마리나 공개 진입로",
+          "계류장 전망",
+          "예약 체험 집결지"
+        ],
+        "note": "출항이 목적이라면 예약 확인서의 집결지를 사용하세요. 계류 작업 중인 잔교는 통행을 피하세요."
+      },
+      "en": {
+        "steps": [
+          "Public marina entrance",
+          "berth view",
+          "booked activity meeting point"
+        ],
+        "note": "For a booked trip, navigate to the meeting point in your confirmation and stay clear of working pontoons."
+      },
+      "zh": {
+        "steps": [
+          "码头公共入口",
+          "泊位观景处",
+          "已预约活动的集合点"
+        ],
+        "note": "已预约出海时，按确认单找集合点，绕开正在作业的浮桥。"
+      },
+      "ja": {
+        "steps": [
+          "マリーナの公開入口",
+          "係留場の眺め",
+          "予約体験の集合場所"
+        ],
+        "note": "乗船は予約確認書の集合場所へ。作業中の桟橋には近づきません。"
+      }
+    }
+  },
+  "daemyeong-port": {
+    "kind": "waterfront",
+    "copy": {
+      "ko": {
+        "steps": [
+          "수산시장 주변",
+          "공개 통행로",
+          "부두 가장자리"
+        ],
+        "note": "시장이 목적이라면 상점 영업시간과 항구 공용 구역의 이용을 따로 생각해 일정을 잡으세요."
+      },
+      "en": {
+        "steps": [
+          "Seafood market area",
+          "public walkway",
+          "harbor edge"
+        ],
+        "note": "For the market, plan around shop hours independently of access to the public harbor area."
+      },
+      "zh": {
+        "steps": [
+          "水产市场周边",
+          "公众通道",
+          "开放港边"
+        ],
+        "note": "专程逛市场时，按商铺营业时间安排行程，和港口公共区分开考虑。"
+      },
+      "ja": {
+        "steps": [
+          "水産市場周辺",
+          "公共通路",
+          "岸壁の端"
+        ],
+        "note": "市場が目当てなら港の公共区域と別に、店舗の営業時間に合わせて訪れます。"
+      }
+    }
+  },
+  "munsusan-fortress": {
+    "kind": "heritage",
+    "copy": {
+      "ko": {
+        "steps": [
+          "산성 표지가 있는 등산로",
+          "성벽 구간",
+          "해협 조망 지점"
+        ],
+        "note": "성벽 위를 따라 걷기보다 공개 등산로에서 돌벽과 해협을 바라보세요."
+      },
+      "en": {
+        "steps": [
+          "Signed fortress trail",
+          "rampart section",
+          "view of the strait"
+        ],
+        "note": "View the ramparts and strait from the public trail. Keep off the top of the wall."
+      },
+      "zh": {
+        "steps": [
+          "有山城标识的登山道",
+          "石墙段",
+          "海峡观景处"
+        ],
+        "note": "从开放登山道看石墙和海峡，绕开城墙顶部。"
+      },
+      "ja": {
+        "steps": [
+          "山城の標識がある道",
+          "城壁区間",
+          "海峡の展望場所"
+        ],
+        "note": "公開登山道から城壁と海峡を眺め、城壁の上には立ち入りません。"
+      }
+    }
+  },
+  "jangneung": {
+    "kind": "heritage",
+    "phone": "031-984-2897",
+    "copy": {
+      "ko": {
+        "steps": [
+          "숲길 입구",
+          "홍살문",
+          "제향 공간"
+        ],
+        "note": "폐장 시각과 입장 마감 시각은 다릅니다. 관람 안내에 적힌 입장 마감 전에 도착하세요."
+      },
+      "en": {
+        "steps": [
+          "Wooded entrance path",
+          "red gate",
+          "ritual grounds"
+        ],
+        "note": "Arrive before last admission, which is earlier than closing time."
+      },
+      "zh": {
+        "steps": [
+          "林道入口",
+          "红箭门",
+          "祭祀空间"
+        ],
+        "note": "闭园前会提前停止入场，按最后入场时间安排抵达。"
+      },
+      "ja": {
+        "steps": [
+          "林道入口",
+          "紅箭門",
+          "祭祀空間"
+        ],
+        "note": "閉園より先に入場を締め切るため、最終入場時刻までに到着しましょう。"
+      }
+    }
+  },
+  "deokpojin": {
+    "kind": "heritage",
+    "copy": {
+      "ko": {
+        "steps": [
+          "공개 산책로 입구",
+          "포대 구간",
+          "해협을 향한 둔덕"
+        ],
+        "note": "포대 사이 흙길과 둔덕에는 높낮이가 있습니다. 바닥이 젖었을 때는 경사에 주의하세요."
+      },
+      "en": {
+        "steps": [
+          "Public trail entrance",
+          "battery positions",
+          "earthworks facing the strait"
+        ],
+        "note": "The paths and earthworks between batteries are uneven. Take care on slopes after rain."
+      },
+      "zh": {
+        "steps": [
+          "开放步道入口",
+          "炮台段",
+          "面向海峡的土垒"
+        ],
+        "note": "炮位之间的土路与土垒有高差，雨后走坡道时留意脚下。"
+      },
+      "ja": {
+        "steps": [
+          "公開園路入口",
+          "砲台区間",
+          "海峡に面した土塁"
+        ],
+        "note": "砲台の間の土道と土塁には高低差があります。雨の後は斜面に注意します。"
+      }
+    }
+  },
+  "gimpo-cathedral": {
+    "kind": "worship",
+    "phone": "031-983-8811",
+    "copy": {
+      "ko": {
+        "steps": [
+          "북변동 골목",
+          "성당 입구 계단",
+          "공개 외부 공간"
+        ],
+        "note": "예배 중에는 출입구를 비워두고 실내 촬영은 본당의 안내를 따르세요."
+      },
+      "en": {
+        "steps": [
+          "Bukbyeon-dong lane",
+          "entrance steps",
+          "publicly accessible exterior"
+        ],
+        "note": "Keep the entrance clear during services and follow parish rules on indoor photography."
+      },
+      "zh": {
+        "steps": [
+          "北边洞街巷",
+          "教堂入口台阶",
+          "公开外部区域"
+        ],
+        "note": "礼仪期间让出出入口，室内拍摄遵照堂区指引。"
+      },
+      "ja": {
+        "steps": [
+          "北辺洞の路地",
+          "教会入口の階段",
+          "公開されている屋外"
+        ],
+        "note": "典礼中は入口を空け、屋内撮影は教会の案内に従います。"
+      }
+    }
+  },
+  "ujeo-seowon": {
+    "kind": "heritage",
+    "copy": {
+      "ko": {
+        "steps": [
+          "서원 대문",
+          "개방 시 마당",
+          "강학 건물 외관"
+        ],
+        "note": "대문이 닫혀 있으면 바깥길에서 문과 담장의 배치를 보고 돌아오세요."
+      },
+      "en": {
+        "steps": [
+          "Academy gate",
+          "courtyard when open",
+          "teaching hall exterior"
+        ],
+        "note": "If the gate is shut, look at the gate and enclosing walls from the outside path."
+      },
+      "zh": {
+        "steps": [
+          "书院正门",
+          "开放时进入庭院",
+          "讲学建筑外观"
+        ],
+        "note": "正门关闭时，从门外看大门与围墙的布局，再沿原路返回。"
+      },
+      "ja": {
+        "steps": [
+          "書院の正門",
+          "公開時は中庭へ",
+          "講学建物の外観"
+        ],
+        "note": "正門が閉まっているときは外の道から門と塀の配置を見ます。"
+      }
+    }
+  },
+  "geumjeongsa": {
+    "kind": "worship",
+    "copy": {
+      "ko": {
+        "steps": [
+          "사찰 진입로",
+          "공개 마당",
+          "전각 외관"
+        ],
+        "note": "참배객의 길을 막지 않도록 마당 가장자리에서 처마와 기단을 살펴보세요."
+      },
+      "en": {
+        "steps": [
+          "Temple approach",
+          "public courtyard",
+          "hall exteriors"
+        ],
+        "note": "Study the eaves and foundations from the courtyard edge, leaving the central route clear for worshippers."
+      },
+      "zh": {
+        "steps": [
+          "寺院入口道路",
+          "开放庭院",
+          "殿宇外观"
+        ],
+        "note": "站在庭院边观察屋檐与台基，把中央通道留给礼佛者。"
+      },
+      "ja": {
+        "steps": [
+          "寺院への道",
+          "公開の中庭",
+          "堂宇の外観"
+        ],
+        "note": "参拝の動線を空け、中庭の端から軒と基壇を見ます。"
+      }
+    }
+  }
+}

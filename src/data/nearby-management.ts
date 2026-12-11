@@ -21,7 +21,7 @@ export const managementSources: Record<string, string> = {
   'sculpture-park': 'https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?key=6840&tourNo=390',
   'aegibong': 'https://www.gimpocouncil.go.kr/upload/mnts/apndx/a08/A0000007481.pdf#page=98',
   'taesan-park': 'https://www.guc.or.kr/facility/park_taesan.php',
-  'art-village': 'https://www.gcf.or.kr/main/content/view.do?sn=49',
+  'art-village': 'https://www.gcf.or.kr/main/organ/list.do?vw=dept',
   laveniche: 'https://m1.gimpo.go.kr/site/mayor_2022/images/contents/cts8517_file01.pdf#page=325',
   'ara-marina': 'https://infomarina.go.kr/marinaInfo/info_sub_1.do?bscd=101&mn=3',
   'daemyeong-port': 'https://www.guc.or.kr/facility/park_daemyung.asp',

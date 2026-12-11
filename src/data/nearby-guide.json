@@ -23,22 +23,22 @@
   },
   "fortress-museum": {
     "ko": {
-      "background": "계양산성 발굴 자료를 통해 산성이 능선과 비탈을 어떻게 이용했는지 살펴볼 수 있습니다.",
+      "background": "계양산성 발굴 자료를 통해 산성이 능선과 비탈을 어떻게 이용했는지 살펴볼 수 있습니다. 2020년 5월 개관한 산성 전문 박물관입니다.",
       "walk": "박물관 앞 계단에서 건물 전체를 보고 전시실에서 유물과 성곽 자료를 살펴보세요.",
       "photo": "계단 아래에서 전시관의 두 건물과 가운데 진입로를 한 프레임에 담으세요."
     },
     "en": {
-      "background": "Excavated material from Gyeyangsan Fortress shows how mountain defenses made use of ridges and slopes.",
+      "background": "Excavated material from Gyeyangsan Fortress shows how mountain defenses made use of ridges and slopes. The museum opened in May 2020 with a focus on mountain fortifications.",
       "walk": "Start at the entrance stairs, then look for the artifacts and fortification displays inside.",
       "photo": "From the foot of the steps, put the two wings and the central approach in one frame."
     },
     "zh": {
-      "background": "桂阳山城的出土材料展现了山城如何利用山脊和斜坡布防。",
+      "background": "桂阳山城的出土材料展现了山城如何利用山脊和斜坡布防。 这座以山城为主题的博物馆于 2020 年 5 月开馆。",
       "walk": "先在入口台阶下看建筑全貌，再入内看出土文物和城防展览。",
       "photo": "从台阶底部拍进两侧建筑和中间的入口通道。"
     },
     "ja": {
-      "background": "桂陽山城の出土資料から、稜線と斜面を生かした防御の工夫が分かります。",
+      "background": "桂陽山城の出土資料から、稜線と斜面を生かした防御の工夫が分かります。 2020年5月に開館した山城専門の博物館です。",
       "walk": "入口の階段下で建物を見渡し、展示室で遺物と城郭資料を見ます。",
       "photo": "階段下から左右の棟と中央のアプローチを一枚に収めます。"
     }
@@ -199,22 +199,22 @@
   },
   "jeongseojin": {
     "ko": {
-      "background": "운하가 바다와 만나는 지점이며 노을종은 이곳의 일몰을 중심으로 만든 조형물입니다.",
+      "background": "운하가 바다와 만나는 지점이며 노을종은 이곳의 일몰을 중심으로 만든 조형물입니다. 노을종의 둥근 외형은 서해 조약돌을 본떴습니다.",
       "walk": "여객터미널 쪽에서 수변 광장으로 걸어가 노을종을 둘러본 뒤 바다 쪽 난간까지 가세요.",
       "photo": "조형물 너머로 해가 보이는 자리를 해가 지기 전에 찾아두세요."
     },
     "en": {
-      "background": "The canal meets the sea here, where the Sunset Bell sculpture frames its best-known view.",
+      "background": "The canal meets the sea here, where the Sunset Bell sculpture frames its best-known view. The bell’s rounded outer form takes its shape from a west-coast pebble.",
       "walk": "From the terminal, cross the waterfront plaza, pass the sculpture and continue to the seaward railing.",
       "photo": "Scout an angle through the sculpture before sunset so you can line it up with the light."
     },
     "zh": {
-      "background": "这里是运河与大海的交汇处，落日钟雕塑为黄昏海景提供取景框。",
+      "background": "这里是运河与大海的交汇处，落日钟雕塑为黄昏海景提供取景框。 落日钟圆润的外形取自西海岸卵石。",
       "walk": "从客运站走到滨水广场，绕过落日钟，再到面海栏杆。",
       "photo": "日落前先找能透过雕塑看到夕阳的位置。"
     },
     "ja": {
-      "background": "運河が海に出る場所で、夕日の鐘は日没の景色を切り取る彫刻です。",
+      "background": "運河が海に出る場所で、夕日の鐘は日没の景色を切り取る彫刻です。 夕日の鐘の丸い外形は西海岸の小石がモチーフです。",
       "walk": "ターミナル側から水辺の広場へ進み、鐘の周囲を通って海側の柵まで歩きます。",
       "photo": "日没前に彫刻越しに夕日が見える角度を探しておきます。"
     }
@@ -353,44 +353,44 @@
   },
   "naval-park": {
     "ko": {
-      "background": "대명항 옆에 퇴역 함정을 보존해 배의 갑판과 선체를 가까이 볼 수 있게 했습니다.",
+      "background": "대명항 옆에 퇴역 함정을 보존해 배의 갑판과 선체를 가까이 볼 수 있게 했습니다. 전시 함정 운봉함은 1944년에 진수되어 2006년 퇴역했습니다.",
       "walk": "광장에서 선체 외관을 먼저 보고, 승선 가능 시간에는 표시된 관람로로 이동하세요.",
       "photo": "광장 끝에서 배의 뱃머리와 길게 뻗은 선체를 함께 담으세요."
     },
     "en": {
-      "background": "A retired warship preserved beside Daemyeong Port lets visitors see the hull and deck up close.",
+      "background": "A retired warship preserved beside Daemyeong Port lets visitors see the hull and deck up close. The preserved landing ship Un Bong was launched in 1944 and retired in 2006.",
       "walk": "Begin with the exterior from the plaza and follow the marked visitor route when boarding is open.",
       "photo": "From the edge of the plaza, frame the bow and the length of the hull together."
     },
     "zh": {
-      "background": "大明港旁保留了一艘退役舰艇，可近距离看船体和甲板。",
+      "background": "大明港旁保留了一艘退役舰艇，可近距离看船体和甲板。 展出的登陆舰云峰号于 1944 年下水，2006 年退役。",
       "walk": "先从广场看船体外观，开放登舰时再沿标记路线参观。",
       "photo": "在广场边缘，把舰艏与纵向延伸的船身拍在一起。"
     },
     "ja": {
-      "background": "大明港の隣に退役艦が保存され、船体と甲板を間近に見られます。",
+      "background": "大明港の隣に退役艦が保存され、船体と甲板を間近に見られます。 展示の揚陸艦ウンボンは1944年に進水し、2006年に退役しました。",
       "walk": "まず広場から外観を眺め、乗艦できる時間に見学路へ進みます。",
       "photo": "広場の端から船首と長い船体を一緒に撮ります。"
     }
   },
   "sculpture-park": {
     "ko": {
-      "background": "평화와 통일을 주제로 조성된 야외 전시에서 조각은 숲의 경사와 길의 방향을 활용합니다.",
+      "background": "평화와 통일을 주제로 조성된 야외 전시에서 조각은 숲의 경사와 길의 방향을 활용합니다. 공원은 1998년부터 국내외 조각가의 작품을 숲길에 설치했습니다.",
       "walk": "입구의 작품 안내도를 보고 낮은 구간부터 오르막 쪽으로 걸으세요.",
       "photo": "작품에서 몇 걸음 물러나 나무와 작품 사이의 여백을 살려보세요."
     },
     "en": {
-      "background": "This outdoor collection is themed around peace and reunification. Its sculptures use the slope and direction of the forest path.",
+      "background": "This outdoor collection is themed around peace and reunification. Its sculptures use the slope and direction of the forest path. The sculpture park began in 1998 with contributions by Korean and international artists.",
       "walk": "Check the artwork map at the entrance and work uphill from the lower exhibits.",
       "photo": "Step back from a piece to include the space between the artwork and the trees."
     },
     "zh": {
-      "background": "露天展览以和平与统一为主题，作品利用林地坡度与步道走向布置。",
+      "background": "露天展览以和平与统一为主题，作品利用林地坡度与步道走向布置。 雕塑公园自 1998 年起在林道沿线设置韩国与海外艺术家的作品。",
       "walk": "在入口看作品分布图，从较低处的作品开始顺坡游览。",
       "photo": "在作品前退几步，把雕塑和周围树木之间的留白也拍下来。"
     },
     "ja": {
-      "background": "平和と統一をテーマにした野外展示で、作品は森の斜面と道の向きを生かして配置されています。",
+      "background": "平和と統一をテーマにした野外展示で、作品は森の斜面と道の向きを生かして配置されています。 1998年から国内外の彫刻家の作品が森の道に設置されてきました。",
       "walk": "入口で作品案内図を見て、低い場所から坂を上りながら巡ります。",
       "photo": "作品から少し離れ、木々との間に余白を取って撮ります。"
     }
@@ -507,22 +507,22 @@
   },
   "taesan-park": {
     "ko": {
-      "background": "가족 체험을 중심으로 조성된 공원으로, 둘러볼 야외 공간과 체험시설이 모여 있습니다.",
+      "background": "가족 체험을 중심으로 조성된 공원으로, 둘러볼 야외 공간과 체험시설이 모여 있습니다. 공원은 2002년 문을 열었고 시설을 정비해 2020년 재개장했습니다.",
       "walk": "안내판에서 체험시설 위치를 확인하고 야외 공간을 먼저 한 바퀴 둘러보세요.",
       "photo": "입구 방향에서 건물과 주변 정원을 한 장에 담으세요."
     },
     "en": {
-      "background": "The park was laid out for family outings, with outdoor grounds close to its activity facilities.",
+      "background": "The park was laid out for family outings, with outdoor grounds close to its activity facilities. The park opened in 2002 and reopened after renovations in 2020.",
       "walk": "Use the site map to locate the activity buildings and take a loop through the grounds first.",
       "photo": "From the approach, frame the building together with its garden setting."
     },
     "zh": {
-      "background": "这座家庭公园将户外活动区和体验设施集中在一起。",
+      "background": "这座家庭公园将户外活动区和体验设施集中在一起。 公园于 2002 年开放，整修后于 2020 年重新开放。",
       "walk": "先在导览牌确认体验设施位置，再沿户外区域走一圈。",
       "photo": "从进场方向拍摄，把设施建筑和周围园景一起收进画面。"
     },
     "ja": {
-      "background": "家族で過ごせるように整備された公園で、屋外スペースと体験施設が近くに集まっています。",
+      "background": "家族で過ごせるように整備された公園で、屋外スペースと体験施設が近くに集まっています。 2002年に開園し、施設改修を経て2020年に再開しました。",
       "walk": "案内板で体験施設の位置を確認し、まず屋外を一周します。",
       "photo": "入口側から建物と周囲の庭を一枚に収めます。"
     }
@@ -617,22 +617,22 @@
   },
   "munsusan-fortress": {
     "ko": {
-      "background": "조선시대에 강화해협을 방어하기 위해 산줄기에 성을 쌓았습니다. 돌벽은 급한 능선의 굴곡을 따릅니다.",
+      "background": "조선시대에 강화해협을 방어하기 위해 산줄기에 성을 쌓았습니다. 돌벽은 급한 능선의 굴곡을 따릅니다. 1866년 병인양요 때 프랑스군과 전투가 벌어진 곳이기도 합니다.",
       "walk": "산성 표지를 따라 공개 등산로로 올라가 성벽과 해협이 함께 보이는 곳에서 돌아오세요.",
       "photo": "성벽 바깥으로 내려서지 말고 등산로에서 벽이 능선을 따라 흐르는 구도를 잡으세요."
     },
     "en": {
-      "background": "Built in the Joseon era to defend the Ganghwa Strait, the fortress follows the contours of a steep ridge.",
+      "background": "Built in the Joseon era to defend the Ganghwa Strait, the fortress follows the contours of a steep ridge. The fortress was also a site of fighting with French forces in 1866.",
       "walk": "Follow signs for the fortress on the public trail and turn back at a view of the wall and strait.",
       "photo": "Stay on the trail and frame the line of stonework following the ridge."
     },
     "zh": {
-      "background": "朝鲜王朝为防守江华海峡，在山脊沿线修筑山城，石墙顺着陡坡起伏。",
+      "background": "朝鲜王朝为防守江华海峡，在山脊沿线修筑山城，石墙顺着陡坡起伏。 1866 年法国远征朝鲜期间，这里曾发生战斗。",
       "walk": "沿山城标识走开放登山道，到能同时看见城墙和海峡的地方折返。",
       "photo": "留在山道上，沿城墙与山脊延伸的方向拍摄。"
     },
     "ja": {
-      "background": "朝鮮時代に江華海峡の防衛のため築かれ、石垣は急な尾根の起伏に沿っています。",
+      "background": "朝鮮時代に江華海峡の防衛のため築かれ、石垣は急な尾根の起伏に沿っています。 1866年の丙寅洋擾ではフランス軍との戦闘が行われました。",
       "walk": "案内に従って登山道を進み、城壁と海峡を望める場所で折り返します。",
       "photo": "登山道から石垣が尾根に沿って伸びる様子を撮ります。"
     }
@@ -661,22 +661,22 @@
   },
   "deokpojin": {
     "ko": {
-      "background": "강화해협을 지키던 조선의 방어 시설입니다. 흙에 둘러싸인 포대가 해협 쪽을 향합니다.",
+      "background": "강화해협을 지키던 조선의 방어 시설입니다. 흙에 둘러싸인 포대가 해협 쪽을 향합니다. 2026년 역사문화체험관이 문을 열었습니다.",
       "walk": "포대가 이어지는 공개 길을 따라 걸으며 각 포대에서 바라보는 물길의 각도를 비교하세요.",
       "photo": "둔덕 아래쪽 길에서 포대 지붕과 해협이 한 화면에 들어오는 방향을 찾으세요."
     },
     "en": {
-      "background": "This Joseon defense post faced the Ganghwa Strait, with earthworks around its shore-facing gun positions.",
+      "background": "This Joseon defense post faced the Ganghwa Strait, with earthworks around its shore-facing gun positions. The history and culture visitor center opened in 2026.",
       "walk": "Follow the public path from emplacement to emplacement and compare their sightlines across the strait.",
       "photo": "From the lower path, look for a view that includes a gun position roof and the strait."
     },
     "zh": {
-      "background": "这是朝鲜王朝防守江华海峡的设施，土垒围住朝海布置的炮位。",
+      "background": "这是朝鲜王朝防守江华海峡的设施，土垒围住朝海布置的炮位。 历史文化体验馆于 2026 年开放。",
       "walk": "沿开放步道逐一看炮位，比较它们面向海峡的角度。",
       "photo": "从土垒下侧步道找能同时看到炮位屋顶和海峡的角度。"
     },
     "ja": {
-      "background": "朝鮮時代の海峡防衛施設で、土塁に囲まれた砲座が江華海峡を向いています。",
+      "background": "朝鮮時代の海峡防衛施設で、土塁に囲まれた砲座が江華海峡を向いています。 歴史文化体験館は2026年に開館しました。",
       "walk": "公開された道で砲座を順に巡り、海峡の見え方を比べます。",
       "photo": "土塁の下の道から砲座の屋根と海峡を一緒に撮ります。"
     }

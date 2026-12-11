@@ -87,7 +87,8 @@ export const araFalls: Record<string, any> = {
     metaDescription:
       'Is Ara Falls free? When does the water run? Ara Falls is a seasonal, scheduled ~150 m waterfall by the Gyeyangsan gorge next to AraMaru Skywalk, Incheon. Check K-water operating times, lighting and our last-verified info.',
     eyebrow: 'Ara Falls guide',
-    h1: 'Ara Falls (아라폭포)',
+    h1: 'Ara Falls',
+    localName: '아라폭포',
     intro:
       'Ara Falls is a ~150 m artificial waterfall built into the Gyeyangsan gorge, right next to the AraMaru Skywalk at the highest point of the Gyeongin Ara Waterway. By day it is a water curtain; after dark its lighting joins the observatory’s night lights, making it one of AraMaru’s signature night-view spots. Viewing is free, and it pairs naturally with a visit to the glass deck.',
     facts: {

@@ -8,7 +8,7 @@ const homeHref = `/${lang}/`;
     <a href={homeHref} class="text-sm hover:opacity-70" style="color: var(--accent);">← {data.backToGuide}</a>
 
     <p class="text-xs uppercase tracking-[0.18em] font-semibold mt-6 mb-2" style="color: var(--accent);">{data.eyebrow}</p>
-    <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4" style="color: var(--text-primary);">{data.h1}</h1>
+    <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4" style="color: var(--text-primary);">{data.h1}{data.localName && <> (<span lang="ko">{data.localName}</span>)</>}</h1>
     <p class="text-lg leading-relaxed mb-10 max-w-3xl" style="color: var(--text-secondary);">{data.intro}</p>
 
     <figure class="mb-10">

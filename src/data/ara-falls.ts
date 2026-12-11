@@ -10,15 +10,14 @@
  */
 import { attraction } from '../config/attraction';
 
-const base = attraction.baseUrl;
 
 export const araFalls: Record<string, any> = {
   ko: {
-    metaTitle: '아라폭포 운영시간·계절별放水·야간 조명 | 아라마루 전망대',
+    metaTitle: '아라폭포 운영시간·계절별 방류·야간 조명 | 아라마루 전망대',
     metaDescription:
-      '아라폭포(아라폭포)는 아라마루 전망대 옆 계양산 협곡의 폭 약 150m 인공 폭포입니다. 무료이며, 물길과 조명은 K-water 운영 일정에 따릅니다. 운영시간, 야간 조명, 마지막 확인일을 확인하세요.',
+      '아라폭포는 아라마루 전망대 옆 계양산 협곡의 폭 약 150m 인공 폭포입니다. 무료이며, 물길과 조명은 K-water 운영 일정에 따릅니다. 운영시간, 야간 조명, 마지막 확인일을 확인하세요.',
     eyebrow: '아라폭포 안내',
-    h1: '아라폭포 (아라폭포)',
+    h1: '아라폭포',
     intro:
       '아라폭포는 경인아라뱃길 최고점인 아라마루 전망대 바로 옆, 계양산 협곡 지형을 살려 만든 폭 약 150m의 인공 폭포입니다. 낮에는 물막이, 해가 진 뒤에는 전망대와 함께 야간 조명이 켜져 아라마루의 대표적인 야경 명소 중 하나입니다. 입장료는 무료이며, 전망대와 함께 한 코스로 둘러보기 좋습니다.',
     facts: {
@@ -35,7 +34,7 @@ export const araFalls: Record<string, any> = {
     operation: {
       title: '운영 시간과 계절별 운영',
       body:
-        '아라폭포는 일반적인 '연중 쉬지 않고 흐르는' 폭포가 아닙니다. 물량과 조명은 K-water의 운영 달력에 따라 돌아가며, 날씨(강풍·한파·폭우 등)나 정기 점검으로 인해 일시 중단될 수 있습니다. 2026년에도 기상 영향으로 일시 통제된 사례가 있어, 방문 전 공식 안내를 꼭 확인하세요.',
+        '아라폭포는 일반적인 ‘연중 쉬지 않고 흐르는’ 폭포가 아닙니다. 물량과 조명은 K-water의 운영 달력에 따라 돌아가며, 날씨(강풍·한파·폭우 등)나 정기 점검으로 인해 일시 중단될 수 있습니다. 2026년에도 기상 영향으로 일시 통제된 사례가 있어, 방문 전 공식 안내를 꼭 확인하세요.',
       verifiedLabel: '정보 마지막 확인',
       verifiedDate: attraction.lastVerifiedOn,
       noticeLabel: 'K-water 경인아라뱃길 운영 안내',
@@ -88,7 +87,8 @@ export const araFalls: Record<string, any> = {
     metaDescription:
       'Is Ara Falls free? When does the water run? Ara Falls is a seasonal, scheduled ~150 m waterfall by the Gyeyangsan gorge next to AraMaru Skywalk, Incheon. Check K-water operating times, lighting and our last-verified info.',
     eyebrow: 'Ara Falls guide',
-    h1: 'Ara Falls (아라폭포)',
+    h1: 'Ara Falls',
+    localName: '아라폭포',
     intro:
       'Ara Falls is a ~150 m artificial waterfall built into the Gyeyangsan gorge, right next to the AraMaru Skywalk at the highest point of the Gyeongin Ara Waterway. By day it is a water curtain; after dark its lighting joins the observatory’s night lights, making it one of AraMaru’s signature night-view spots. Viewing is free, and it pairs naturally with a visit to the glass deck.',
     facts: {
@@ -153,10 +153,4 @@ export const araFalls: Record<string, any> = {
     },
     backToGuide: 'Back to the AraMaru Skywalk guide',
   },
-};
-
-export const araFallsAlternates = {
-  ko: `${base}/ko/ara-falls/`,
-  en: `${base}/en/ara-falls/`,
-  xDefault: `${base}/ko/ara-falls/`,
 };

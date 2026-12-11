@@ -1,0 +1,253 @@
+---
+import essentials from '../../../data/nearby-essentials.json';
+import { pageCopy, typeLabel } from '../../../data/nearby-page-copy';
+import { nearbyRatings, ratingCheckedOn } from '../../../data/nearby-ratings';
+import guide from '../../../data/nearby-guide.json';
+import { guideLabels } from '../../../data/nearby-guide';
+import { managementDetails, managementSources } from '../../../data/nearby-management';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { visitInfo, transitNotes } from '../../../data/nearby-visit';
+import { languagesList } from '../../../i18n/ui';
+import { nearbyPlaces, nearbyCopy, operatorNames, placeLinks } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return nearbyPlaces.flatMap(place => languagesList.map(lang => ({
+    params: { lang, slug: place.slug },
+    props: { place },
+  })));
+}
+const { lang } = Astro.params;
+const { place } = Astro.props;
+const copy = nearbyCopy[lang];
+const labels = guideLabels[lang];
+const details = guide[place.slug as keyof typeof guide][lang];
+const { name, intro } = place.copy[lang];
+const info = essentials[place.slug as keyof typeof essentials];
+const practical = info.copy[lang];
+const page = pageCopy[lang];
+const boundary = intro.search(/[.!?。！？](?:\s|$)|[。！？]/u);
+const tagline = boundary < 0 ? intro : intro.slice(0, boundary + 1);
+const fullIntroduction = intro.slice(tagline.length).trim();
+const kind = typeLabel(info.kind as Parameters<typeof typeLabel>[0], lang);
+const phone = 'phone' in info ? info.phone : undefined;
+const path = `nearby/${place.slug}`;
+const image = `/${path}.webp`;
+const links = placeLinks(place.copy.ko.name, place.address);
+const rating = nearbyRatings[place.slug];
+const reviewUrl = rating ? `${links.map}&query_place_id=${rating.placeId}` : links.map;
+const ratingText = rating && `${rating.stars.toFixed(1)}/5 (${new Intl.NumberFormat(lang).format(rating.count)})`;
+const arrival = place.slug === 'seeodo' ? {
+  links: placeLinks('세어도 임시 선착장', '인천 서해구 오류동 1554'),
+  name: { ko: '세어도 임시 선착장', en: 'Seeodo temporary ferry pier', zh: '细鱼岛临时渡轮码头', ja: '細魚島の仮設船着き場' }[lang],
+} : { links, name };
+const visit = visitInfo[place.slug];
+const transit = transitNotes[place.slug]?.[lang];
+const operator = place.operator && operatorNames[place.operator]?.[lang];
+const scopedManagement = managementDetails[place.slug as keyof typeof managementDetails];
+const management = scopedManagement?.[lang] ?? (operator && labels.managedBy(name, operator));
+const managementSource = scopedManagement?.source ?? managementSources[place.slug] ?? place.source;
+const area = copy.areas[place.area as keyof typeof copy.areas];
+const localGroups = [
+  ['rose-garden', 'fortress-museum', 'gyeyangsan'],
+  ['danam-park', 'parkway-madang', 'suhyangwon', 'gyulhyeon-naru'],
+  ['sicheon-park', 'ara-tower', 'jeongseojin'],
+  ['cheongna-lake', 'canalway', 'cheongna-camping', 'biological-resources', 'seeodo'],
+  ['geolpo-central', 'jangneung', 'ujeo-seowon', 'gimpo-cathedral', 'geumjeongsa', 'ara-marina'],
+  ['naval-park', 'daemyeong-port', 'deokpojin'],
+  ['sculpture-park', 'munsusan-fortress', 'aegibong', 'taesan-park'],
+  ['art-village', 'modam-park', 'hangang-central', 'laveniche', 'gimpo-lake', 'eunyeoul-park'],
+];
+const group = localGroups.find(items => items.includes(place.slug)) ?? [];
+const related = nearbyPlaces.filter(item => item.slug !== place.slug && group.includes(item.slug)).slice(0, 3);
+const hoursUrl = visit?.hoursUrl ?? place.source;
+const feesUrl = visit?.feesUrl ?? place.source;
+const facts = [
+  { label: page.officialName, value: place.copy.ko.name, korean: true },
+  { label: page.kind, value: kind },
+  { label: page.region, value: area },
+  { label: copy.address, value: place.address, korean: true },
+  { label: copy.manager, value: operator || management },
+  { label: page.hours, value: visit?.hours?.[lang] },
+  { label: page.admission, value: visit?.admission?.[lang] },
+  { label: page.parking, value: visit?.parking?.[lang] },
+  { label: page.phone, value: phone, telephone: true },
+].filter(fact => fact.value);
+const entity = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name,
+  alternateName: place.copy.ko.name,
+  description: intro,
+  url: new URL(`/${lang}/${path}/`, Astro.site).href,
+  image: new URL(image, Astro.site).href,
+  address: { '@type': 'PostalAddress', streetAddress: place.address, addressCountry: 'KR' },
+  hasMap: links.map,
+};
+---
+
+<BaseLayout title={`${name} | ${area} | ${copy.home}`} description={intro} path={path} secondary pageImage={{ src: image, alt: name, width: place.size[0], height: place.size[1] }}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(entity)}></script>
+  <article class="section-padding" style="background: var(--bg-secondary);">
+    <div class="max-w-3xl mx-auto px-4">
+      <a href={`/${lang}/nearby/`} class="text-sm" style="color: var(--accent);">← {copy.title}</a>
+      <header class="mt-6 mb-8">
+        <p class="text-sm font-semibold mb-2" style="color: var(--accent);">{area}</p>
+        <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4">{name}</h1>
+        <p class="text-lg leading-relaxed mb-4">{tagline}</p>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a href={links.map} class="underline" style="color: var(--accent);">{labels.find(name)}</a></li>
+          <li><a href={reviewUrl} class="underline" style="color: var(--accent);">{page.google}{ratingText && ` · ${ratingText}`}</a></li>
+          <li>{visit?.hours?.[lang] ?? <a href="#visitor-hours" class="underline">{page.hours}</a>}</li>
+        </ul>
+      </header>
+
+      {fullIntroduction && <section class="mb-8">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.explore}</h2>
+        <p class="leading-relaxed">{fullIntroduction}</p>
+      </section>}
+
+      <section class="mb-8">
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.planning}</h2>
+        <p class="leading-relaxed">{details.walk}</p>
+      </section>
+
+      <section class="mb-8">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.features}</h2>
+        <ul class="list-disc pl-6 space-y-1">
+          {practical.steps.slice(1).map(stop => <li>{stop}</li>)}
+        </ul>
+      </section>
+
+      <section class="mb-10 rounded-xl p-5 sm:p-7 border" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h2 class="font-display text-2xl font-semibold mb-3">{labels.about(name)}</h2>
+        {management && <p class="font-semibold mb-3">{management}</p>}
+        <p>{area} · {kind}</p>
+        {management && <a href={managementSource} class="inline-block mt-3 text-sm underline" style="color: var(--accent);">{labels.authority}</a>}
+      </section>
+
+      <figure class="mb-10">
+        <img src={image} alt={name} width={place.size[0]} height={place.size[1]} class="w-full rounded-xl" decoding="async" />
+        <figcaption class="mt-2 text-sm" style="color: var(--text-muted);"><a href={place.source} class="underline">{copy.source}</a></figcaption>
+      </figure>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-4">{copy.facts}</h2>
+        <dl class="grid sm:grid-cols-2 gap-4 text-sm">
+          {facts.map(fact => (
+            <div class="rounded-xl p-4 border break-words" style="background: var(--card-bg); border-color: var(--border-color);">
+              <dt class="font-semibold mb-1">{fact.label}</dt>
+              <dd lang={fact.korean ? 'ko' : undefined}>
+                {fact.telephone ? <a href={`tel:${fact.value}`} class="underline">{fact.value}</a> : fact.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section id="visitor-hours" class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.hours}</h2>
+        {visit?.hours ? <p class="mb-2">{visit.hours[lang]}</p> : <p class="mb-2">{copy.plan}</p>}
+        <a href={hoursUrl} class="underline" style="color: var(--accent);">{page.sourceHours}</a>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.admission}</h2>
+        {visit?.admission && <p class="mb-2">{visit.admission[lang]}</p>}
+        <a href={feesUrl} class="underline" style="color: var(--accent);">{page.sourceFees}</a>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-4">{copy.access}</h2>
+        {transit && <p class="mb-3">{transit}</p>}
+        {!transit && <p class="mb-3">{practical.steps[0]}</p>}
+        {visit?.parking && <p class="mb-3">{visit.parking[lang]}</p>}
+        <ul class="flex flex-wrap gap-4" style="color: var(--accent);">
+          <li><a href={arrival.links.transit} class="underline">{labels.transit(arrival.name)}</a></li>
+          <li><a href={arrival.links.drive} class="underline">{labels.drive(arrival.name)}</a></li>
+        </ul>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.history}</h2>
+        <p class="leading-relaxed">{details.background}</p>
+        <a href={place.source} class="inline-block mt-2 underline" style="color: var(--accent);">{copy.source}</a>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{labels.route}</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          {practical.steps.map(step => <li>{step}</li>)}
+        </ol>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.notes}</h2>
+        <p class="leading-relaxed">{practical.note}</p>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{labels.photos}</h2>
+        <p class="leading-relaxed">{details.photo}</p>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.lodging}</h2>
+        <p class="leading-relaxed">{page.stays[place.area as keyof typeof page.stays]}</p>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-4">{copy.faq}</h2>
+        <div class="space-y-3">
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{copy.questions[0]}</summary><p class="mt-2" lang="ko">{place.address}</p>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{copy.questions[1]}</summary>
+            <p class="mt-2">{visit?.hours?.[lang]} {visit?.admission?.[lang]}</p>
+            <a href={hoursUrl} class="underline">{page.sourceHours}</a>
+            {' · '}
+            <a href={feesUrl} class="underline">{page.sourceFees}</a>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{labels.walkQuestion(name)}</summary><p class="mt-2">{details.walk}</p>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{labels.photoQuestion(name)}</summary><p class="mt-2">{details.photo}</p>
+          </details>
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{page.visitQuestion}</summary><p class="mt-2">{practical.note}</p>
+          </details>
+          {related.length > 0 && <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{page.combineQuestion}</summary>
+            <ul class="mt-2 space-y-1">
+              {related.map(item => <li><a class="underline" href={`/${lang}/nearby/${item.slug}/`}>{item.copy[lang].name}</a></li>)}
+            </ul>
+          </details>}
+          <details class="rounded-xl p-4 border" style="border-color: var(--border-color);">
+            <summary class="font-semibold">{copy.questions[2]}</summary><p class="mt-2"><a href={reviewUrl} class="underline">{copy.review}</a></p>
+          </details>
+        </div>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.visitor}</h2>
+        {place.likes !== undefined && <p class="mb-2"><a href={place.source} class="underline">{copy.likes} · {place.likes} · 2026-12-11</a></p>}
+        <a href={reviewUrl} class="underline" style="color: var(--accent);">{page.google}{ratingText && ` · ${ratingText}`}</a>
+        {rating && <span class="text-sm ml-2" style="color: var(--text-muted);"><time datetime={ratingCheckedOn}>{ratingCheckedOn}</time></span>}
+      </section>
+
+      <section class="mb-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">{page.directions}</h2>
+        <p lang="ko" class="mb-2">{place.address}</p>
+        <a href={links.map} class="underline" style="color: var(--accent);">{labels.find(name)}</a>
+      </section>
+
+      <nav aria-label={copy.related}>
+        <h2 class="font-display text-2xl font-semibold mb-4">{copy.related}</h2>
+        <ul class="space-y-2" style="color: var(--accent);">
+          {related.map(item => <li><a class="underline" href={`/${lang}/nearby/${item.slug}/`}>{item.copy[lang].name}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+  </article>
+</BaseLayout>

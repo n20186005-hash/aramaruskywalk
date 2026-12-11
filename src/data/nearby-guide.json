@@ -1,0 +1,750 @@
+{
+  "rose-garden": {
+    "ko": {
+      "background": "계양산 기슭을 장미와 야생화 화단을 갖춘 정원으로 꾸몄습니다.",
+      "walk": "입구에서 중앙 화단으로 들어가 산자락 쪽 가장자리를 돌아 나오세요.",
+      "photo": "입구 표지 주변에서 꽃과 산의 윤곽을 함께 담아보세요."
+    },
+    "en": {
+      "background": "The garden brings formal rose beds and wildflowers to the foot of Gyeyangsan.",
+      "walk": "Walk from the entrance to the central beds and return along the hillside edge.",
+      "photo": "From the entrance sign, frame flowers in the foreground and the hillside behind."
+    },
+    "zh": {
+      "background": "桂阳山脚下的坡地布置了规则的玫瑰花坛和野花区。",
+      "walk": "从入口走到中央花坛，沿靠山的一侧绕回。",
+      "photo": "在入口标牌附近，以花丛为前景拍摄山脊。"
+    },
+    "ja": {
+      "background": "桂陽山のふもとにバラの花壇と野草の区画が整備されています。",
+      "walk": "入口から中央の花壇へ進み、山側の園路を回って戻ります。",
+      "photo": "入口の標識付近から花を手前に、山の輪郭を奥に入れて撮ります。"
+    }
+  },
+  "fortress-museum": {
+    "ko": {
+      "background": "계양산성 발굴 자료를 통해 산성이 능선과 비탈을 어떻게 이용했는지 살펴볼 수 있습니다. 2020년 5월 개관한 산성 전문 박물관입니다.",
+      "walk": "박물관 앞 계단에서 건물 전체를 보고 전시실에서 유물과 성곽 자료를 살펴보세요.",
+      "photo": "계단 아래에서 전시관의 두 건물과 가운데 진입로를 한 프레임에 담으세요."
+    },
+    "en": {
+      "background": "Excavated material from Gyeyangsan Fortress shows how mountain defenses made use of ridges and slopes. The museum opened in May 2020 with a focus on mountain fortifications.",
+      "walk": "Start at the entrance stairs, then look for the artifacts and fortification displays inside.",
+      "photo": "From the foot of the steps, put the two wings and the central approach in one frame."
+    },
+    "zh": {
+      "background": "桂阳山城的出土材料展现了山城如何利用山脊和斜坡布防。 这座以山城为主题的博物馆于 2020 年 5 月开馆。",
+      "walk": "先在入口台阶下看建筑全貌，再入内看出土文物和城防展览。",
+      "photo": "从台阶底部拍进两侧建筑和中间的入口通道。"
+    },
+    "ja": {
+      "background": "桂陽山城の出土資料から、稜線と斜面を生かした防御の工夫が分かります。 2020年5月に開館した山城専門の博物館です。",
+      "walk": "入口の階段下で建物を見渡し、展示室で遺物と城郭資料を見ます。",
+      "photo": "階段下から左右の棟と中央のアプローチを一枚に収めます。"
+    }
+  },
+  "danam-park": {
+    "ko": {
+      "background": "운하 조성에 맞춰 마련된 수변 공원으로, 운동장과 산책로 사이에서 풍경이 달라집니다.",
+      "walk": "운동장 가장자리에서 물길로 내려가 운하 전망 공간에서 돌아오세요.",
+      "photo": "운동장 바깥에서 경기장과 뒤쪽 녹지를 겹쳐 담아보세요."
+    },
+    "en": {
+      "background": "This canal-side park pairs sports grounds with paths overlooking the engineered waterway.",
+      "walk": "Follow the outside of the playing field to the canal path, then turn around at an overlook.",
+      "photo": "From outside the field, frame the sports ground against the greenery behind it."
+    },
+    "zh": {
+      "background": "这处运河公园把运动场和可眺望人工水道的步道接在一起。",
+      "walk": "沿球场外缘走到水边，在可看见运河全景的地方折返。",
+      "photo": "在球场外侧取景，把运动场和后方绿带叠在一起。"
+    },
+    "ja": {
+      "background": "運河沿いに整備された公園で、運動場から水辺へ歩くと景色が変わります。",
+      "walk": "運動場の外周から水辺へ進み、運河を見渡せる場所で折り返します。",
+      "photo": "グラウンドの外側から運動場と背後の緑を重ねて撮れます。"
+    }
+  },
+  "parkway-madang": {
+    "ko": {
+      "background": "조형 갯벌과 들판을 배치해 운하를 따라 다른 수변 경관을 경험할 수 있도록 했습니다.",
+      "walk": "주차나 하차 지점에서 조형 갯벌을 지나 들판 데크까지 다녀오세요.",
+      "photo": "들판 데크에서 물길과 곡선으로 이어지는 자전거길을 함께 담아보세요."
+    },
+    "en": {
+      "background": "A landscaped mudflat and open fields introduce contrasting waterfront scenery along the canal.",
+      "walk": "Start at the arrival area, pass the model mudflat and make the field deck your turnaround point.",
+      "photo": "From the deck, include the water and the curve of the cycle path in the frame."
+    },
+    "zh": {
+      "background": "人工潮滩与开阔草地沿运河布置，形成不同的滨水景观。",
+      "walk": "从下车处经过人工潮滩，走到草地观景平台折返。",
+      "photo": "从平台取景，把水道和弯曲的自行车道一起收入画面。"
+    },
+    "ja": {
+      "background": "運河沿いに干潟を模した区画と原っぱが配置され、水辺の景色の変化を楽しめます。",
+      "walk": "到着地点から造形干潟を通り、原っぱのデッキで折り返します。",
+      "photo": "デッキから水路と自転車道のカーブを一緒に撮ります。"
+    }
+  },
+  "suhyangwon": {
+    "ko": {
+      "background": "운하 옆에 조성한 전통 양식 정원입니다. 수향루에서는 기와지붕과 채색한 목구조가 눈에 띕니다.",
+      "walk": "정원 입구에서 누각 쪽으로 걸은 뒤 운하를 향한 가장자리 길을 따라 돌아오세요.",
+      "photo": "누각 바깥에서 처마를 올려다보면 단청과 기와의 색 대비가 잘 보입니다."
+    },
+    "en": {
+      "background": "Traditional garden design meets the modern canal here. Suhyangnu’s tiled roof and painted timber are the strongest architectural details.",
+      "walk": "Walk from the garden entrance toward the pavilion and loop back along the canal-facing edge.",
+      "photo": "From outside the pavilion, angle up to capture the contrast between painted woodwork and roof tiles."
+    },
+    "zh": {
+      "background": "传统园林紧邻现代运河，水乡楼的瓦顶和彩绘木结构尤其值得细看。",
+      "walk": "从园门走到楼阁，再沿靠运河一侧的园路绕回。",
+      "photo": "站在楼阁外向上取景，能拍到彩绘木构和屋瓦的色彩对比。"
+    },
+    "ja": {
+      "background": "現代の運河に面した伝統庭園で、水郷楼の瓦屋根と彩色木組みが見どころです。",
+      "walk": "入口から楼閣へ進み、運河側の園路を歩いて戻ります。",
+      "photo": "楼閣の外から軒を仰ぐと、彩色と瓦の対比を撮れます。"
+    }
+  },
+  "gyulhyeon-naru": {
+    "ko": {
+      "background": "계양대교는 운하 양쪽의 나루를 연결합니다. 교각, 전망 엘리베이터, 데크가 서로 다른 높이의 시야를 만듭니다.",
+      "walk": "나루 데크에서 출발해 엘리베이터로 연결 통로에 오른 뒤 반대편 데크까지 걸어보세요.",
+      "photo": "물가 데크에서 교각과 엘리베이터를 옆에서 바라보면 다리의 높이가 드러납니다."
+    },
+    "en": {
+      "background": "Gyeyang Bridge links the landings on both banks. The piers, viewing elevator and boardwalk offer different levels from which to see the canal.",
+      "walk": "Begin at the landing deck, take the elevator to the crossing and walk to the boardwalk on the far bank.",
+      "photo": "From the deck, shoot across the pier and lift to show the height of the crossing."
+    },
+    "zh": {
+      "background": "桂阳大桥连接两岸渡口，桥墩、观景电梯与木栈道提供了不同高度的视角。",
+      "walk": "从渡口栈道出发，乘电梯到连桥通道，再步行到对岸栈道。",
+      "photo": "在水边侧拍桥墩和电梯，能表现桥体的高度。"
+    },
+    "ja": {
+      "background": "桂陽大橋は両岸の船着き場を結び、橋脚、展望エレベーター、デッキから異なる高さで運河を眺められます。",
+      "walk": "船着き場のデッキからエレベーターで連絡通路に上がり、対岸のデッキへ歩きます。",
+      "photo": "水辺から橋脚とエレベーターを横に見ると橋の高さが伝わります。"
+    }
+  },
+  "sicheon-park": {
+    "ko": {
+      "background": "운하 옆 공원 안에 시천샘이 있습니다. 평탄한 산책로에서 수로와 마을 풍경이 번갈아 보입니다.",
+      "walk": "검암역에서 시천교 방향으로 접근해 공원 안쪽 시천샘까지 걸으세요.",
+      "photo": "광장 쪽에서 뱃길과 수변 구조물을 비스듬히 잡아보세요."
+    },
+    "en": {
+      "background": "Sicheonsaem spring sits inland from the canal walk, where views switch between the water and the neighborhood.",
+      "walk": "Approach from Geomam Station toward Sicheon Bridge and follow the park path to the spring.",
+      "photo": "From the plaza, angle across the water toward the structures along the bank."
+    },
+    "zh": {
+      "background": "始川泉位于运河步道内侧，沿平缓园路可交替看到水道和街区风景。",
+      "walk": "从黔岩站往始川桥方向走，再沿园路进入始川泉一带。",
+      "photo": "从广场斜向拍摄，把运河和岸边设施一起纳入。"
+    },
+    "ja": {
+      "background": "運河沿いの公園内に始川泉があり、平坦な園路から水路と街並みを交互に望めます。",
+      "walk": "黔岩駅から始川橋方面へ向かい、園路を泉まで歩きます。",
+      "photo": "広場から斜めに狙い、運河と護岸の構造を一緒に撮ります。"
+    }
+  },
+  "gyeyangsan": {
+    "ko": {
+      "background": "계양산 능선의 성곽 유적은 산지가 방어에 쓰인 흔적을 보여줍니다. 숲이 열리는 지점에서는 인천 북부 시야가 넓어집니다.",
+      "walk": "산성박물관 쪽에서 표지판을 따라 능선으로 오르고 정상 전망을 본 뒤 같은 길로 내려오세요.",
+      "photo": "능선의 열린 곳에서 도시와 운하 방향을 멀리 두고 산의 굴곡을 앞에 넣으세요."
+    },
+    "en": {
+      "background": "Fortress remains on Gyeyangsan’s ridge show how the mountain was used for defense. Breaks in the trees open views across northern Incheon.",
+      "walk": "From the fortress museum side, follow signed paths to the ridge and summit, then descend by the same route.",
+      "photo": "At a clearing, put the folds of the hillside in the foreground with the city and canal far behind."
+    },
+    "zh": {
+      "background": "桂阳山脊上的城墙遗迹留下了依山防御的痕迹。林木稀疏处可望见仁川北部。",
+      "walk": "从山城博物馆一侧沿标识登上山脊，登顶后沿原路下山。",
+      "photo": "在山脊开阔处，把起伏山坡放在前景，城市和运河放在远处。"
+    },
+    "ja": {
+      "background": "尾根の城跡には山を防御に生かした痕跡が残り、木々が開けると仁川北部を望めます。",
+      "walk": "山城博物館側から標識に沿って尾根と山頂へ進み、同じ道で下ります。",
+      "photo": "尾根の開けた所から、山の起伏を前景に、市街地と運河を遠景に入れます。"
+    }
+  },
+  "ara-tower": {
+    "ko": {
+      "background": "운하 서쪽 관문에 세운 전망 시설입니다. 높은 전망층에서 항만과 내륙 수로가 만나는 구조를 읽을 수 있습니다.",
+      "walk": "인천터미널 쪽에서 타워로 들어가 전망층을 보고, 지상으로 내려와 정서진 방면을 걸으세요.",
+      "photo": "광장에서 건물 아랫부분과 돌출한 전망층이 함께 보이는 위치를 찾으세요."
+    },
+    "en": {
+      "background": "Built at the canal’s western gateway, the tower makes it easy to see how the inland channel meets the port.",
+      "walk": "Enter from the terminal side, visit the observation floor, then return to ground level for the walk toward Jeongseojin.",
+      "photo": "From the plaza, find a view that shows the base below the projecting observation floor."
+    },
+    "zh": {
+      "background": "阿拉塔位于运河西端门户，从高处可以看清内陆水道与港区的衔接。",
+      "walk": "从客运站一侧入塔，到观景层后下楼，再往正西津走。",
+      "photo": "在广场上找能同时拍到塔基和外挑观景层的位置。"
+    },
+    "ja": {
+      "background": "運河西端の玄関口にある塔で、展望階から内陸水路と港の接点が分かります。",
+      "walk": "ターミナル側から塔に入り、展望階を見た後に地上へ戻って正西津方面へ歩きます。",
+      "photo": "広場から塔の基部と張り出した展望階を一緒に撮れる位置を探します。"
+    }
+  },
+  "jeongseojin": {
+    "ko": {
+      "background": "운하가 바다와 만나는 지점이며 노을종은 이곳의 일몰을 중심으로 만든 조형물입니다. 노을종의 둥근 외형은 서해 조약돌을 본떴습니다.",
+      "walk": "여객터미널 쪽에서 수변 광장으로 걸어가 노을종을 둘러본 뒤 바다 쪽 난간까지 가세요.",
+      "photo": "조형물 너머로 해가 보이는 자리를 해가 지기 전에 찾아두세요."
+    },
+    "en": {
+      "background": "The canal meets the sea here, where the Sunset Bell sculpture frames its best-known view. The bell’s rounded outer form takes its shape from a west-coast pebble.",
+      "walk": "From the terminal, cross the waterfront plaza, pass the sculpture and continue to the seaward railing.",
+      "photo": "Scout an angle through the sculpture before sunset so you can line it up with the light."
+    },
+    "zh": {
+      "background": "这里是运河与大海的交汇处，落日钟雕塑为黄昏海景提供取景框。 落日钟圆润的外形取自西海岸卵石。",
+      "walk": "从客运站走到滨水广场，绕过落日钟，再到面海栏杆。",
+      "photo": "日落前先找能透过雕塑看到夕阳的位置。"
+    },
+    "ja": {
+      "background": "運河が海に出る場所で、夕日の鐘は日没の景色を切り取る彫刻です。 夕日の鐘の丸い外形は西海岸の小石がモチーフです。",
+      "walk": "ターミナル側から水辺の広場へ進み、鐘の周囲を通って海側の柵まで歩きます。",
+      "photo": "日没前に彫刻越しに夕日が見える角度を探しておきます。"
+    }
+  },
+  "cheongna-lake": {
+    "ko": {
+      "background": "청라국제도시 중심에 호숫가와 도시 공원을 조성했습니다. 음악분수와 고층 건물이 호수 양쪽의 시야를 만듭니다.",
+      "walk": "호숫가에서 분수 광장과 맞은편 산책로를 연결해 걸으세요.",
+      "photo": "분수 광장에서 수면에 비친 건물과 조명을 담으세요."
+    },
+    "en": {
+      "background": "Built at the heart of Cheongna International City, the lake park brings fountains and high-rise views into the same landscape.",
+      "walk": "Join the fountain plaza to the path on the opposite shore for a circuit.",
+      "photo": "From the plaza, frame the buildings and their reflections together."
+    },
+    "zh": {
+      "background": "青罗国际城中心的湖滨公园把音乐喷泉和高楼天际线纳入同一片景观。",
+      "walk": "沿湖岸串起喷泉广场和对岸步道，走一圈回到起点。",
+      "photo": "在广场拍湖对岸的楼群及其倒影。"
+    },
+    "ja": {
+      "background": "青羅国際都市の中心に整備された湖で、音楽噴水と高層ビルが景観をつくります。",
+      "walk": "噴水広場から対岸の遊歩道をつないで一周します。",
+      "photo": "広場から建物と湖面の映り込みを重ねて撮ります。"
+    }
+  },
+  "canalway": {
+    "ko": {
+      "background": "청라의 상업지 사이에 수로가 놓여 있고 다리와 낮은 산책로가 여러 층의 동선을 만듭니다.",
+      "walk": "한쪽 물가에서 출발해 공용 다리로 건너 반대편에서 돌아오세요.",
+      "photo": "다리 중앙에서 수로의 양쪽 벽과 가로등을 대칭으로 잡아보세요."
+    },
+    "en": {
+      "background": "The canal threads through Cheongna’s shopping district, with bridges above a lower waterfront walk.",
+      "walk": "Start on one bank, cross a public footbridge and return on the opposite side.",
+      "photo": "Stand on a bridge and use the canal walls and lamps to frame a symmetrical view."
+    },
+    "zh": {
+      "background": "运河穿过青罗商区，桥面、低处滨水步道和沿街商铺形成多层动线。",
+      "walk": "沿一岸走，经公共步行桥到另一岸折返。",
+      "photo": "在桥中取景，把两岸护墙和路灯拍成对称画面。"
+    },
+    "ja": {
+      "background": "青羅の商業地区を水路が通り、橋と低い水辺の道が上下に分かれています。",
+      "walk": "片岸を歩き、歩道橋を渡って反対側から戻ります。",
+      "photo": "橋の中央から両岸の護岸と街灯を対称に入れます。"
+    }
+  },
+  "biological-resources": {
+    "ko": {
+      "background": "표본 전시와 서식지 재현을 통해 한반도 생물의 다양성을 보여주는 국립 기관입니다.",
+      "walk": "입구 안내도를 보고 표본 전시에서 서식지 모형으로 이어지는 동선을 잡으세요.",
+      "photo": "촬영이 허용되는 전시에서 플래시를 끄고 유리면에 비스듬히 서세요."
+    },
+    "en": {
+      "background": "The national institute uses specimens and recreated habitats to tell the story of biodiversity on the Korean Peninsula.",
+      "walk": "Use the entrance map to tour the specimens before moving on to the habitat displays.",
+      "photo": "Where photography is allowed, turn off the flash and shoot at an angle to the glass."
+    },
+    "zh": {
+      "background": "国立生物资源馆用标本和复原栖息地展现朝鲜半岛的生物多样性。",
+      "walk": "先在入口看导览图，从标本区走到栖息地模型展区。",
+      "photo": "在允许拍摄的展区关掉闪光灯，斜向拍摄以减轻玻璃反光。"
+    },
+    "ja": {
+      "background": "標本と生息環境の再現を通じて朝鮮半島の生物多様性を紹介する国立施設です。",
+      "walk": "入口の案内図を見て標本展示から生息地の展示へ進みます。",
+      "photo": "撮影可能な場所ではフラッシュを切り、ガラスに斜めに構えます。"
+    }
+  },
+  "seeodo": {
+    "ko": {
+      "background": "작은 섬 마을의 길과 인천 연안의 조간대가 맞닿아 있습니다. 물때에 따라 갯벌의 폭이 달라집니다.",
+      "walk": "선착장에서 마을을 지나 공개된 해안길을 걸은 뒤 배 출항 전에 돌아오세요.",
+      "photo": "해안길에서 갯벌의 물골과 물가를 함께 담으세요."
+    },
+    "en": {
+      "background": "Village lanes meet Incheon’s intertidal coast here, and the expanse of mudflat changes with the tide.",
+      "walk": "From the landing, walk through the village and along the public coastal path, then return before departure.",
+      "photo": "Use the coastal path to frame the channels that cut through the exposed mudflat."
+    },
+    "zh": {
+      "background": "海岛村路直通仁川近海潮间带，潮涨潮落改变滩涂露出的宽度。",
+      "walk": "从码头经村落走上开放的海边步道，返程船开航前回码头。",
+      "photo": "从岸边步道拍滩涂的潮沟和水线。"
+    },
+    "ja": {
+      "background": "集落の道が仁川沿岸の潮間帯に接し、潮位に応じて干潟の広さが変わります。",
+      "walk": "船着き場から集落を抜け、公開された海岸路を歩いて帰りの船までに戻ります。",
+      "photo": "海岸路から干潟に刻まれた澪筋と水際を撮ります。"
+    }
+  },
+  "cheongna-camping": {
+    "ko": {
+      "background": "청라해변공원에 조성된 숙박형 야외 공간으로, 잔디와 식재가 캠핑 구획 사이를 가릅니다.",
+      "walk": "입실은 관리동 쪽에서 시작하고 산책은 안내된 공원 연결로를 이용하세요.",
+      "photo": "공용 길에서 나무와 캠핑장 입구를 함께 담고 다른 방문객의 사이트는 피하세요."
+    },
+    "en": {
+      "background": "This overnight facility occupies a landscaped part of Cheongna Waterfront Park, with planting between campsites.",
+      "walk": "Start at reception for check-in and use signed paths to walk into the park.",
+      "photo": "From a shared path, frame the entrance and trees while keeping occupied campsites out of view."
+    },
+    "zh": {
+      "background": "露营地建在青罗海滨公园内，以植栽和草地分隔各处营位。",
+      "walk": "先到管理处办理入住，再沿标识走公园连接步道。",
+      "photo": "在公共通道拍入口与树木，避开其他游客使用的营位。"
+    },
+    "ja": {
+      "background": "青羅海辺公園の宿泊施設で、植栽と芝生が区画を分けています。",
+      "walk": "管理棟で受付を済ませ、案内に沿って公園への道を歩きます。",
+      "photo": "共用の道から入口と木々を撮り、利用中の区画は画角から外します。"
+    }
+  },
+  "geolpo-central": {
+    "ko": {
+      "background": "걸포동 시민공원은 넓은 잔디와 나무가 늘어선 길을 중심으로 구성되어 있습니다.",
+      "walk": "걸포북변역 쪽에서 공원에 들어가 나무길과 잔디광장을 연결해 걸으세요.",
+      "photo": "나무길 한쪽에서 가로수 사이로 이어지는 원근감을 담으세요."
+    },
+    "en": {
+      "background": "Geolpo’s municipal park centers on open lawns and paths lined with trees.",
+      "walk": "Enter from the Geolpo Bukbyeon side and join the tree-lined path to the lawn.",
+      "photo": "Shoot down the avenue to show how the path recedes between the trees."
+    },
+    "zh": {
+      "background": "杰浦洞这座市民公园以宽阔草坪和林荫步道为核心。",
+      "walk": "从杰浦北边站一侧入园，沿林荫道走到草坪。",
+      "photo": "沿行道树的排列方向取景，拍出步道纵深。"
+    },
+    "ja": {
+      "background": "傑浦洞の市民公園は広い芝生と並木道を中心に整備されています。",
+      "walk": "傑浦北辺駅側から入り、並木道から芝生広場へ歩きます。",
+      "photo": "並木に沿って奥行きのある構図で撮ります。"
+    }
+  },
+  "naval-park": {
+    "ko": {
+      "background": "대명항 옆에 퇴역 함정을 보존해 배의 갑판과 선체를 가까이 볼 수 있게 했습니다. 전시 함정 운봉함은 1944년에 진수되어 2006년 퇴역했습니다.",
+      "walk": "광장에서 선체 외관을 먼저 보고, 승선 가능 시간에는 표시된 관람로로 이동하세요.",
+      "photo": "광장 끝에서 배의 뱃머리와 길게 뻗은 선체를 함께 담으세요."
+    },
+    "en": {
+      "background": "A retired warship preserved beside Daemyeong Port lets visitors see the hull and deck up close. The preserved landing ship Un Bong was launched in 1944 and retired in 2006.",
+      "walk": "Begin with the exterior from the plaza and follow the marked visitor route when boarding is open.",
+      "photo": "From the edge of the plaza, frame the bow and the length of the hull together."
+    },
+    "zh": {
+      "background": "大明港旁保留了一艘退役舰艇，可近距离看船体和甲板。 展出的登陆舰云峰号于 1944 年下水，2006 年退役。",
+      "walk": "先从广场看船体外观，开放登舰时再沿标记路线参观。",
+      "photo": "在广场边缘，把舰艏与纵向延伸的船身拍在一起。"
+    },
+    "ja": {
+      "background": "大明港の隣に退役艦が保存され、船体と甲板を間近に見られます。 展示の揚陸艦ウンボンは1944年に進水し、2006年に退役しました。",
+      "walk": "まず広場から外観を眺め、乗艦できる時間に見学路へ進みます。",
+      "photo": "広場の端から船首と長い船体を一緒に撮ります。"
+    }
+  },
+  "sculpture-park": {
+    "ko": {
+      "background": "평화와 통일을 주제로 조성된 야외 전시에서 조각은 숲의 경사와 길의 방향을 활용합니다. 공원은 1998년부터 국내외 조각가의 작품을 숲길에 설치했습니다.",
+      "walk": "입구의 작품 안내도를 보고 낮은 구간부터 오르막 쪽으로 걸으세요.",
+      "photo": "작품에서 몇 걸음 물러나 나무와 작품 사이의 여백을 살려보세요."
+    },
+    "en": {
+      "background": "This outdoor collection is themed around peace and reunification. Its sculptures use the slope and direction of the forest path. The sculpture park began in 1998 with contributions by Korean and international artists.",
+      "walk": "Check the artwork map at the entrance and work uphill from the lower exhibits.",
+      "photo": "Step back from a piece to include the space between the artwork and the trees."
+    },
+    "zh": {
+      "background": "露天展览以和平与统一为主题，作品利用林地坡度与步道走向布置。 雕塑公园自 1998 年起在林道沿线设置韩国与海外艺术家的作品。",
+      "walk": "在入口看作品分布图，从较低处的作品开始顺坡游览。",
+      "photo": "在作品前退几步，把雕塑和周围树木之间的留白也拍下来。"
+    },
+    "ja": {
+      "background": "平和と統一をテーマにした野外展示で、作品は森の斜面と道の向きを生かして配置されています。 1998年から国内外の彫刻家の作品が森の道に設置されてきました。",
+      "walk": "入口で作品案内図を見て、低い場所から坂を上りながら巡ります。",
+      "photo": "作品から少し離れ、木々との間に余白を取って撮ります。"
+    }
+  },
+  "hangang-central": {
+    "ko": {
+      "background": "한강신도시 중앙공원은 초화원과 잔디 공간을 금빛수로 쪽 도시 산책로와 연결합니다.",
+      "walk": "공원 잔디광장에서 야생화정원을 거쳐 수로 방면 출구까지 걸으세요.",
+      "photo": "물을 향해 열린 길에서 정원과 수로가 이어지는 모습을 담으세요."
+    },
+    "en": {
+      "background": "The new town’s central park links lawns and flower beds to the walking network along Goldwater Canal.",
+      "walk": "Start at the lawn, take the path past the wildflower garden and exit toward the canal.",
+      "photo": "At the opening toward the canal, frame the transition from garden to water."
+    },
+    "zh": {
+      "background": "汉江新城中央公园把草坪、草花园与金色水道的城市步行路线连在一起。",
+      "walk": "从草坪广场出发，经野花园走到水道一侧的出口。",
+      "photo": "在面向水道的园路上拍园景向滨水空间过渡的一段。"
+    },
+    "ja": {
+      "background": "漢江新都市の中央公園は花壇と芝生を金色水路沿いの散策路へつなぎます。",
+      "walk": "芝生広場から野草園を経て水路側の出口へ歩きます。",
+      "photo": "水路側に開けた道で庭から水辺へ変わる景色を撮ります。"
+    }
+  },
+  "gimpo-lake": {
+    "ko": {
+      "background": "한강신도시의 호수공원은 수변 길과 호수 건너편의 주거지 경관이 특징입니다.",
+      "walk": "물가의 안내판에서 출발해 다리와 호숫가 쉼터를 지나 원래 입구로 돌아오세요.",
+      "photo": "바람이 잔잔할 때 수면 가까운 보행로에서 건물의 반영을 담으세요."
+    },
+    "en": {
+      "background": "The new town’s lake park is defined by paths beside the water and views across it to the surrounding neighborhood.",
+      "walk": "Start at the waterside signs, pass the bridge and rest areas, then return to the entrance.",
+      "photo": "On a calm day, shoot the skyline reflections from the path close to the water."
+    },
+    "zh": {
+      "background": "汉江新城湖水公园的特色是沿湖步道和隔水相望的住宅天际线。",
+      "walk": "从水边的导览牌出发，经过桥和休息区，回到原入口。",
+      "photo": "风小时从贴近水面的步道拍楼群倒影。"
+    },
+    "ja": {
+      "background": "漢江新都市の湖水公園は、水辺の道と対岸の住宅地の眺めが特徴です。",
+      "walk": "湖畔の案内板から橋と休憩スペースを経て入口に戻ります。",
+      "photo": "風の弱い日に水際の道から建物の映り込みを撮ります。"
+    }
+  },
+  "eunyeoul-park": {
+    "ko": {
+      "background": "마산동 주거지에 조성된 공원입니다. 잔디와 운동 공간 사이의 열린 시야가 특징입니다.",
+      "walk": "공원 둘레길을 따라 걷고 잔디 구역 가장자리로 돌아나오세요.",
+      "photo": "잔디 끝에서 몸을 낮춰 녹지와 주변 나무를 이어 담으세요."
+    },
+    "en": {
+      "background": "This Masan-dong park provides open views between its lawn and exercise areas.",
+      "walk": "Follow the park perimeter and return along the edge of the lawn.",
+      "photo": "From the lawn’s edge, crouch to frame the grass leading into the trees."
+    },
+    "zh": {
+      "background": "公园建在麻山洞住宅区，草坪与运动空间之间视野开阔。",
+      "walk": "先走外围园路，再沿草坪边缘绕回。",
+      "photo": "在草坪边缘放低机位，让草地延伸到树木前。"
+    },
+    "ja": {
+      "background": "麻山洞の住宅地に整備された公園で、芝生と運動スペースの間に視界が開けます。",
+      "walk": "外周の園路を歩き、芝生の縁から戻ります。",
+      "photo": "芝生の端で低く構え、草地から木々へ続く構図にします。"
+    }
+  },
+  "modam-park": {
+    "ko": {
+      "background": "운양동을 내려다보는 숲에는 경사진 길과 나무 사이로 열리는 조망 지점이 있습니다.",
+      "walk": "주거지 쪽 공원 입구에서 숲길로 올라가 전망이 트이는 곳에서 돌아오세요.",
+      "photo": "나뭇가지 사이로 보이는 김포 시가지를 프레임에 넣으세요."
+    },
+    "en": {
+      "background": "Wooded slopes above Unyang-dong provide intermittent views through the trees.",
+      "walk": "Enter from the neighborhood, walk uphill along a forest path and turn back where the view opens up.",
+      "photo": "Use branches to frame the view across Gimpo."
+    },
+    "zh": {
+      "background": "云阳洞上方的林坡间有步道，树隙偶尔打开面向市区的视野。",
+      "walk": "从住宅区一侧入园，沿林道上行到视野开阔处折返。",
+      "photo": "用近处树枝作边框，拍树隙中的金浦市区。"
+    },
+    "ja": {
+      "background": "雲陽洞を見下ろす森には坂道があり、木々の間から眺望が開けます。",
+      "walk": "住宅地側から入り、森の道を登って視界が開ける場所で折り返します。",
+      "photo": "枝を額縁にして金浦の街並みを撮ります。"
+    }
+  },
+  "aegibong": {
+    "ko": {
+      "background": "조강을 마주한 전망 공간과 전시관은 한강 하구의 분단 역사와 생태를 함께 소개합니다.",
+      "walk": "매표소에서 안내를 받아 입장한 뒤 전시관을 보고 조강 전망대로 올라가세요.",
+      "photo": "촬영이 허용된 전망 공간에서 강줄기가 휘어지는 방향을 따라 넓게 담으세요."
+    },
+    "en": {
+      "background": "The exhibition and observatory above Jogang cover the lower Han River’s ecology and the history of division.",
+      "walk": "Follow check-in instructions at the ticket office, visit the exhibition and continue uphill to the observatory.",
+      "photo": "Where photography is permitted, take a wide shot along the bend in the river."
+    },
+    "zh": {
+      "background": "祖江观景台和展览馆介绍汉江下游的分治历史与河口生态。",
+      "walk": "在售票处按指引办理入场，先看展览，再上祖江观景台。",
+      "photo": "在允许拍摄的观景区沿河道转弯的方向拍广角。"
+    },
+    "ja": {
+      "background": "祖江に面した展望施設と展示館では、漢江河口の分断の歴史と生態を紹介しています。",
+      "walk": "券売所で入場案内を受け、展示館を見てから祖江展望台へ上がります。",
+      "photo": "撮影可能な展望場所で、川が曲がる方向へ広く構えます。"
+    }
+  },
+  "taesan-park": {
+    "ko": {
+      "background": "가족 체험을 중심으로 조성된 공원으로, 둘러볼 야외 공간과 체험시설이 모여 있습니다. 공원은 2002년 문을 열었고 시설을 정비해 2020년 재개장했습니다.",
+      "walk": "안내판에서 체험시설 위치를 확인하고 야외 공간을 먼저 한 바퀴 둘러보세요.",
+      "photo": "입구 방향에서 건물과 주변 정원을 한 장에 담으세요."
+    },
+    "en": {
+      "background": "The park was laid out for family outings, with outdoor grounds close to its activity facilities. The park opened in 2002 and reopened after renovations in 2020.",
+      "walk": "Use the site map to locate the activity buildings and take a loop through the grounds first.",
+      "photo": "From the approach, frame the building together with its garden setting."
+    },
+    "zh": {
+      "background": "这座家庭公园将户外活动区和体验设施集中在一起。 公园于 2002 年开放，整修后于 2020 年重新开放。",
+      "walk": "先在导览牌确认体验设施位置，再沿户外区域走一圈。",
+      "photo": "从进场方向拍摄，把设施建筑和周围园景一起收进画面。"
+    },
+    "ja": {
+      "background": "家族で過ごせるように整備された公園で、屋外スペースと体験施設が近くに集まっています。 2002年に開園し、施設改修を経て2020年に再開しました。",
+      "walk": "案内板で体験施設の位置を確認し、まず屋外を一周します。",
+      "photo": "入口側から建物と周囲の庭を一枚に収めます。"
+    }
+  },
+  "art-village": {
+    "ko": {
+      "background": "한옥과 현대 전시관이 마당과 골목으로 이어지는 문화 공간입니다.",
+      "walk": "한옥마을 골목을 지난 뒤 마당을 가로질러 아트센터의 관람 동선으로 이어가세요.",
+      "photo": "마당 가장자리에서 한옥 처마가 겹쳐 보이는 방향을 찾으세요."
+    },
+    "en": {
+      "background": "Courtyards and lanes connect traditional hanok buildings to contemporary exhibition spaces.",
+      "walk": "Walk the hanok lanes, cross the courtyard and continue into the Art Center.",
+      "photo": "From the courtyard edge, find an angle where several tiled eaves overlap."
+    },
+    "zh": {
+      "background": "韩屋与现代展馆由庭院和小巷串联，形成连续的文化空间。",
+      "walk": "先走韩屋巷道，再穿过庭院进入艺术中心。",
+      "photo": "在庭院边找能拍到多重瓦檐叠在一起的角度。"
+    },
+    "ja": {
+      "background": "韓屋と現代の展示館を中庭と路地が結ぶ文化施設です。",
+      "walk": "韓屋の路地から中庭を横切り、アートセンターへ向かいます。",
+      "photo": "中庭の端から瓦屋根の軒が重なる角度を探します。"
+    }
+  },
+  "laveniche": {
+    "ko": {
+      "background": "금빛수로를 따라 상업 공간이 조성됐습니다. 보행교 위와 낮은 수변 길에서 같은 구간이 다르게 보입니다.",
+      "walk": "한쪽 물가로 출발해 다리에서 맞은편으로 건너 상가를 따라 돌아오세요.",
+      "photo": "해 질 무렵 다리 위에서 첫 조명이 물에 비치는 순간을 노려보세요."
+    },
+    "en": {
+      "background": "The commercial district follows Goldwater Canal. The bridges and lower walkways give two perspectives on the same stretch.",
+      "walk": "Start along one bank, cross at a footbridge and return past the storefronts on the other side.",
+      "photo": "At dusk, use a bridge to catch the first lights reflected in the canal."
+    },
+    "zh": {
+      "background": "商业街沿金色水道布置，步行桥和低处滨水路能看到同一水段的不同视角。",
+      "walk": "沿一岸出发，过步行桥后从对岸沿店铺折返。",
+      "photo": "黄昏时站在桥上，拍沿岸灯光初亮时的水面倒影。"
+    },
+    "ja": {
+      "background": "金色水路に沿って商業地区が整備され、橋上と低い水辺の道から異なる景色を楽しめます。",
+      "walk": "片岸を歩き、歩道橋を渡って反対側の店沿いに戻ります。",
+      "photo": "夕暮れに橋から、水面に映り始める灯りを狙います。"
+    }
+  },
+  "ara-marina": {
+    "ko": {
+      "background": "운하 동쪽의 마리나는 요트 계류장과 육상 시설이 만나는 곳입니다. 부잔교는 계류 공간의 구조를 보여줍니다.",
+      "walk": "공개된 수변 통로를 따라 계류장을 보고, 체험 예약이 있다면 지정 집결지로 이동하세요.",
+      "photo": "공용 수변 길의 높은 쪽에서 선착장과 요트 줄을 함께 담으세요."
+    },
+    "en": {
+      "background": "The marina at the eastern end of the canal brings yacht berths and shoreside facilities together. Floating pontoons define the layout.",
+      "walk": "Follow the public waterfront past the berths and continue to the designated meeting point if you have booked an activity.",
+      "photo": "From the higher side of the public path, frame the pontoons and rows of yachts."
+    },
+    "zh": {
+      "background": "运河东端的码头连接游艇泊位与岸上设施，浮动栈桥勾勒出停泊区的布局。",
+      "walk": "沿公开滨水通道看泊位，预约了水上活动的游客再前往指定集合点。",
+      "photo": "从公共步道较高的一侧拍栈桥和排成行的游艇。"
+    },
+    "ja": {
+      "background": "運河東端のマリーナでは係留場と陸上施設が接し、浮桟橋が泊地の形を示しています。",
+      "walk": "公開された水辺の道から係留場を見て、予約があれば指定集合場所へ向かいます。",
+      "photo": "共用通路の高い側から桟橋と並んだヨットを一緒に撮ります。"
+    }
+  },
+  "daemyeong-port": {
+    "ko": {
+      "background": "대명항은 어선의 작업 공간과 수산물 판매장이 만나는 김포의 어항입니다.",
+      "walk": "시장 쪽에서 출발해 방문객 통행이 가능한 부두 가장자리까지 걸어보세요.",
+      "photo": "통행로에서 배와 물 위의 밧줄을 담되 하역 공간에는 들어가지 마세요."
+    },
+    "en": {
+      "background": "Daemyeong is a working fishing port where docks meet a seafood market.",
+      "walk": "Start at the market and follow the visitor route to the accessible edge of the harbor.",
+      "photo": "Frame boats and mooring lines from the public path and stay out of unloading areas."
+    },
+    "zh": {
+      "background": "大明港是金浦的作业渔港，渔船码头与水产市场相邻。",
+      "walk": "从市场一侧出发，沿游客通道走到开放的港边。",
+      "photo": "从公共通道拍渔船和系缆，绕开装卸区。"
+    },
+    "ja": {
+      "background": "大明港は漁船の作業場と水産市場が隣り合う金浦の漁港です。",
+      "walk": "市場から見学者の通行が可能な岸壁の端まで歩きます。",
+      "photo": "通路から漁船と係留ロープを撮り、荷揚げ場には入りません。"
+    }
+  },
+  "munsusan-fortress": {
+    "ko": {
+      "background": "조선시대에 강화해협을 방어하기 위해 산줄기에 성을 쌓았습니다. 돌벽은 급한 능선의 굴곡을 따릅니다. 1866년 병인양요 때 프랑스군과 전투가 벌어진 곳이기도 합니다.",
+      "walk": "산성 표지를 따라 공개 등산로로 올라가 성벽과 해협이 함께 보이는 곳에서 돌아오세요.",
+      "photo": "성벽 바깥으로 내려서지 말고 등산로에서 벽이 능선을 따라 흐르는 구도를 잡으세요."
+    },
+    "en": {
+      "background": "Built in the Joseon era to defend the Ganghwa Strait, the fortress follows the contours of a steep ridge. The fortress was also a site of fighting with French forces in 1866.",
+      "walk": "Follow signs for the fortress on the public trail and turn back at a view of the wall and strait.",
+      "photo": "Stay on the trail and frame the line of stonework following the ridge."
+    },
+    "zh": {
+      "background": "朝鲜王朝为防守江华海峡，在山脊沿线修筑山城，石墙顺着陡坡起伏。 1866 年法国远征朝鲜期间，这里曾发生战斗。",
+      "walk": "沿山城标识走开放登山道，到能同时看见城墙和海峡的地方折返。",
+      "photo": "留在山道上，沿城墙与山脊延伸的方向拍摄。"
+    },
+    "ja": {
+      "background": "朝鮮時代に江華海峡の防衛のため築かれ、石垣は急な尾根の起伏に沿っています。 1866年の丙寅洋擾ではフランス軍との戦闘が行われました。",
+      "walk": "案内に従って登山道を進み、城壁と海峡を望める場所で折り返します。",
+      "photo": "登山道から石垣が尾根に沿って伸びる様子を撮ります。"
+    }
+  },
+  "jangneung": {
+    "ko": {
+      "background": "장릉은 인조의 부모인 원종과 인헌왕후의 능입니다. 제향 건물과 봉분이 서로 다른 높이에 배치됩니다.",
+      "walk": "입구에서 숲길을 따라 홍살문과 제향 공간을 본 뒤 공개 관람로로 돌아오세요.",
+      "photo": "홍살문 앞에서 길과 제향 공간이 이어지는 축을 담으세요."
+    },
+    "en": {
+      "background": "Jangneung is the tomb of Wonjong and Queen Inheon, the parents of King Injo. Ritual buildings and burial mounds occupy different levels.",
+      "walk": "Follow the wooded approach to the red gate and ritual grounds, using the public visitor route for the return.",
+      "photo": "From in front of the red gate, frame the approach and ritual grounds on the same axis."
+    },
+    "zh": {
+      "background": "章陵安葬仁祖的父母元宗与仁献王后。祭祀建筑和陵丘分布在不同高度。",
+      "walk": "从入口沿林道走到红箭门和祭祀区，再走开放游线返回。",
+      "photo": "在红箭门前沿中轴取景，把道路和祭祀空间拍在一起。"
+    },
+    "ja": {
+      "background": "章陵は仁祖の両親である元宗と仁献王后の陵です。祭祀施設と墳丘には高低差があります。",
+      "walk": "入口から林道を通り紅箭門と祭祀空間を見て、公開見学路から戻ります。",
+      "photo": "紅箭門の手前から道と祭祀空間を結ぶ軸を撮ります。"
+    }
+  },
+  "deokpojin": {
+    "ko": {
+      "background": "강화해협을 지키던 조선의 방어 시설입니다. 흙에 둘러싸인 포대가 해협 쪽을 향합니다. 2026년 역사문화체험관이 문을 열었습니다.",
+      "walk": "포대가 이어지는 공개 길을 따라 걸으며 각 포대에서 바라보는 물길의 각도를 비교하세요.",
+      "photo": "둔덕 아래쪽 길에서 포대 지붕과 해협이 한 화면에 들어오는 방향을 찾으세요."
+    },
+    "en": {
+      "background": "This Joseon defense post faced the Ganghwa Strait, with earthworks around its shore-facing gun positions. The history and culture visitor center opened in 2026.",
+      "walk": "Follow the public path from emplacement to emplacement and compare their sightlines across the strait.",
+      "photo": "From the lower path, look for a view that includes a gun position roof and the strait."
+    },
+    "zh": {
+      "background": "这是朝鲜王朝防守江华海峡的设施，土垒围住朝海布置的炮位。 历史文化体验馆于 2026 年开放。",
+      "walk": "沿开放步道逐一看炮位，比较它们面向海峡的角度。",
+      "photo": "从土垒下侧步道找能同时看到炮位屋顶和海峡的角度。"
+    },
+    "ja": {
+      "background": "朝鮮時代の海峡防衛施設で、土塁に囲まれた砲座が江華海峡を向いています。 歴史文化体験館は2026年に開館しました。",
+      "walk": "公開された道で砲座を順に巡り、海峡の見え方を比べます。",
+      "photo": "土塁の下の道から砲座の屋根と海峡を一緒に撮ります。"
+    }
+  },
+  "gimpo-cathedral": {
+    "ko": {
+      "background": "북변동의 가톨릭 본당은 동네 골목과 경사진 진입로 안쪽에 자리합니다. 입구 계단과 종교 조형물을 눈여겨보세요.",
+      "walk": "북변동 골목에서 성당 입구로 접근해 외부를 둘러보고 예배가 진행 중이면 통행로를 비워두세요.",
+      "photo": "입구 계단 아래에서 경사와 나무, 위쪽의 조형물을 함께 담으세요."
+    },
+    "en": {
+      "background": "The Bukbyeon-dong Catholic parish sits beyond a sloping approach off the neighborhood lanes. Look for its entrance steps and religious sculptures.",
+      "walk": "Approach from the neighborhood and walk around the exterior, giving worshippers room to pass during services.",
+      "photo": "From the foot of the stairs, frame the slope, trees and sculpture above."
+    },
+    "zh": {
+      "background": "北边洞的天主教堂位于街巷通向坡道的内侧，入口台阶和宗教雕塑值得留意。",
+      "walk": "从街巷走到教堂入口，沿外部绕看，礼仪期间留出通道。",
+      "photo": "在台阶底部把坡度、树木和高处雕塑一起拍下。"
+    },
+    "ja": {
+      "background": "北辺洞のカトリック教会は街路から坂を上った所にあります。入口の階段と宗教彫刻に注目します。",
+      "walk": "街路から教会の入口に向かい外観を巡ります。典礼中は通路を空けましょう。",
+      "photo": "階段下から斜面と木立、上部の彫刻を一緒に撮ります。"
+    }
+  },
+  "ujeo-seowon": {
+    "ko": {
+      "background": "조헌의 옛 집터에 세워진 서원입니다. 강학과 제향 공간의 배치는 서원의 두 기능을 보여줍니다.",
+      "walk": "대문 앞에서 공간 배치를 먼저 보고, 개방되어 있으면 마당에서 건물의 배치를 살펴보세요.",
+      "photo": "정문 바깥에서 문과 안쪽 건물의 지붕선을 겹쳐 담으세요."
+    },
+    "en": {
+      "background": "Built on the site of Jo Heon’s former home, the academy used different spaces for study and rites.",
+      "walk": "Read the layout from the main gate, then examine the buildings from the courtyard if it is open.",
+      "photo": "From outside the main gate, frame the entrance with the rooflines visible beyond it."
+    },
+    "zh": {
+      "background": "书院建在赵宪故居旧址，讲学区与祭祀区体现了书院的两种用途。",
+      "walk": "先从正门观察布局，开放时再进庭院看各座建筑的位置。",
+      "photo": "在正门外，把门楼与后方建筑屋脊叠入同一画面。"
+    },
+    "ja": {
+      "background": "趙憲の旧宅跡に建てられ、講学と祭祀のための空間が分かれていました。",
+      "walk": "正門前で配置を見て、公開時は中庭から建物の位置関係を見ます。",
+      "photo": "正門の外から門と奥の建物の屋根を重ねて撮ります。"
+    }
+  },
+  "geumjeongsa": {
+    "ko": {
+      "background": "경사진 지형에 전각이 놓인 사찰입니다. 기단의 높이와 처마선에서 경사에 맞춘 배치가 보입니다.",
+      "walk": "입구에서 허용된 길을 따라 마당으로 올라가 전각의 높이 차를 살펴보세요.",
+      "photo": "마당 가장자리에서 기단과 처마가 한 프레임에 들어오도록 옆으로 비켜 서세요."
+    },
+    "en": {
+      "background": "The temple’s halls sit on a slope. Their foundations and rooflines show how the buildings fit the terrain.",
+      "walk": "Follow the public approach to the courtyard and compare the levels of the halls.",
+      "photo": "From the courtyard edge, shift to the side so the raised foundation and eaves fit together."
+    },
+    "zh": {
+      "background": "殿宇依坡而建，从台基高度和屋檐走向可观察寺院如何适应地形。",
+      "walk": "沿允许通行的上坡道路入庭院，比较各殿宇的高差。",
+      "photo": "站在庭院边缘稍向侧面移，让台基与屋檐同时入镜。"
+    },
+    "ja": {
+      "background": "斜面に堂宇が並び、基壇の高さと軒の線から地形に合わせた配置が分かります。",
+      "walk": "見学できる道から中庭へ上がり、堂宇の高低差を見ます。",
+      "photo": "庭の端で横へずれ、基壇と軒を一緒に撮ります。"
+    }
+  }
+}

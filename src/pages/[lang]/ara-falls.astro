@@ -1,15 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AraFallsContent from '../../components/AraFallsContent.astro';
-import { araFalls, araFallsAlternates } from '../../data/ara-falls';
+import { araFalls } from '../../data/ara-falls';
+import { translatedFalls } from '../../data/ara-falls-translations';
+import { nearbyCopy, placeLinks } from '../../data/nearby';
+import { languagesList } from '../../i18n/ui';
 
-/** 仅韩文 / 英文两个版本存在（对应 GSC 已出现的 아라폭포 / ara falls 搜索意图）；其余语言不生成，避免 hreflang 指向 404。 */
 export function getStaticPaths() {
-  return [{ params: { lang: 'ko' } }, { params: { lang: 'en' } }];
+  return languagesList.map(lang => ({ params: { lang } }));
 }
 
 const { lang } = Astro.params;
-const data = araFalls[lang];
+const data = { ...araFalls, ...translatedFalls }[lang];
+const copy = nearbyCopy[lang];
+const address = '인천 계양구 아라로 228';
+const links = placeLinks('아라폭포', address);
+const source = 'https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122709272752220';
+const image = '/nearby/ara-falls.webp';
+const entity = {
+  '@context': 'https://schema.org', '@type': 'TouristAttraction', name: data.h1,
+  description: data.metaDescription, image: new URL(image, Astro.site).href,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'KR' },
+  hasMap: links.map, isAccessibleForFree: true,
+};
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -26,8 +39,10 @@ const faqLd = {
   title={data.metaTitle}
   description={data.metaDescription}
   path="ara-falls"
-  alternates={araFallsAlternates}
+  secondary
+  pageImage={{ src: image, alt: data.h1, width: 1000, height: 667 }}
 >
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>
-  <AraFallsContent data={data} lang={lang} />
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(entity)}></script>
+  <AraFallsContent data={data} lang={lang} copy={copy} address={address} links={links} source={source} image={image} />
 </BaseLayout>

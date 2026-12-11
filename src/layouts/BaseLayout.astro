@@ -15,9 +15,11 @@ interface Props {
   noindex?: boolean;
   /** 自定义 hreflang 集合（子页仅部分语言版本存在时，可只声明已有语言） */
   alternates?: Record<string, string>;
+  secondary?: boolean;
+  pageImage?: { src: string; alt: string; width: number; height: number };
 }
 
-const { title, description, path = '', noindex = false, alternates } = Astro.props;
+const { title, description, path = '', noindex = false, alternates, secondary = false, pageImage } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = alternates ?? buildAlternates(path);
@@ -26,10 +28,10 @@ const { messages } = getI18n(Astro.url);
 const e = messages.entity;
 
 /* ---------------- 实体绑定派生值 ---------------- */
-const ogImage = `${attraction.baseUrl}${attraction.heroImage}`;
+const ogImage = `${attraction.baseUrl}${pageImage?.src ?? attraction.heroImage}`;
 const attractionId = `${attraction.baseUrl}/#attraction`;
 const websiteId = `${attraction.baseUrl}/#website`;
-const ogImageAlt = e?.heroImageAlt ?? `${attraction.fullName} in ${attraction.city}`;
+const ogImageAlt = pageImage?.alt ?? e?.heroImageAlt ?? `${attraction.fullName} in ${attraction.city}`;
 const ogLocaleAlternates = Object.values(ogLocale).filter((l) => l !== ogLocale[lang]);
 
 /* ---------------- 1. 结构化数据：TouristAttraction ---------------- */
@@ -177,12 +179,12 @@ const breadcrumbLd = (() => {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={ogImage} />
-    <meta property="og:image:secure_url" content={ogImage} />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content={String(attraction.heroImageWidth)} />
-    <meta property="og:image:height" content={String(attraction.heroImageHeight)} />
-    <meta property="og:image:alt" content={ogImageAlt} />
+    {(!secondary || pageImage) && <meta property="og:image" content={ogImage} />}
+    {(!secondary || pageImage) && <meta property="og:image:secure_url" content={ogImage} />}
+    {(!secondary || pageImage) && <meta property="og:image:type" content={pageImage ? 'image/webp' : 'image/jpeg'} />}
+    {(!secondary || pageImage) && <meta property="og:image:width" content={String(pageImage?.width ?? attraction.heroImageWidth)} />}
+    {(!secondary || pageImage) && <meta property="og:image:height" content={String(pageImage?.height ?? attraction.heroImageHeight)} />}
+    {(!secondary || pageImage) && <meta property="og:image:alt" content={ogImageAlt} />}
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
     {ogLocaleAlternates.map((l) => <meta property="og:locale:alternate" content={l} />)}
 
@@ -190,14 +192,14 @@ const breadcrumbLd = (() => {
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={ogImageAlt} />
+    {(!secondary || pageImage) && <meta name="twitter:image" content={ogImage} />}
+    {(!secondary || pageImage) && <meta name="twitter:image:alt" content={ogImageAlt} />}
 
     <!-- 地理实体信号 -->
-    <meta name="geo.region" content={attraction.stateProvinceCode} />
-    <meta name="geo.placename" content={`${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`} />
-    <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />
-    <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />
+    {!secondary && <meta name="geo.region" content={attraction.stateProvinceCode} />}
+    {!secondary && <meta name="geo.placename" content={`${attraction.city}, ${attraction.stateProvince}, ${attraction.country}`} />}
+    {!secondary && <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />}
+    {!secondary && <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />}
 
     <!-- PWA -->
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -219,9 +221,9 @@ const breadcrumbLd = (() => {
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
+    {!secondary && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
     <script type="application/ld+json" is:inline set:html={JSON.stringify(websiteLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {!secondary && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
 
     <script is:inline>
       (function () {

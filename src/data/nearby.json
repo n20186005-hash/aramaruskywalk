@@ -1,0 +1,1052 @@
+[
+  {
+    "slug": "rose-garden",
+    "area": "gyeyang",
+    "address": "인천광역시 계양구 경명대로955번길 18",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21120210001452661",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=API25013117512162267",
+    "operator": "gyeyang",
+    "likes": 20,
+    "size": [
+      940,
+      627
+    ],
+    "copy": {
+      "ko": {
+        "name": "계양산장미원",
+        "intro": "경명대로 쪽 입구에서 장미 화단 사이를 걸어 보세요. 꽃이 피는 시기에는 산길보다 화단 산책에 시간을 더 두세요."
+      },
+      "en": {
+        "name": "Gyeyangsan Rose Garden",
+        "intro": "Enter from Gyeongmyeong-daero and follow the paths between the rose beds. During bloom season, allow extra time for the garden."
+      },
+      "zh": {
+        "name": "桂阳山玫瑰园",
+        "intro": "从景明大路一侧进入，沿玫瑰花坛散步。花期可把更多时间留给花园。"
+      },
+      "ja": {
+        "name": "桂陽山バラ園",
+        "intro": "景明大路側から入り、バラの花壇の間を歩きます。開花期は庭園をゆっくり巡りましょう。"
+      }
+    }
+  },
+  {
+    "slug": "fortress-museum",
+    "area": "gyeyang",
+    "address": "인천 계양구 계양산로 101",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD22010314465548041",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM22010314500362055",
+    "operator": "gyeyang",
+    "likes": 17,
+    "size": [
+      1000,
+      667
+    ],
+    "copy": {
+      "ko": {
+        "name": "계양산성박물관",
+        "intro": "산성의 구조와 발굴 유물을 전시합니다. 계양산을 오르기 전에 전시실을 돌아보면 산성 터의 지형을 이해하기 쉽습니다."
+      },
+      "en": {
+        "name": "Gyeyangsan Fortress Museum",
+        "intro": "See how mountain fortresses were built and examine excavated artifacts. Visit before hiking Gyeyangsan to make sense of the terrain around the ruins."
+      },
+      "zh": {
+        "name": "桂阳山城博物馆",
+        "intro": "先看山城构造和出土文物，再登桂阳山，沿途更容易读懂遗址地形。"
+      },
+      "ja": {
+        "name": "桂陽山城博物館",
+        "intro": "山城の構造や出土品を見学できます。登山前に寄ると、城跡周辺の地形が分かりやすくなります。"
+      }
+    }
+  },
+  {
+    "slug": "danam-park",
+    "area": "canal",
+    "address": "인천광역시 계양구 장기서로 29 (장기동)",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21120910001706261",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=API26070804403201868",
+    "operator": "kwater",
+    "likes": 4,
+    "size": [
+      940,
+      627
+    ],
+    "copy": {
+      "ko": {
+        "name": "다남공원",
+        "intro": "운동 시설에서 수변 산책로로 이어집니다. 전망 공간에서 운하를 본 뒤 같은 길로 돌아오는 코스가 간단합니다."
+      },
+      "en": {
+        "name": "Danam Park",
+        "intro": "The sports area leads to a canal path. Walk out to a viewpoint and retrace your steps for a short outing."
+      },
+      "zh": {
+        "name": "多男公园",
+        "intro": "从运动区接上水边步道，到观景处看运河，再原路返回，适合短程散步。"
+      },
+      "ja": {
+        "name": "多男公園",
+        "intro": "運動施設から運河沿いの遊歩道へ。展望スペースまで歩き、来た道を戻ると短時間で楽しめます。"
+      }
+    }
+  },
+  {
+    "slug": "parkway-madang",
+    "area": "canal",
+    "address": "인천광역시 계양구 정서진로 1559 (평동)",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21121010002248519",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=API26081304401218287",
+    "operator": "kwater",
+    "likes": 3,
+    "size": [
+      940,
+      627
+    ],
+    "copy": {
+      "ko": {
+        "name": "아라파크웨이마당",
+        "intro": "조형 갯벌과 들판 데크를 차례로 둘러보세요. 자전거와 함께 이용하는 구간은 가장자리로 걷는 편이 좋습니다."
+      },
+      "en": {
+        "name": "Ara Parkway Madang",
+        "intro": "See the landscaped tidal flat and the field deck in sequence. Keep to the side where walkers and cyclists share the path."
+      },
+      "zh": {
+        "name": "阿拉滨水广场",
+        "intro": "依次走访人工潮滩和草地观景平台。遇到自行车共用路段，沿步道一侧行走。"
+      },
+      "ja": {
+        "name": "アラ・パークウェイ広場",
+        "intro": "干潟を模した景観と原っぱのデッキを順に巡ります。自転車と共用の区間では端を歩きましょう。"
+      }
+    }
+  },
+  {
+    "slug": "suhyangwon",
+    "area": "canal",
+    "address": "인천 계양구 선주지동 305-49",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD26030917425247560",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM26030917435076219",
+    "operator": "kwater",
+    "likes": 1,
+    "size": [
+      1000,
+      666
+    ],
+    "copy": {
+      "ko": {
+        "name": "수향원",
+        "intro": "전통 정원과 누각의 지붕선을 함께 볼 수 있는 운하 정원입니다. 수향루가 보이는 정원 길에서 물가 쪽으로 시선을 돌려 보세요."
+      },
+      "en": {
+        "name": "Suhyangwon Garden",
+        "intro": "This canal garden pairs traditional landscaping with pavilion rooflines. Pause where Suhyangnu pavilion comes into view and look out toward the water."
+      },
+      "zh": {
+        "name": "水乡园",
+        "intro": "运河旁的传统园林以水乡楼为看点。走到看得见楼阁的园路，再转身望向水面。"
+      },
+      "ja": {
+        "name": "水郷園",
+        "intro": "運河沿いの伝統庭園です。水郷楼が見える園路で足を止め、水辺にも目を向けてみましょう。"
+      }
+    }
+  },
+  {
+    "slug": "gyulhyeon-naru",
+    "area": "canal",
+    "address": "인천광역시 계양구 정서진로 1247 (귤현동)",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609134084936",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=API26070804403231069",
+    "operator": "kwater",
+    "likes": 2,
+    "size": [
+      940,
+      627
+    ],
+    "copy": {
+      "ko": {
+        "name": "귤현나루",
+        "intro": "계양대교가 나루 양쪽을 잇습니다. 전망 엘리베이터와 연결 통로를 이용하면 수면을 내려다보며 맞은편으로 건널 수 있습니다."
+      },
+      "en": {
+        "name": "Gyulhyeon Naru",
+        "intro": "Gyeyang Bridge connects both banks. Use the viewing elevator and connecting walkway to cross with a view down to the canal."
+      },
+      "zh": {
+        "name": "橘岘渡口",
+        "intro": "桂阳大桥连接渡口两岸。可搭观景电梯，经连接通道过河，途中俯瞰运河。"
+      },
+      "ja": {
+        "name": "橘峴ナル",
+        "intro": "桂陽大橋が両岸を結びます。展望エレベーターと連絡通路を使って、水面を見下ろしながら対岸へ渡れます。"
+      }
+    }
+  },
+  {
+    "slug": "sicheon-park",
+    "area": "canal",
+    "address": "인천 검단구 시천동 162-6",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122815213652100",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM21122815232351920",
+    "likes": 4,
+    "size": [
+      1200,
+      800
+    ],
+    "copy": {
+      "ko": {
+        "name": "시천공원",
+        "intro": "운하에서 공원 안쪽으로 걸음을 옮기면 시천샘 주변의 산책로를 만납니다. 자전거 여행 중 잠깐 내려 걷기 좋은 곳입니다."
+      },
+      "en": {
+        "name": "Sicheon Park",
+        "intro": "Leave the canal path to walk around Sicheonsaem spring inside the park. It makes a short break during a bike ride."
+      },
+      "zh": {
+        "name": "始川公园",
+        "intro": "从运河步道转入园内，可沿始川泉附近散步，适合作为骑行途中休息的一站。"
+      },
+      "ja": {
+        "name": "始川公園",
+        "intro": "運河沿いから公園の中へ入ると、始川泉周辺の遊歩道に出ます。サイクリングの途中に歩いて休憩できます。"
+      }
+    }
+  },
+  {
+    "slug": "gyeyangsan",
+    "area": "gyeyang",
+    "address": "인천광역시 계양구 목상동 산 57-1",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21123010515999155",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM21123010561267485",
+    "operator": "gyeyang",
+    "likes": 25,
+    "size": [
+      1200,
+      800
+    ],
+    "copy": {
+      "ko": {
+        "name": "계양산",
+        "intro": "능선에서는 계양구 시가지와 운하 방향을 내려다볼 수 있습니다. 정상까지 갈 때는 하산 시간까지 고려해 출발하세요."
+      },
+      "en": {
+        "name": "Gyeyangsan Mountain",
+        "intro": "The ridge overlooks Gyeyang and the canal corridor. If you aim for the summit, leave enough daylight for the descent."
+      },
+      "zh": {
+        "name": "桂阳山",
+        "intro": "山脊可眺望桂阳区和运河方向。计划登顶时，出发前把下山所需时间也算进去。"
+      },
+      "ja": {
+        "name": "桂陽山",
+        "intro": "稜線から桂陽区の街並みと運河方面を望めます。山頂を目指す場合は下山時間も見込んで出発しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "ara-tower",
+    "area": "canal",
+    "address": "인천광역시 검단구 정서진1로 41 (오류동)",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112710001633541",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=API25013117513546647",
+    "operator": "kwater",
+    "likes": 6,
+    "size": [
+      940,
+      627
+    ],
+    "copy": {
+      "ko": {
+        "name": "아라타워 전망대",
+        "intro": "인천터미널 쪽 높은 전망대에서 운하 입구와 서해 방향을 함께 바라보세요. 정서진 물가 산책과 묶기 좋습니다."
+      },
+      "en": {
+        "name": "Ara Tower Observatory",
+        "intro": "From the tower by the Incheon terminal, look toward both the canal entrance and the west coast. Pair the view with a waterfront walk at Jeongseojin."
+      },
+      "zh": {
+        "name": "阿拉塔观景台",
+        "intro": "在仁川客运站一侧的高处看运河口和西海方向，再接往正西津海滨散步。"
+      },
+      "ja": {
+        "name": "アラタワー展望台",
+        "intro": "仁川ターミナル側の展望台から運河の入口と西海方面を眺めます。正西津の水辺散策と組み合わせられます。"
+      }
+    }
+  },
+  {
+    "slug": "jeongseojin",
+    "area": "canal",
+    "address": "인천광역시 검단구 정서진남로 95 아라인천여객터미널",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122817455522438",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM21122817484585871",
+    "likes": 10,
+    "size": [
+      1200,
+      801
+    ],
+    "copy": {
+      "ko": {
+        "name": "정서진",
+        "intro": "운하 서쪽 끝에서 노을종 너머로 서해를 바라보세요. 해 질 무렵에는 조형물과 수평선이 겹치는 구도를 잡기 좋습니다."
+      },
+      "en": {
+        "name": "Jeongseojin",
+        "intro": "At the western end of the canal, look past the Sunset Bell toward the sea. At dusk you can frame the sculpture against the horizon."
+      },
+      "zh": {
+        "name": "正西津",
+        "intro": "在运河西端，从落日钟雕塑望向西海。黄昏时适合把雕塑和海平线放进同一画面。"
+      },
+      "ja": {
+        "name": "正西津",
+        "intro": "運河の西端で夕日の鐘越しに西海を望みます。日没前後は彫刻と水平線を一緒に撮れます。"
+      }
+    }
+  },
+  {
+    "slug": "cheongna-lake",
+    "area": "cheongna",
+    "address": "인천 서해구 크리스탈로 59",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122416405226931",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM21122416435754838",
+    "operator": "incheon",
+    "likes": 22,
+    "size": [
+      1200,
+      800
+    ],
+    "copy": {
+      "ko": {
+        "name": "청라호수공원",
+        "intro": "넓은 호숫가를 한 바퀴 돌거나 분수 주변만 짧게 걸을 수 있습니다. 야간 분수가 목적이라면 공연 일정을 먼저 살펴보세요."
+      },
+      "en": {
+        "name": "Cheongna Lake Park",
+        "intro": "Choose a lakeside loop or a shorter walk near the fountain. If the evening fountain is your main reason to visit, consult the show schedule first."
+      },
+      "zh": {
+        "name": "青罗湖水公园",
+        "intro": "可以沿湖走一圈，也可以只在喷泉附近短走一段。专程看夜间喷泉时，先确认演出安排。"
+      },
+      "ja": {
+        "name": "青羅湖水公園",
+        "intro": "湖を一周するか、噴水周辺を短く歩くコースを選べます。夜の噴水が目当てなら公演日程を確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "canalway",
+    "area": "cheongna",
+    "address": "인천 서해구 청라동 162-12",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122714360993767",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM21122714432807370",
+    "operator": "incheon",
+    "likes": 5,
+    "size": [
+      1000,
+      666
+    ],
+    "copy": {
+      "ko": {
+        "name": "커넬웨이 수변공원",
+        "intro": "도심을 가로지르는 수로를 따라 다리와 상가가 이어집니다. 산책 중 쉬고 싶다면 물가에서 상가 쪽으로 올라가는 연결부를 이용하세요."
+      },
+      "en": {
+        "name": "Cheongna Canalway",
+        "intro": "Bridges and storefronts line this canal through Cheongna. To stop for a break, use one of the connections from the lower path up to the shops."
+      },
+      "zh": {
+        "name": "青罗运河滨水公园",
+        "intro": "沿青罗市区的运河，可经过桥梁和沿岸商铺。想中途休息时，可从水边步道上到商街。"
+      },
+      "ja": {
+        "name": "青羅カナルウェイ水辺公園",
+        "intro": "青羅の市街地を流れる運河沿いに橋と商店が続きます。休憩には水辺の道から商店街へ上がる連絡路を使えます。"
+      }
+    }
+  },
+  {
+    "slug": "biological-resources",
+    "area": "cheongna",
+    "address": "인천 서해구 환경로 42",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122916371121294",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM22012413274004852",
+    "operator": "nibr",
+    "likes": 9,
+    "size": [
+      380,
+      253
+    ],
+    "copy": {
+      "ko": {
+        "name": "국립생물자원관",
+        "intro": "한반도 생물 표본과 생태 전시를 함께 보는 곳입니다. 날씨가 좋지 않은 날에는 실내 전시를 중심으로 일정을 잡기 좋습니다."
+      },
+      "en": {
+        "name": "National Institute of Biological Resources",
+        "intro": "The visitor exhibitions bring together specimens and habitats from the Korean Peninsula. Focus on the indoor galleries on a wet day."
+      },
+      "zh": {
+        "name": "韩国国立生物资源馆",
+        "intro": "这里以标本和生态展览介绍朝鲜半岛生物。遇到雨天，可以把行程重点放在室内展厅。"
+      },
+      "ja": {
+        "name": "国立生物資源館",
+        "intro": "朝鮮半島の生物標本や生態を紹介する施設です。雨天は屋内展示を中心に回れます。"
+      }
+    }
+  },
+  {
+    "slug": "seeodo",
+    "area": "cheongna",
+    "address": "인천 서해구 세어로 29",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD22010415582201275",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM22030316224909235",
+    "likes": 10,
+    "size": [
+      660,
+      452
+    ],
+    "copy": {
+      "ko": {
+        "name": "세어도",
+        "intro": "섬에 들어가려면 배편과 귀항 시간을 먼저 확인하세요. 섬에서는 마을과 갯벌 가장자리를 잇는 길을 따라 걸을 수 있습니다."
+      },
+      "en": {
+        "name": "Seeodo Island",
+        "intro": "Check outbound and return sailings before heading to the island. On Seeodo, walk the path between the village and the tidal flats."
+      },
+      "zh": {
+        "name": "细鱼岛",
+        "intro": "先确认往返船班，再到岛上沿村落和潮滩边缘之间的步道散步。"
+      },
+      "ja": {
+        "name": "細魚島",
+        "intro": "往復の船便を確認してから島へ。島内では集落と干潟の縁を結ぶ道を歩けます。"
+      }
+    }
+  },
+  {
+    "slug": "cheongna-camping",
+    "area": "cheongna",
+    "address": "인천 서해구 첨단서로 190",
+    "region": "인천",
+    "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD23072015061164397",
+    "imageSource": "https://itour.incheon.go.kr/common/viewImg.do?imgId=DBM23072015073113576",
+    "likes": 2,
+    "size": [
+      1000,
+      666
+    ],
+    "copy": {
+      "ko": {
+        "name": "청라해변공원캠핑장",
+        "intro": "숙박을 계획한다면 사이트 종류와 예약 가능 날짜부터 확인하세요. 해변공원 산책과 캠핑장 입실 시간을 따로 잡으면 편합니다."
+      },
+      "en": {
+        "name": "Cheongna Waterfront Campground",
+        "intro": "If you plan to stay overnight, check campsite types and reservation dates. Allow separate time for the waterfront walk and check-in."
+      },
+      "zh": {
+        "name": "青罗海滨公园露营地",
+        "intro": "如计划过夜，先查询营位类型和可预约日期。海滨散步和营地入住分别安排时间。"
+      },
+      "ja": {
+        "name": "青羅海辺公園キャンプ場",
+        "intro": "宿泊するならサイトの種類と予約可能日を確認しましょう。海辺公園の散策とチェックインは時間を分けて計画できます。"
+      }
+    }
+  },
+  {
+    "slug": "geolpo-central",
+    "area": "gimpo",
+    "address": "경기 김포시 걸포동 1550-2",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=388&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EA%B1%B8%ED%8F%AC%EC%A4%91&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_1.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "걸포중앙공원",
+        "intro": "걸포북변역 쪽에서 찾아가 공원 산책로와 잔디 공간을 둘러보세요. 김포 도심에서 쉬어가기 좋은 코스입니다."
+      },
+      "en": {
+        "name": "Geolpo Central Park",
+        "intro": "Approach from Geolpo Bukbyeon Station and explore the paths and lawn. It makes an outdoor break in central Gimpo."
+      },
+      "zh": {
+        "name": "杰浦中央公园",
+        "intro": "从杰浦北边站一侧前往，沿园路走到草坪，在金浦市区安排一段户外休息。"
+      },
+      "ja": {
+        "name": "傑浦中央公園",
+        "intro": "傑浦北辺駅側から向かい、園路と芝生を巡ります。金浦市街でひと息つける場所です。"
+      }
+    }
+  },
+  {
+    "slug": "naval-park",
+    "area": "gimpo",
+    "address": "경기도 김포시 대곶면 대명항1로 110-36 김포함상공원",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1030&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%ED%95%A8%EC%83%81&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_2.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포함상공원",
+        "intro": "대명항 옆에 퇴역 군함이 전시되어 있습니다. 갑판 관람을 계획한다면 승선 가능 시간과 계단 동선을 확인하세요."
+      },
+      "en": {
+        "name": "Gimpo Naval Ship Park",
+        "intro": "A retired naval ship is on display beside Daemyeong Port. Check boarding hours and stair access if you want to visit the deck."
+      },
+      "zh": {
+        "name": "金浦舰上公园",
+        "intro": "大明港旁展出一艘退役军舰。想登甲板参观时，先查登舰时间与楼梯动线。"
+      },
+      "ja": {
+        "name": "金浦艦上公園",
+        "intro": "大明港の隣に退役艦が展示されています。甲板を見学するなら乗艦時間と階段の経路を確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "sculpture-park",
+    "area": "gimpo",
+    "address": "김포시 월곶면 용강로13번길 38",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=390&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EC%A1%B0%EA%B0%81&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_3.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포국제조각공원",
+        "intro": "숲길을 따라 평화와 통일을 주제로 한 조각들이 놓여 있습니다. 오르막을 걷는 시간을 넉넉히 잡고 작품 사이를 이동하세요."
+      },
+      "en": {
+        "name": "Gimpo International Sculpture Park",
+        "intro": "Sculptures about peace and reunification line a forest path. Allow time for the uphill sections between artworks."
+      },
+      "zh": {
+        "name": "金浦国际雕塑公园",
+        "intro": "林间步道陈列以和平与统一为主题的雕塑。作品之间有坡路，步行时间宜留宽裕。"
+      },
+      "ja": {
+        "name": "金浦国際彫刻公園",
+        "intro": "森の道に平和と統一をテーマにした彫刻が並びます。作品の間には上り坂もあるので時間に余裕を持ちましょう。"
+      }
+    }
+  },
+  {
+    "slug": "hangang-central",
+    "area": "gimpo",
+    "address": "경기도 김포시 초당로 40",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1072&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%ED%95%9C%EA%B0%95%EC%A4%91&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_4.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "한강중앙공원",
+        "intro": "잔디광장과 야생화정원을 둘러본 뒤 물길을 따라 라베니체로 걸어갈 수 있습니다."
+      },
+      "en": {
+        "name": "Gimpo Hangang Central Park",
+        "intro": "After visiting the lawns and wildflower garden, follow the water toward Laveniche."
+      },
+      "zh": {
+        "name": "金浦汉江中央公园",
+        "intro": "走过草坪广场和野花园后，可沿水道继续走到拉维尼切。"
+      },
+      "ja": {
+        "name": "金浦漢江中央公園",
+        "intro": "芝生広場と野草の庭を巡った後、水路沿いにラベニチェへ歩けます。"
+      }
+    }
+  },
+  {
+    "slug": "gimpo-lake",
+    "area": "gimpo",
+    "address": "경기도 김포시 마산동 617-2",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1070&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_5.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포한강신도시 호수공원",
+        "intro": "호숫가를 걸을 때 다리와 물가 쉼터를 경로에 넣어 보세요. 해가 낮아지면 수면 반사를 담기 좋습니다."
+      },
+      "en": {
+        "name": "Gimpo Hangang New Town Lake Park",
+        "intro": "Include the bridges and waterside rest areas in your walk. Low sun makes for clear reflections on the lake."
+      },
+      "zh": {
+        "name": "金浦汉江新城湖水公园",
+        "intro": "环湖时可经过桥梁和水边休息处。太阳较低时，适合拍摄湖面倒影。"
+      },
+      "ja": {
+        "name": "金浦漢江新都市湖水公園",
+        "intro": "橋と水辺の休憩スペースを通るコースで歩きます。日が傾くと湖面の映り込みを撮りやすくなります。"
+      }
+    }
+  },
+  {
+    "slug": "eunyeoul-park",
+    "area": "gimpo",
+    "address": "경기도 김포시 김포한강8로 97",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1918&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EC%9D%80%EC%97%AC%EC%9A%B8&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_6.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "은여울공원",
+        "intro": "마산동의 근린공원에서 산책로와 운동 공간을 이용할 수 있습니다. 장거리 이동 사이에 동네 산책을 넣기 좋습니다."
+      },
+      "en": {
+        "name": "Eunyeoul Park",
+        "intro": "This neighborhood park in Masan-dong has walking paths and exercise areas. It makes a short stop between longer outings."
+      },
+      "zh": {
+        "name": "银滩公园",
+        "intro": "这是麻山洞的社区公园，设有步道和运动空间，适合在两段长行程之间短暂停留。"
+      },
+      "ja": {
+        "name": "ウンヨウル公園",
+        "intro": "麻山洞の近隣公園で、園路と運動スペースを利用できます。長い移動の合間に立ち寄れます。"
+      }
+    }
+  },
+  {
+    "slug": "modam-park",
+    "area": "gimpo",
+    "address": "경기도 김포시 전원로 43",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1922&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EB%AA%A8%EB%8B%B4&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_10.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "모담공원",
+        "intro": "운양동의 숲길을 걷고 싶을 때 들를 만한 공원입니다. 문화시설 관람 시간과 별도로 숲 산책 시간을 잡으세요."
+      },
+      "en": {
+        "name": "Modam Park",
+        "intro": "This Unyang-dong park offers wooded walking paths. Set aside walking time separately from a visit to the nearby arts venues."
+      },
+      "zh": {
+        "name": "牟潭公园",
+        "intro": "想走云阳洞的林间步道时，可到牟潭公园。附近文化设施的参观时间可另行安排。"
+      },
+      "ja": {
+        "name": "モダム公園",
+        "intro": "雲陽洞で森の道を歩ける公園です。近くの文化施設の見学とは別に散策時間を取りましょう。"
+      }
+    }
+  },
+  {
+    "slug": "aegibong",
+    "area": "gimpo",
+    "address": "경기도 김포시 하성면 가금리 193-7",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=387&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EC%95%A0%EA%B8%B0%EB%B4%89&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_12.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "애기봉평화생태공원",
+        "intro": "전시관과 조강 전망대를 함께 둘러보는 코스입니다. 통제 구역을 지나므로 예약, 신분증과 입장 절차를 출발 전에 확인하세요."
+      },
+      "en": {
+        "name": "Aegibong Peace Ecopark",
+        "intro": "Combine the exhibition hall with the Jogang Observatory. Access passes through a controlled area, so check reservations, ID and admission procedures before leaving."
+      },
+      "zh": {
+        "name": "爱妓峰和平生态公园",
+        "intro": "可把展览馆和祖江观景台排在一起。途中经过管制区，出发前查清预约、身份证件和入场程序。"
+      },
+      "ja": {
+        "name": "愛妓峰平和生態公園",
+        "intro": "展示館と祖江展望台を合わせて巡ります。管理区域を通るため、予約・身分証明書・入場手続きを出発前に確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "taesan-park",
+    "area": "gimpo",
+    "address": "김포시 하성면 하성로 585",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=389&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%ED%83%9C%EC%82%B0&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_13.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "태산패밀리파크",
+        "intro": "가족과 야외 공간을 둘러보고 체험시설을 함께 이용하기 좋은 곳입니다. 체험을 원하면 운영 날짜를 먼저 확인하세요."
+      },
+      "en": {
+        "name": "Taesan Family Park",
+        "intro": "Families can combine outdoor time with hands-on activities. Check the operating dates before planning around a workshop."
+      },
+      "zh": {
+        "name": "泰山家庭公园",
+        "intro": "适合亲子一起走访户外空间和体验设施。若想参加体验活动，先查运营日期。"
+      },
+      "ja": {
+        "name": "泰山ファミリーパーク",
+        "intro": "家族で屋外を散策し、体験施設にも立ち寄れます。体験を目当てにする場合は開催日を確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "art-village",
+    "area": "gimpo",
+    "address": "김포시 모담공원로 170",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=386&pageUnit=8&pageIndex=1&searchCnd=ALL&searchKrwd=%EC%95%84%ED%8A%B8&key=6806&ctgry=2&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_1_14.jpg",
+    "operator": "gcf",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포아트빌리지",
+        "intro": "한옥마을 골목과 아트센터 전시를 한 번에 둘러볼 수 있습니다. 지붕선이 이어지는 마당을 지나 전시관으로 이동해 보세요."
+      },
+      "en": {
+        "name": "Gimpo Art Village",
+        "intro": "Tour the hanok lanes and the art center on one visit. Cross the courtyard with its rows of tiled roofs on the way to the galleries."
+      },
+      "zh": {
+        "name": "金浦艺术村",
+        "intro": "一次走完韩屋村巷道和艺术中心展览。穿过能看见成排瓦顶的庭院，再进入展厅。"
+      },
+      "ja": {
+        "name": "金浦アートビレッジ",
+        "intro": "韓屋の路地とアートセンターの展示を一度に楽しめます。瓦屋根が並ぶ中庭を通って展示室へ向かいましょう。"
+      }
+    }
+  },
+  {
+    "slug": "laveniche",
+    "area": "gimpo",
+    "address": "경기도 김포시 초당로 54 일원",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=1392&pageUnit=8&pageIndex=1&searchCnd=all&key=6840&ctgry=12&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_3_1.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "라베니체",
+        "intro": "금빛수로 양쪽에 상가와 산책길이 이어집니다. 다리에서 맞은편 조명까지 보이는 구도를 잡고, 수상 체험은 운영 일정을 확인하세요."
+      },
+      "en": {
+        "name": "Laveniche Canal",
+        "intro": "Shops and paths follow both banks of the canal. Use a bridge to frame the lights on the opposite bank, and check the schedule for boat activities."
+      },
+      "zh": {
+        "name": "拉维尼切运河",
+        "intro": "金色水道两岸都有商铺和步道。桥上可以拍到对岸灯光，水上体验则需另查运营时间。"
+      },
+      "ja": {
+        "name": "ラベニチェ運河",
+        "intro": "水路の両岸に商店と遊歩道が続きます。橋から対岸の灯りを撮影でき、水上体験は運航日程を確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "ara-marina",
+    "area": "canal",
+    "address": "김포시 고촌읍 아라육로270번길 74(전호리 661)",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=385&pageUnit=8&pageIndex=1&searchCnd=all&key=6838&ctgry=9&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_3_2.jpg",
+    "operator": "kwater",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포아라마리나",
+        "intro": "운하 동쪽의 요트 계류장을 바라보며 수변을 걸을 수 있습니다. 승선이나 수상 체험이 목적이면 예약과 출항 장소를 확인하세요."
+      },
+      "en": {
+        "name": "Gimpo Ara Marina",
+        "intro": "Walk past the yacht berths at the eastern end of the canal. For a sailing or water activity, check reservations and the departure point."
+      },
+      "zh": {
+        "name": "金浦阿拉游艇码头",
+        "intro": "在运河东端沿水边看游艇泊位。如果要乘船或参加水上活动，先查预约和登船地点。"
+      },
+      "ja": {
+        "name": "金浦アラマリーナ",
+        "intro": "運河東端のヨット係留場を眺めながら歩けます。乗船や水上体験には予約と出航場所を確認しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "daemyeong-port",
+    "area": "gimpo",
+    "address": "김포시 대곶면 대명항1로 109",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=383&pageUnit=8&pageIndex=1&searchCnd=all&key=6838&ctgry=9&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_3_3.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "대명항",
+        "intro": "어선이 드나드는 부두와 수산물 시장을 둘러볼 수 있습니다. 배의 작업 구역을 피해 방문객 통행로를 따라 걸으세요."
+      },
+      "en": {
+        "name": "Daemyeong Port",
+        "intro": "Visit the fish market and see the working harbor. Stay on visitor paths around the active docks."
+      },
+      "zh": {
+        "name": "大明港",
+        "intro": "可以逛水产市场，并观察渔船进出的港口。在码头沿游客通道行走，避开作业区。"
+      },
+      "ja": {
+        "name": "大明港",
+        "intro": "水産市場と漁船が出入りする港を見学できます。作業区域を避け、見学者用の通路を歩きましょう。"
+      }
+    }
+  },
+  {
+    "slug": "munsusan-fortress",
+    "area": "gimpo",
+    "address": "김포시 월곶면 성동리, 포내리 일원",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=433&pageUnit=8&pageIndex=1&searchCnd=all&key=6842&ctgry=14&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_1.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "문수산성",
+        "intro": "산성의 돌벽을 따라 오르면 강화해협 쪽 풍경이 열립니다. 오르막과 돌길이 있으므로 내려올 시간도 남겨 두세요."
+      },
+      "en": {
+        "name": "Munsusan Fortress",
+        "intro": "Follow the stone ramparts uphill to views toward the Ganghwa Strait. Allow time to descend the sloped and stony paths."
+      },
+      "zh": {
+        "name": "文殊山城",
+        "intro": "沿石墙上行，可逐渐望见江华海峡。路上有坡道和石路，记得预留下山时间。"
+      },
+      "ja": {
+        "name": "文殊山城",
+        "intro": "石垣に沿って登ると江華海峡方面が開けます。坂や石の道があるので下山時間も確保しましょう。"
+      }
+    }
+  },
+  {
+    "slug": "jangneung",
+    "area": "gimpo",
+    "address": "김포시 장릉로 79(풍무동)",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=434&pageUnit=8&pageIndex=1&searchCnd=all&key=6842&ctgry=14&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_2.jpg",
+    "operator": "heritage",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포 장릉",
+        "intro": "숲길을 지나 조선 왕릉의 제향 공간을 둘러보는 곳입니다. 관람 구역을 따라 걸으며 능침과 재실의 배치를 살펴보세요."
+      },
+      "en": {
+        "name": "Gimpo Jangneung Royal Tomb",
+        "intro": "A wooded approach leads to the ceremonial grounds of this Joseon royal tomb. Follow the visitor route to see how the burial mound and ritual buildings are arranged."
+      },
+      "zh": {
+        "name": "金浦章陵",
+        "intro": "穿过林间小路进入朝鲜王陵祭祀区，沿开放路线观察陵丘与斋室的布局。"
+      },
+      "ja": {
+        "name": "金浦章陵",
+        "intro": "森の道を抜けると朝鮮王陵の祭祀空間に出ます。見学路に沿って墳丘や斎室の配置を見てみましょう。"
+      }
+    }
+  },
+  {
+    "slug": "deokpojin",
+    "area": "gimpo",
+    "address": "김포시 대곶면 신안리 산105 일원",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=435&pageUnit=8&pageIndex=1&searchCnd=all&key=6842&ctgry=14&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_3.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "덕포진",
+        "intro": "강화해협을 향한 포대와 둔덕을 걸으며 물길 방어에 쓰인 지형을 볼 수 있습니다. 지붕이 있는 포대와 해협을 함께 담아 보세요."
+      },
+      "en": {
+        "name": "Deokpojin Fort",
+        "intro": "Walk past the gun positions and earthworks facing the Ganghwa Strait. Frame the roofed gun emplacements with the waterway beyond."
+      },
+      "zh": {
+        "name": "德浦镇炮台",
+        "intro": "沿面向江华海峡的炮位和土垒散步，观察防守水道的地形。可以把带屋顶的炮位和海峡一起拍下。"
+      },
+      "ja": {
+        "name": "徳浦鎮砲台",
+        "intro": "江華海峡を向く砲台と土塁を巡り、水路防衛に使われた地形を見学できます。屋根付きの砲台と海峡を一緒に撮れます。"
+      }
+    }
+  },
+  {
+    "slug": "gimpo-cathedral",
+    "area": "gimpo",
+    "address": "김포시 북변로 29-12",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=437&pageUnit=8&pageIndex=1&searchCnd=all&key=6842&ctgry=14&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_4.jpg",
+    "operator": "parish",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "김포성당",
+        "intro": "북변동에서 성당 건물을 둘러볼 때 예배와 본당 일정을 먼저 확인하세요. 건물 바깥을 조용히 보는 일정으로도 들를 수 있습니다."
+      },
+      "en": {
+        "name": "Gimpo Catholic Church",
+        "intro": "Check the parish schedule before visiting this church in Bukbyeon-dong. A quiet look at the exterior also fits a neighborhood walk."
+      },
+      "zh": {
+        "name": "金浦天主教堂",
+        "intro": "到北边洞看教堂前，先查堂区礼仪时间。街区散步时也可安静地在外部欣赏建筑。"
+      },
+      "ja": {
+        "name": "金浦カトリック教会",
+        "intro": "北辺洞の教会を訪れる前に典礼日程を確認しましょう。街歩きの途中に外観を静かに眺めることもできます。"
+      }
+    }
+  },
+  {
+    "slug": "ujeo-seowon",
+    "area": "gimpo",
+    "address": "김포시 중봉로25번길 90(감정동)",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=438&pageUnit=8&pageIndex=1&searchCnd=all&key=6843&ctgry=15&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_5.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "우저서원",
+        "intro": "조헌을 기리는 서원입니다. 문과 마당, 강학 공간이 이어지는 배치를 살펴보고 내부 접근은 현장 안내를 따르세요."
+      },
+      "en": {
+        "name": "Ujeo Seowon Confucian Academy",
+        "intro": "This Confucian academy commemorates Jo Heon. Look at the sequence of gate, courtyard and teaching buildings, and follow posted directions for interior access."
+      },
+      "zh": {
+        "name": "牛渚书院",
+        "intro": "这座书院纪念赵宪。可观察大门、庭院和讲学建筑的布局，室内参观依现场指引。"
+      },
+      "ja": {
+        "name": "牛渚書院",
+        "intro": "趙憲を顕彰する書院です。門・中庭・講学の建物の並びを見て、内部の見学は現地案内に従ってください。"
+      }
+    }
+  },
+  {
+    "slug": "geumjeongsa",
+    "area": "gimpo",
+    "address": "김포시 승가로 125(풍무동)",
+    "region": "김포",
+    "source": "https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?tourNo=444&pageUnit=8&pageIndex=1&searchCnd=all&key=6843&ctgry=15&sortTy=RECOMEND",
+    "imageSource": "https://www.gimpo.go.kr/site/culture_2021/images/main/keyword_4_6.jpg",
+    "size": [
+      550,
+      340
+    ],
+    "copy": {
+      "ko": {
+        "name": "금정사",
+        "intro": "김포의 사찰 마당에서 전각의 배치와 처마를 살펴보세요. 법회 시간에는 참배객의 동선을 비켜 조용히 둘러보는 편이 좋습니다."
+      },
+      "en": {
+        "name": "Geumjeongsa Temple",
+        "intro": "From the temple courtyard, look at the halls and their eaves. During services, keep the worshippers’ route clear and visit quietly."
+      },
+      "zh": {
+        "name": "金井寺",
+        "intro": "在寺院庭院观察殿宇布局和屋檐。法会期间宜轻声参观，给礼佛者留出通行空间。"
+      },
+      "ja": {
+        "name": "金井寺",
+        "intro": "境内の庭から堂宇の配置と軒を眺めます。法要中は参拝者の通り道を空け、静かに見学しましょう。"
+      }
+    }
+  }
+]

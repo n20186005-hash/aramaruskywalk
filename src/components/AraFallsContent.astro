@@ -1,5 +1,5 @@
 ---
-const { data, lang } = Astro.props;
+const { data, lang, copy, address, links, source, image } = Astro.props;
 const homeHref = `/${lang}/`;
 ---
 
@@ -11,6 +11,11 @@ const homeHref = `/${lang}/`;
     <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4" style="color: var(--text-primary);">{data.h1}</h1>
     <p class="text-lg leading-relaxed mb-10 max-w-3xl" style="color: var(--text-secondary);">{data.intro}</p>
 
+    <figure class="mb-10">
+      <img src={image} alt={data.h1} width="1000" height="667" class="w-full rounded-xl" decoding="async" />
+      <figcaption class="mt-2 text-sm"><a href={source} class="underline">{copy.source}</a></figcaption>
+    </figure>
+
     <!-- 基本情報 -->
     <section class="mb-12">
       <h2 class="font-display text-2xl font-semibold mb-4" style="color: var(--text-primary);">{data.facts.title}</h2>
@@ -21,6 +26,9 @@ const homeHref = `/${lang}/`;
             <dd style="color: var(--text-secondary);">{r.v}</dd>
           </div>
         ))}
+              <div class="rounded-xl p-4 border" style="background: var(--card-bg); border-color: var(--border-color);">
+          <dt>{copy.address}</dt><dd lang="ko">{address}</dd>
+        </div>
       </dl>
     </section>
 
@@ -54,6 +62,21 @@ const homeHref = `/${lang}/`;
       <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{data.access.body}</p>
     </section>
 
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">{copy.access}</h2>
+      <div class="flex flex-wrap gap-4" style="color: var(--accent);">
+        <a href={links.map} class="underline">{copy.map}</a>
+        <a href={links.transit} class="underline">{copy.directions}</a>
+        <a href={links.drive} class="underline">{copy.drive}</a>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">{copy.visitor}</h2>
+      <p class="mb-2"><a href={source} class="underline">{copy.likes} · 21 · 2026-12-11</a></p>
+      <a href={links.map} class="underline" style="color: var(--accent);">{copy.review}</a>
+    </section>
+
     <!-- FAQ -->
     <section class="mb-10">
       <h2 class="font-display text-2xl font-semibold mb-4" style="color: var(--text-primary);">{data.faq.title}</h2>
@@ -67,6 +90,7 @@ const homeHref = `/${lang}/`;
       </div>
     </section>
 
+    <a href={`/${lang}/nearby/`} class="block mb-4 underline" style="color: var(--accent);">{copy.title}</a>
     <a href={homeHref} class="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70" style="color: var(--accent);">
       {data.backToGuide} →
     </a>

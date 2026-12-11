@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { languagesList } from '../../../i18n/ui';
+import { nearbyPlaces, nearbyCopy } from '../../../data/nearby';
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+const copy = nearbyCopy[lang];
+---
+
+<BaseLayout title={copy.title} description={copy.description} path="nearby" secondary>
+  <article class="section-padding" style="background: var(--bg-secondary);">
+    <div class="max-w-5xl mx-auto px-4">
+      <a href={`/${lang}/`} class="text-sm" style="color: var(--accent);">← {copy.home}</a>
+      <h1 class="font-display text-3xl sm:text-4xl font-semibold mt-6 mb-4">{copy.title}</h1>
+      <p class="text-lg mb-4">{copy.description}</p>
+      <a href={`/${lang}/ara-falls/`} class="underline" style="color: var(--accent);">{copy.falls}</a>
+      {Object.entries(copy.areas).map(([area, label]) => (
+        <section class="mt-10">
+          <h2 class="font-display text-2xl font-semibold mb-4">{label}</h2>
+          <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {nearbyPlaces.filter(place => place.area === area).map(place => (
+              <li>
+                <a class="block rounded-xl overflow-hidden border h-full hover:opacity-80" style="border-color: var(--border-color); background: var(--card-bg);" href={`/${lang}/nearby/${place.slug}/`}>
+                  <img src={`/nearby/${place.slug}.webp`} alt="" width={place.size[0]} height={place.size[1]} class="w-full aspect-video object-cover" loading="lazy" decoding="async" />
+                  <span class="block p-4 font-semibold">{place.copy[lang].name}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </article>
+</BaseLayout>

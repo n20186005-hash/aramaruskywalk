@@ -1,4 +1,5 @@
 ---
+import { nearbyCopy, type NearbyLanguage } from '../../data/nearby';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionNav from '../../components/SectionNav.astro';
@@ -34,9 +35,8 @@ export function getStaticPaths() {
 }
 
 const { messages, lang } = getI18n(Astro.url);
-const araFallsLink = ['ko', 'en'].includes(lang)
-  ? { href: `/${lang}/ara-falls/`, label: lang === 'ko' ? '아라폭포 자세히 보기' : 'Ara Falls full guide' }
-  : null;
+const nearby = nearbyCopy[lang as NearbyLanguage];
+const araFallsLink = { href: `/${lang}/ara-falls/`, label: lang === 'ko' ? '아라폭포 자세히 보기' : lang === 'en' ? 'Ara Falls full guide' : nearby.falls };
 const faq = messages.faq;
 const faqLd = (() => {
   const categories = faq?.categories ?? [];
@@ -95,6 +95,7 @@ const faqLd = (() => {
         >
           {araFallsLink.label} →
         </a>
+        <a href={`/${lang}/nearby/`} class="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70 ml-4" style="color: var(--accent);">{nearby.title} →</a>
       </div>
     </section>
   )}
